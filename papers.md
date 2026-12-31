@@ -4,7 +4,7 @@
 
 ## How to read this list
 
-The first table covers all **58** matched arXiv works. Of these, **35** have full scientific reading notes, including the qualified entry below. One further journal paper was read through an institutional copy. The remaining tables preserve additional works, alternate titles, submissions and ambiguous records separately. Their rows overlap. Adding them would overcount publications.
+The first table covers all **58** matched arXiv works. Of these, **41** have full scientific reading notes, including two qualified entries below. One further journal paper was read through an institutional copy. The remaining tables preserve additional works, alternate titles, submissions and ambiguous records separately. Their rows overlap. Adding them would overcount publications.
 
 - **Full** means the scientific text including substantive appendices was read in the linked version. Bibliographies, repeated tables, individual generated examples and checklists were not read item by item. This does not certify a separate camera-ready version or every plotted value.
 - **Full study¹** means the main paper and scientific appendices were read, with individual harmful example completions omitted. **Skimmed** indicates selected sections. **Unread** includes downloads, title checks and abstracts without a paper-level reading. A note identifies abstract-only checks where available.
@@ -39,13 +39,13 @@ The first table covers all **58** matched arXiv works. Of these, **35** have ful
 | 2024-06-03 | [REST: Efficient and Accelerated EEG Seizure Analysis through Residual State Updates](https://arxiv.org/abs/2406.16906v1) · 2406.16906v1 | Full | ICML 2024 | B22, U13, S29 |
 | 2024-05-29 | [Going beyond Compositions, DDPMs Can Produce Zero-Shot Interpolations](https://arxiv.org/abs/2405.19201v2) · 2405.19201v2 | Full | ICML 2024 | B16, U11, S46 |
 | 2024-05-07 | [Revisiting Character-level Adversarial Attacks for Language Models](https://arxiv.org/abs/2405.04346v2) · 2405.04346v2 | Full | ICML 2024 | B25, U10, S9 |
-| 2024-03-29 | [MI-NeRF: Learning a Single Face NeRF from Multiple Identities](https://arxiv.org/abs/2403.19920v2) · 2403.19920v2 | Unread | arXiv 2024 | B20, S60 |
-| 2024-03-19 | [Robust NAS under adversarial training: benchmark, theory, and beyond](https://arxiv.org/abs/2403.13134v1) · 2403.13134v1 | Unread | ICLR 2024 | B26, U16, S36 |
-| 2024-03-14 | [Generalization of Scaled Deep ResNets in the Mean-Field Regime](https://arxiv.org/abs/2403.09889v1) · 2403.09889v1 | Unread | ICLR 2024 | B24, U15, S41 |
+| 2024-03-29 | [MI-NeRF: Learning a Single Face NeRF from Multiple Identities](https://arxiv.org/abs/2403.19920v2) · 2403.19920v2 | Full | arXiv 2024 | B20, S60 |
+| 2024-03-19 | [Robust NAS under adversarial training: benchmark, theory, and beyond](https://arxiv.org/abs/2403.13134v1) · 2403.13134v1 | Full | ICLR 2024 | B26, U16, S36 |
+| 2024-03-14 | [Generalization of Scaled Deep ResNets in the Mean-Field Regime](https://arxiv.org/abs/2403.09889v1) · 2403.09889v1 | Full | ICLR 2024 | B24, U15, S41 |
 | 2024-02-19 | [Multilinear Mixture of Experts: Scalable Expert Specialization through Factorization](https://arxiv.org/abs/2402.12550v4) · 2402.12550v4 | Full | NeurIPS 2024 | B18, U8, S14 |
-| 2024-02-14 | [Leveraging the Context through Multi-Round Interactions for Jailbreaking Attacks](https://arxiv.org/abs/2402.09177v2) · 2402.09177v2 | Unread | Preprint 2024 | B17, U18, S13 |
+| 2024-02-14 | [Leveraging the Context through Multi-Round Interactions for Jailbreaking Attacks](https://arxiv.org/abs/2402.09177v2) · 2402.09177v2 | Full study¹ | Preprint 2024 | B17, U18, S13 |
 | 2024-01-31 | [Multilinear Operator Networks](https://arxiv.org/abs/2401.17992v1) · 2401.17992v1 | Full | ICLR 2024 | B32, U14, S25 |
-| 2024-01-21 | [Efficient local linearity regularization to overcome catastrophic overfitting](https://arxiv.org/abs/2401.11618v2) · 2401.11618v2 | Unread | ICLR 2024 | B19, U17, S37 |
+| 2024-01-21 | [Efficient local linearity regularization to overcome catastrophic overfitting](https://arxiv.org/abs/2401.11618v2) · 2401.11618v2 | Full | ICLR 2024 | B19, U17, S37 |
 
 ### Before 2024
 
@@ -70,7 +70,7 @@ The first table covers all **58** matched arXiv works. Of these, **35** have ful
 | 2021-07-06 | [Poly-NL: Linear Complexity Non-local Layers with Polynomials](https://arxiv.org/abs/2107.02859v1) · 2107.02859v1 | Full | ICCV 2021 | B55, U32, S23 |
 | 2021-04-16 | [Augmenting Deep Classifiers with Polynomial Neural Networks](https://arxiv.org/abs/2104.07916v2) · 2104.07916v2 | Full | ECCV 2022 | B53, U27, S16 |
 | 2021-04-11 | [CoPE: Conditional image generation using Polynomial Expansions](https://arxiv.org/abs/2104.05077v3) · 2104.05077v3 | Full | NeurIPS 2021 | B57, U31, S31 |
-| 2020-09-09 | [Multilinear Latent Conditioning for Generating Unseen Attribute Combinations](https://arxiv.org/abs/2009.04075v1) · 2009.04075v1 | Unread | ICML 2020 | B62, U35, S32 |
+| 2020-09-09 | [Multilinear Latent Conditioning for Generating Unseen Attribute Combinations](https://arxiv.org/abs/2009.04075v1) · 2009.04075v1 | Full | ICML 2020 | B62, U35, S32 |
 | 2020-07-17 | [Unsupervised Controllable Generation with Self-Training](https://arxiv.org/abs/2007.09250v2) · 2007.09250v2 | Unread | IJCNN 2021 / ICMLW 2020 | B64, U33, U55, S57 |
 | 2020-06-20 | [Deep Polynomial Neural Networks](https://arxiv.org/abs/2006.13026v2) · 2006.13026v2 | Full | TPAMI 2021 | B67, U45, S3 |
 | 2020-03-08 | [Π-nets: Deep Polynomial Neural Networks](https://arxiv.org/abs/2003.03828v2) · 2003.03828v2 | Full | CVPR 2020 | B58, U36, S7 |
@@ -186,6 +186,12 @@ Numbers below are reported by the papers. The last column records interpretation
 | [2406.18781v1](https://arxiv.org/abs/2406.18781v1) | §§1–5, App. A–E incl. Algorithm 2 | Scores removable cuts in a pool and retains an objective bound for integral costs. Benefits vary across five families with little advantage for max cut. | Training uses single-cut look-ahead labels to guide joint pruning. Compare gap closed at equal iterations separately from runtime in App. D. |
 | [2406.16906v1](https://arxiv.org/abs/2406.16906v1) | §§1–6, App. A–N | REST repeatedly injects current input into a graph update with shared weights and binary masking. App. G compares recurrent updates and N tests inference masking. | Table 9 shows the training cost of repeated updates. Separate inference latency, weight storage and the time needed to observe a clip. |
 | [2405.04346v2](https://arxiv.org/abs/2405.04346v2) | pp. 1–8, App. A–D, Tables S20, S25 | Charmer greedily preselects edit positions. Robustness depends sharply on allowed edits. The simplex relaxation saves time at a cost to edit distance and similarity. | Similar embeddings need not preserve meaning. App. B.1 also explains how perplexity can penalize a typo more than a label flip. |
+| [2403.19920v2](https://arxiv.org/abs/2403.19920v2) | §§1–6, A–H, Fig. 7 | MI-NeRF uses CP factors for expression × identity. Adding per-frame codes inside the product hurt performance. Generic and personalized PSNR diverge as identity count rises. | Full numerical rank of learned matrices for ten identities cannot establish minimum necessary width. Count personalization hours separately. |
+| [2403.13134v1](https://arxiv.org/abs/2403.13134v1) | §§1–5, A–H, Tables 1, 6 | NAS-RobBench-201 compares 6,466 architectures. A joint tangent kernel enters the bounds. Under contrast corruption the rank correlation with adversarial accuracy is negative. | Assumption 3 in App. D requires separated inputs and small perturbations. Ranking changes with the training protocol. Report training and evaluation perturbations separately. |
+| [2403.09889v1](https://arxiv.org/abs/2403.09889v1) | §§1–5, A–C.6 | Scaled mean-field ResNets use control of distribution drift to keep the readout Gram matrix conditioned. Theorem 4.9 gives an inverse square root sample rate under its assumptions. | Check dependence on separation, dimension and output scaling before transferring to fixed networks. The two-spiral slope in C.6 is a finite toy comparison. |
+| [2402.09177v2](https://arxiv.org/abs/2402.09177v2) | §§1–5, limitations, A–G scientific discussion, examples omitted | Context changes multi-turn safety outcomes. Human and automated evaluation disagree, particularly on smaller models. Appendix F covers failures of the auxiliary model. | The ablation uses a selected small set. Report judge, denominator and failures before comparing rates. |
+| [2401.11618v2](https://arxiv.org/abs/2401.11618v2) | §§1–5, A–C including B.11, Props. 1–3 | ELLE measures deviation from linear interpolation using three values. The adaptive version reacts to spikes. A cheaper variant misses a piecewise linear kink in B.11. | Taylor interpretation requires smoothness. Fig. 14 distinguishes sudden collapse from gradual robust overfitting. Include forward-pass overhead. |
+| [2009.04075v1](https://arxiv.org/abs/2009.04075v1) | §§1–8, Eqs. 11–14, Table 2 | MLC-VAE factors conditional latent means and tests withheld combinations. Digit accuracy decreases from 90 to 50.4 percent moving from nine to fifteen missing pairs. | Predicting withheld pairs with shared factors does not establish uniqueness. Which pairs are withheld could matter at fixed count. |
 
 For the extrapolation paper I also checked the relevant statements in the [NeurIPS proceedings](https://proceedings.neurips.cc/paper_files/paper/2022/file/acb3565a58dea4c39c84af35d4225d97-Paper-Conference.pdf) and [supplement](https://proceedings.neurips.cc/paper_files/paper/2022/file/acb3565a58dea4c39c84af35d4225d97-Supplemental-Conference.pdf). This was a targeted comparison.
 
