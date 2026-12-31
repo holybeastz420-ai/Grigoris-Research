@@ -86,22 +86,22 @@ The first table covers all **58** matched arXiv works. Of these, **41** have ful
 
 | Year or venue | Work | Read | Record notes |
 |---|---|---|---|
-| AAAI 2026 | [Beyond Neuron-Level Sparsity: Achieving Faithful and Interpretable LLMs with Mixture of Decoders](https://doi.org/10.1609/aaai.v40i47.41340) | Unread | B0. Related MxD presentation record. Two pages (39811–12) per [OpenAlex](https://api.openalex.org/works/https://doi.org/10.1609/aaai.v40i47.41340). |
-| AI Magazine 2026 | [Machine learning we can trust: tensor algebra and the design of reliable foundation models](https://doi.org/10.1002/aaai.70095) | Unread | B3, U38, S77. Position article. Publisher full text unavailable. |
-| DSAA 2024 | [Architecture Design: From Neural Networks to Foundation Models](https://doi.org/10.1109/DSAA61799.2024.10722783) | Unread | B28. Tutorial record, pp. 1–3. |
+| AAAI 2026 | [Beyond Neuron-Level Sparsity: Achieving Faithful and Interpretable LLMs with Mixture of Decoders](https://doi.org/10.1609/aaai.v40i47.41340) | Abstract only | B0. Talk covering factorized MoE, MxD and test-time privacy. Two pages (39811–12) per [OpenAlex](https://api.openalex.org/works/https://doi.org/10.1609/aaai.v40i47.41340). |
+| AI Magazine 2026 | [Machine learning we can trust: tensor algebra and the design of reliable foundation models](https://doi.org/10.1002/aaai.70095) | Abstract only | B3, U38, S77. Position article on designing for reliability through tensor structure. Publisher full text unavailable. |
+| DSAA 2024 | [Architecture Design: From Neural Networks to Foundation Models](https://doi.org/10.1109/DSAA61799.2024.10722783) | Abstract only | B28. Tutorial on architectural choices, efficiency and reliability, pp. 1–3. |
 | ECCV workshops 2024 | [MI-NeRF: Learning a Single NeRF for Multiple Identities](https://doi.org/10.1007/978-3-031-92591-7_30) | Unread | B31, S74. Related to the face NeRF preprint B20. [OpenAlex](https://api.openalex.org/works/https://doi.org/10.1007/978-3-031-92591-7_30) links B20, proceedings pp. 451–469 unverified. |
 | TPAMI 2023 | [Linear Complexity Self-Attention With 3rd Order Polynomials](https://doi.org/10.1109/TPAMI.2022.3231971) | Full | B38, U43, S34. Poly-SA journal extension of Poly-NL. [Oxford copy](https://ora.ox.ac.uk/objects/uuid:ee0acf37-70f2-43b8-b5e2-2171881254fe/files/s6t053h31x). |
 | ECCV 2022 | [MimicME: A Large Scale Diverse 4D Database for Facial Expression Analysis](https://doi.org/10.1007/978-3-031-20074-8_27) | Skimmed | B40, S22. [Proceedings copy](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136680457.pdf). |
 | ECCV 2020 | [Reconstructing the Noise Variance Manifold for Image Denoising](https://doi.org/10.1007/978-3-030-58545-7_36) | Unread | B60, S64. Title variant of B59. Verify version. |
 | IJCV 2020 | [RoCGAN: Robust Conditional GAN](https://doi.org/10.1007/s11263-020-01348-5) | Skimmed | B65, U48, S11. Journal extension of B70. |
 | Pattern Recognition Letters 2020 | [NAPS: Non-adversarial polynomial synthesis](https://doi.org/10.1016/j.patrec.2020.11.006) | Unread² | B66, U47, S61. See thesis chapter 7 below. |
-| TIP 2018 | [IPST: Incremental Pictorial Structures for Model-Free Tracking of Deformable Objects](https://doi.org/10.1109/TIP.2018.2816121) | Unread | B75, U52, S51. Tracking. |
+| TIP 2018 | [IPST: Incremental Pictorial Structures for Model-Free Tracking of Deformable Objects](https://doi.org/10.1109/TIP.2018.2816121) | Abstract only | B75, U52, S51. Tracking. |
 | IJCV 2018/19 | [The Menpo Benchmark for Multi-pose 2D and 3D Facial Landmark Localisation and Tracking](https://doi.org/10.1007/s11263-018-1134-y) | Skimmed | B76, U50, S6. Online and issue dates may differ. |
-| TPAMI 2017/18 | [PD2T: Person-Specific Detection, Deformable Tracking](https://doi.org/10.1109/TPAMI.2017.2769654) | Unread | B71, U53, S44. Online and issue dates may differ. |
-| CVPRW 2017 | [The Menpo Facial Landmark Localisation Challenge: A Step Towards the Solution](https://doi.org/10.1109/CVPRW.2017.263) | Unread | B78, U58, S4. Challenge paper. |
-| ICCVW 2017 | [The 3D Menpo Facial Landmark Tracking Challenge](https://doi.org/10.1109/ICCVW.2017.16) | Unread | B79, U56, S12. Challenge paper. |
-| ICCVW 2015 | [The First Facial Landmark Tracking in-the-Wild Challenge: Benchmark and Results](https://doi.org/10.1109/ICCVW.2015.132) | Unread | B83, U59, S0. Also B81. |
-| ICCVW 2015 | [Offline Deformable Face Tracking in Arbitrary Videos](https://doi.org/10.1109/ICCVW.2015.126) | Unread | B84, U60, S8. Tracking. |
+| TPAMI 2017/18 | [PD2T: Person-Specific Detection, Deformable Tracking](https://doi.org/10.1109/TPAMI.2017.2769654) | Abstract only | B71, U53, S44. Online and issue dates may differ. |
+| CVPRW 2017 | [The Menpo Facial Landmark Localisation Challenge: A Step Towards the Solution](https://doi.org/10.1109/CVPRW.2017.263) | Abstract only | B78, U58, S4. Challenge paper. |
+| ICCVW 2017 | [The 3D Menpo Facial Landmark Tracking Challenge](https://doi.org/10.1109/ICCVW.2017.16) | Abstract only | B79, U56, S12. Challenge paper. |
+| ICCVW 2015 | [The First Facial Landmark Tracking in-the-Wild Challenge: Benchmark and Results](https://doi.org/10.1109/ICCVW.2015.132) | Abstract only | B83, U59, S0. Also B81. |
+| ICCVW 2015 | [Offline Deformable Face Tracking in Arbitrary Videos](https://doi.org/10.1109/ICCVW.2015.126) | Abstract only | B84, U60, S8. Tracking. |
 | BMVC 2015 | [Surface Based Object Detection in RGBD Images](https://doi.org/10.5244/C.29.187) | Skimmed | B85, U61, S58. [BMVA copy](https://www.bmva-archive.org.uk/bmvc/2015/papers/paper187/paper187.pdf). |
 | Book chapter 2024 | [Tensor methods in deep learning](https://doi.org/10.1016/B978-0-32-391772-8.00021-1) | Unread | S47. pp. 1009–1048. Separate from the 2021 survey. |
 | PhD thesis 2020/21 | [Polynomial function approximation and its application to deep generative models](https://doi.org/10.25560/90057) | Skimmed² | B63, U62, S75. UW lists 2021 and Scholar lists 2020. |
@@ -144,7 +144,7 @@ These are records of work. Submission, withdrawal and workshop labels are preser
 
 ## Coverage check
 
-All 28 first posted in 2024–26 have scientific readings as defined above. An older paper with a new revision stays in its original cohort (e.g. B36). On resumption I used the [OpenAlex DOI lookup](https://docs.openalex.org/) on additional publication rows, and tried the public OpenReview notes API by ID for the remaining O/V records (403). The B0 download, B3 direct PDF, O47 and O62 API PDFs, and two B83 university copies returned 403. B31 returned no usable publisher PDF. B60 links back to the skimmed preprint in OpenAlex. B66 has no open copy listed there. Missing distinct versions, older closed papers, workshop submissions and uncertain aliases remain marked unread. No claim of exhaustive full-text coverage.
+All 28 first posted in 2024–26 have scientific readings as defined above. An older paper with a new revision stays in its original cohort (e.g. B36). On resumption I used the [OpenAlex DOI lookup](https://docs.openalex.org/) on additional publication rows, and tried the public OpenReview notes API by ID for the remaining O/V records (403). The B0 download, B3 direct PDF, O47 and O62 API PDFs, and two B83 university copies returned 403. B31 returned no usable publisher PDF. B60 links back to the skimmed preprint in OpenAlex. B66 has no open copy listed there. The [OpenAlex](https://openalex.org/) abstract records provided partial coverage for B0, B3, B28 and six older tracking papers. Exact-title lookups there yielded no additional copies for O3, O22, O47, O57, O62 or V78. Missing versions and uncertain aliases remain marked unread or abstract only. No claim of exhaustive full-text coverage.
 
 ## Reading notes by source
 
