@@ -1,8 +1,43 @@
-# Candidate questions at the handoff
+# Phase 1 · Choosing an independent study
 
-**Phase 1 only.** These are research leads from the reading notes. No project is chosen. No experiment, completed proof, or priority finding is being reported. M, E, S, C and A are the five directions for which multi-source searches had begun when research stopped. The letters also identify rows in the [search log](.phase1/search-log.csv). They are not a final ranking.
+**31 December 2026. Awaiting the student's choice.** All 16 existing ideas were screened. No new candidates were added. [Mathematical checks](analysis.md) and [five closest works per finalist](novelty.md) inform the ranking. No experiments, baseline reproductions or claims of priority.
 
-## Five directions under scrutiny
+## Top three
+
+1. **E · When knowing the quadratic is still insufficient.** On a circle, values along three well-chosen lines identify a quadratic. Yet the kernel for two independent rectified factors puts a corner at every training direction. Tying the factors removes the problem for paired data. Can we measure the best unavoidable off-angle error and show exactly which assumptions restore zero error? This is my recommendation. It has a small decisive example, two positive controls and a natural follow-up beyond the counterexample. The risk is that classical approximation theory already implies the sharp rate.
+2. **S · Which frequencies can a finite network actually use?** A large average response to a wave may come from a few unusually large paths. Compare the predicted energy with the energy in a typical finite draw. The published spectral code also keeps a shortcut, which changes how many paths can fire. The challenge is to connect energy at initialization to learning without conflating them.
+3. **M · What does one narrow branch cost across many outputs?** Draw three edges meeting at one vertex and three disjoint edges. All six targets are individually one product. With one shared direction the predicted total errors are zero and two, respectively, even after a hidden rotation. The useful question is whether the gap in fitted loss diagnoses which variables the model kept. Combining outputs, changing the input law or limiting product count can invalidate an overbroad claim.
+
+All three can be defended using linear algebra, calculus and basic probability. For E and S, a Fourier coefficient is an average against a sine or cosine. The high-dimensional extensions are optional. No particular coursework, programming background or access to a GPU is assumed.
+
+## Step 5 · Scores after the literature check
+
+Use a 1–5 scale with equal weights. Originality measures distance from the closest identified result, importance asks whether a substantive conclusion would change, fit measures proximity to a specific Chrysos question, feasibility includes CPU cost and whiteboard clarity, and negative value asks whether a failed prediction would still teach us something. A 1 indicates a decisive weakness, 3 indicates a credible question with a major caveat and 5 indicates strong support. Scores are judgments, not success probabilities. A direct consequence or minor variation earns at most 2 for originality. The eleven held ideas have less detailed priority evidence. No bonus for existing notes, code or search depth.
+
+| ID | Originality | Importance | Fit | Feasibility | Negative value | Total /25 | Decisive consideration |
+|---|---:|---:|---:|---:|---:|---:|---|
+| E | 4 | 5 | 5 | 5 | 5 | 24 | A failed exactness claim still yields a corrected design rule. The strongest question concerns fixed-target rates and tying. |
+| S | 4 | 5 | 5 | 4 | 5 | 23 | Even a null width effect would separate asymptotic claims, parity and the implementation. Rare large paths make reliable estimates harder. |
+| M | 4 | 4 | 5 | 5 | 4 | 22 | The weighted simultaneous residual appears distinctive. Reach beyond this narrow family is uncertain and the zero threshold is elementary. |
+| A | 2 | 4 | 5 | 5 | 4 | 20 | Sign reversal is useful, but elementary for arbitrary incoming laws. It needs evidence of realistic prefix errors. |
+| T | 2 | 4 | 5 | 5 | 3 | 19 | Directly addresses panel shift. The unrestricted result is a marginalization and parity argument. |
+| C | 2 | 3 | 4 | 5 | 4 | 18 | Original threshold already known. Tied lower bound reuses a projector argument and adds a constraint. |
+| I | 2 | 4 | 4 | 5 | 3 | 18 | A cloning failure could affect interpretation. Grouping indistinguishable copies is an obvious repair. |
+| P | 2 | 3 | 5 | 5 | 3 | 18 | The scalar norm trade-off and skip cancellation are immediate. The multivariate case overlaps M. |
+| V | 2 | 4 | 4 | 4 | 4 | 18 | Numerical soundness matters. Existing residual certificates are strong and applicability depends on the solver implementation. |
+| D | 2 | 3 | 5 | 4 | 3 | 17 | A toy derivative test is easy. Isolating the cause in a normalized trained backbone is harder. |
+| Z | 2 | 3 | 4 | 5 | 3 | 17 | Matching finite summaries misses dependencies by construction. A full-stream discriminator changes the question. |
+| G | 1 | 3 | 5 | 5 | 2 | 16 | Class reweighting is a useful control already motivated by the paper. |
+| R | 2 | 3 | 4 | 5 | 2 | 16 | Homogeneous factors can rebalance. Fixed skips reduce much of the question to P. |
+| J | 1 | 3 | 4 | 5 | 2 | 15 | Missing combinations admit arbitrary completions without a structural assumption. |
+| B | 1 | 3 | 4 | 4 | 2 | 14 | Marginal preservation is a standard flux calculation. Translating it into a useful intervention is harder. |
+| H | 1 | 2 | 4 | 5 | 2 | 14 | The core result follows from the phase of one monomial. |
+
+**Sensitivity.** Doubling any single axis leaves the same top three and E first. Doubling feasibility ties S and M. Removing originality entirely ties A with M for third. The choice between the leading three is close enough that a one-point difference should not override interest in the mathematics. The previous depth of work on M carries no weight.
+
+## How the shortlist was formed
+
+The five initial questions below are retained to show what the disproof attempts changed. Refer to [the overlap findings](novelty.md) for the current verdicts. The other eleven and the common CPU comparisons follow.
 
 ### M · Which interactions survive a shared narrow branch?
 
@@ -11,7 +46,7 @@
 - **Proposed insight.** Every output's quadratic coefficient must vanish when restricted to the same nullspace. On rotated Gaussian edge targets, compare Gaussian projection error with pair inclusion probabilities under a projection determinantal process. The sign of the off-diagonal term may let us separate subspace misalignment, combinatorial regret and residual fitting error.
 - **Discriminating comparison.** Stars and matchings can have the same individual ranks, edge weights, input dimension, total output energy and parameter budget. The proposed error curves differ sharply. Test a hidden rotation and a known basis. Separate the common branch width $r$ from the number of products $m$.
 - **If the clean prediction survives.** Ask if a unique best cover forces stability of the fitted subspace. Then investigate too few product units, nonorthogonal outputs, non-Gaussian inputs, repeated variables and normalization. The exact statement is only about one core.
-- **Risk.** A graph-to-isotropic-space theorem may already give the exact-fit threshold. The meaningful target is a quantitative loss law and, if possible, a recovery diagnostic. See the [derivation notes and comparison table](analysis.md).
+- **Risk.** A graph-to-isotropic-space theorem may already give the exact-fit threshold. The meaningful target is a quantitative loss law and, if possible, a recovery diagnostic. See the [derivation notes](analysis.md) and [comparison table](novelty.md).
 
 ### E · Can a product kernel fail after the quadratic is identifiable?
 
@@ -71,7 +106,7 @@
 
 **I.** Duplicating all softmax experts equally splits mass. For entmax, the scratch logit scale for $k$ copies is $k^{1-\alpha}$, to be rederived. Top-K ties, rescaling and support size require separate checks. A probe selected for high test F1 is a different diagnostic from a causal intervention.
 
-**Screening rule.** Exclude direct method combinations, isolated tuning changes and dataset substitutions. In particular, simply using a learned pattern generator for PRISM is already suggested by its limitations section. The scorecard is unfinished. The intended axes are originality, importance, fit to Chrysos, feasibility, and value if negative. Do not fill in ratings before checking competing claims.
+**Screening rule.** Exclude direct method combinations, isolated tuning changes and dataset substitutions. In particular, simply using a learned pattern generator for PRISM is already suggested by its limitations section. The scorecard above applies after the prior-work checks.
 
 ## Step 3 · Common screening test, 31 December 2026
 
@@ -98,4 +133,4 @@ I asked the same questions of each idea. Can a matched control separate the prop
 | V | Solve a 2D quadratic on a box by checking corners, edge stationary points and interior stationary sets. Compare a certified bound with truncated iterations. | A Rayleigh quotient alone lower bounds the largest eigenvalue. A claim about deployed certificates needs implementation evidence. Hold. |
 | Z | Enumerate short binary event streams, perturb their joint probabilities in directions preserving recorded summaries and compare a timing-based label. | Equal summaries can conceal dependence. A discriminator observing the full stream can separate different laws. Hold without a detection limit. |
 
-**Advance A, C, E, M and S to the literature check.** Each leaves a measurable quantitative question tied to a specific operator or inference claim. T is the closest alternative on practicality. It and P would need a stronger claim to displace one of the five at this stage. No replacement candidates generated.
+**Screening decision before the literature check — A, C, E, M and S.** Each leaves a measurable quantitative question tied to a specific operator or inference claim. T is the closest alternative on practicality. It and P would need a stronger claim to displace one of the five at this stage. No replacement candidates generated.
