@@ -100,3 +100,95 @@ def verify_kernel(out):
     laplace_error = laplace_check(read_rows(out/"laplace_reference.csv"))
     print(f"Verified kernel results. Explicit inverse missed tolerance {len(misses)} times. "
           f"Worst independent Laplace check {laplace_error:.2g}.")
+
+
+def close(a, b, what, tol=1e-10):
+    require(np.allclose(a, b, rtol=tol, atol=tol), what)
+
+
+def verify_training(out):
+    from core import test_points, target
+    from products import predict
+    import training
+    import support
+    from collections import defaultdict
+
+    fits = read_rows(out/"fits.csv")
+    traces = defaultdict(list)
+    for row in read_rows(out/"fits_trace.csv"):
+        traces[row["run"]].append(row)
+    specs = list(training.trials())
+    require(len(fits) == len(specs) == len(traces) == 410, "missing fit rows")
+    require(len([r for r in fits if r["condition"] == "main"]) == 240, "main factorial")
+    require(len(read_rows(out/"paired_gaps.csv")) == 44, "planned contrasts")
+    require(len(read_rows(out/"fit_summary.csv")) == 82, "planned groups")
+    truths = {}
+    for d in training.C["dimensions"]:
+        for name in ("mixed", "quartic"):
+            truths[d, name] = target(test_points(d), name)
+    equal_error = []
+    with np.load(out/"fits_predictions.npz", allow_pickle=False) as archive:
+        require(len(archive.files) == len(fits), "predictions")
+        for r, spec in zip(fits, specs, strict=True):
+            key = spec.identifier
+            require(r["run"] == key, "fit identity")
+            trace = traces[key]
+            require(int(trace[0]["step"]) == 0 and int(trace[-1]["step"]) == int(r["steps"]),
+                    key+" checkpoints")
+            require(float(r["train"]) >= 0. and np.isfinite(float(r["raw"])), "nonfinite "+key)
+            close(float(trace[-1]["train"]), float(r["train"]), key+" train")
+            require(int(r["fit"]) == int(float(r["train"]) <= training.C["train_fit_rms"]),
+                    key+" fit criterion")
+            pred = archive[key]
+            name = "quartic" if spec.condition == "quartic" else "mixed"
+            truth = truths[spec.d, name]
+            require(pred.shape == truth.shape, key+" prediction shape")
+            # Recalculate residuals from the raw predictions independently.
+            n = len(pred)//2
+            error = pred-truth
+            even = .5*(error[:n]+error[n:])
+            odd = .5*(error[:n]-error[n:])
+            for field, vector in (("raw", error), ("even", even), ("odd", odd)):
+                close(np.linalg.norm(vector)/np.sqrt(vector.size), float(r[field]), key+" "+field)
+            require(float(r["split_error"]) < 1e-9, key+" decomposition")
+            if r["even_bound"] != "":
+                require(np.max(abs(even)) <= float(r["even_bound"])+1e-9, key+" stability")
+            if spec.model == "S":
+                require(float(r["matrix_error"]) < 1e-9, key+" quadratic matrix")
+            if spec.condition == "mirror":
+                require(float(r["odd"]) < 1e-8, key+" parity")
+            if spec.condition == "equal":
+                dual = training.Trial("half", spec.start, spec.d, spec.width, "S", spec.seed)
+                equal_error.append(np.max(abs(pred-archive[dual.identifier])))
+        require(len(equal_error) == 15 and max(equal_error) < 1e-7, "equal vs half-step")
+        jumps = read_rows(out/"local_jumps.csv")
+        require(len(jumps) == 10, "primary witnesses")
+        with np.load(out/"primary_weights.npz", allow_pickle=False) as params:
+            for r in jumps:
+                key = r["run"]
+                fit = next(f for f in fits if f["run"] == key)
+                names = ("a", "u") if r["model"] == "S" else ("a", "u", "v")
+                weights = tuple(params[key+"_"+block] for block in names)
+                stored = predict(test_points(int(fit["d"])), weights, float(fit["scale"]))
+                close(stored, archive[key], key+" checkpoint prediction")
+                require(float(r["relative_error"]) < 1e-4, key+" local jump")
+    for row in read_rows(out/"initialization_risk.csv"):
+        require(float(row["min_raw_variance"]) > 0., "raw predictive variance")
+        close(float(row["raw_theory"])**2,
+              float(row["centered_rmse"])**2 + float(row["even_variance"])+float(row["odd_variance"]),
+              "population mean squared error")
+    for r in read_rows(out/"fit_diagnostics.csv"):
+        if r["model"] == "S" and r["condition"] == "quartic":
+            close(float(r["actual_train_rms"]), float(r["quadratic_train_floor"]), "quartic floor")
+    disk = read_rows(out/"support.csv")
+    require(len(disk) == len(list(support.trials())) == 25, "disk counts")
+    expected_updates = support.C["epochs"] * int(np.ceil(support.C["n"]/support.C["batch"]))
+    with np.load(out/"support_predictions.npz", allow_pickle=False) as archive:
+        for row, spec in zip(disk, support.trials(), strict=True):
+            require(row["run"] == spec.identifier and int(row["updates"]) == expected_updates,
+                    "support fit checks")
+            p, q = archive[row["run"]]
+            close(q, (2 if spec.model == "MLP" else 4)*p, "radius prediction")
+            close(np.sqrt(np.mean((q/4-1)**2)), float(row["r2_raw"]), "support relative RMSE")
+    print(f"Verified {len(fits)} product fits and {len(disk)} disk fits. "
+          f"Maximum equal-factor discrepancy {max(equal_error):.3g}.")

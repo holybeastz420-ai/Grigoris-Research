@@ -2,6 +2,20 @@
 
 **Phase 2 decision, 31 December 2026.** [The circle rate follows from known results](phase2/02-rate-prior-work.md), including the fixed-target lower bound with arbitrary centers. The rectified-power parity identity also has direct precedent. [The contrast under study](phase2/01-weight-sharing.md) is the effect of repeating a projection on *exact recovery* with finitely many training directions, and how much of that prediction holds for finite trained networks. Treat the earlier priority assessment below as an archive.
 
+### Training and symmetry update
+
+[Follow-up search queries](phase2/search/init-queries.csv) and [159 returned title records](phase2/search/init-hits.csv) add nine arXiv and OpenAlex searches on initialization, output averaging, group symmetry and individual ReLU boundaries to the [44-query rate review](phase2/02-rate-prior-work.md). The break-hyperplane search returned the first 75 of 198 records. OpenAlex returned up to 20 per keyword search. Unrelated results in the logs are metadata only. All papers in this table were checked in the available full texts at the named passages. These were targeted checks, not full readings.
+
+| Closest precedent | Already established | Specific distinction in the [trained comparison](phase2/04-training-results.md) |
+|---|---|---|
+| [Lee et al., Corollary 1, Eqs. 14–16](https://arxiv.org/abs/1902.06720v4) | Predictive mean and covariance of wide linearized networks, including the random residual. | Evaluate the covariance for both product laws, including a singular shared Gram, and separate the two signs of the input. |
+| [Zhang et al., Theorems 2–4](https://arxiv.org/abs/1905.07777v3) and [Chen, Li and Lin, Proposition 4.1](https://arxiv.org/abs/2410.05626v1) | The prediction inherits the unlearned initial function. Subtracting it in the target is an established reduction. | Show positive pointwise residual variance on each unseen line for these features, with zero **even** shared residual variance on identifying pairs. Our centering subtracts a frozen copy. Our mirrored rows keep the output even and can have nonzero initial output. |
+| [Mei, Misiakiewicz and Montanari, §5 and Proposition 1](https://arxiv.org/abs/2102.13219v1) | Output symmetrization is projection onto invariants. Training with augmentation and invariant kernels are closely related. | Here the invariant subspace of the shared features consists of quadratics. The independent features can retain corners in the same invariant subspace. |
+| [Gerken and Kessel, Theorem 5.3](https://arxiv.org/abs/2403.03103v2) and [Nordenfors and Flinth, Theorem 2.3](https://arxiv.org/abs/2410.01452v2) | Ensemble predictions can respect the data symmetry while individual networks violate it. | We inspect single finite fits at opposite inputs, and use a row pairing that enforces symmetry within each fit. |
+| [Dereich and Kassing, Lemma 3.1](https://arxiv.org/abs/2108.05643v1) | Local derivative jumps characterize pieces contributed by ordinary shallow ReLUs. | The [weight inspection](phase2/04-mechanism.md) uses the first derivative of an even absolute product and the second derivative of a squared rectifier. These are elementary adaptations. |
+
+**Verdict after training.** No prior work found in this search stating the exact paired-line criterion together with the independent-product obstruction and testing the resulting distinction in ordinary, centered and mirrored individual fits. The open question about priority is narrow. Parity of rectified powers, group averaging, residual covariance and the circle rate all have substantial precedent. [Theorem 6](phase2/01-source-audit.md) serves as motivation. The evidence supports an exactness study under defined sampling and initialization assumptions. The [full-disk and quartic controls](phase2/04-training-results.md) argue against a general claim of improved performance from sharing. The earlier direct Google Scholar access gap still applies.
+
 ## Phase 1 · Attempts to rule out the five leading ideas
 
 31 December 2026 · [Ranking and all 16 candidates](ideas.md) · [Mathematical checks](analysis.md) · [Author ledger](papers.md)

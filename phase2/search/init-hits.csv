@@ -1,0 +1,160 @@
+id,date,title,url
+QI1,2024-10-08,On the Impacts of the Random Initialization in the Neural Tangent Kernel Theory,https://arxiv.org/abs/2410.05626v1
+QI1,2020-12-08,Analyzing Finite Neural Networks: Can We Trust Neural Tangent Kernel Theory?,https://arxiv.org/abs/2012.04477v3
+QI1,2024-12-07,Convergence analysis of wide shallow neural operators within the framework of Neural Tangent Kernel,https://arxiv.org/abs/2412.05545v3
+QI1,2024-02-25,Deep Neural Network Initialization with Sparsity Inducing Activations,https://arxiv.org/abs/2402.16184v1
+QI1,2026-02-05,How Controlling the Variance can Improve Training Stability of Sparsely Activated DNNs and CNNs,https://arxiv.org/abs/2602.05779v2
+QI1,2019-05-30,Generalization Bounds of Stochastic Gradient Descent for Wide and Deep Neural Networks,https://arxiv.org/abs/1905.13210v3
+QI1,2021-09-29,On the Provable Generalization of Recurrent Neural Networks,https://arxiv.org/abs/2109.14142v4
+QI1,2018-11-09,A Convergence Theory for Deep Learning via Over-Parameterization,https://arxiv.org/abs/1811.03962v5
+QI1,2024-01-07,A Gaussian Process Framework for Solving Forward and Inverse Problems Involving Nonlinear Partial Differential Equations,https://arxiv.org/abs/2401.03492v2
+QI1,2026-08-08,Correlation Flow in Deep Neural Networks,https://arxiv.org/abs/2608.08350v3
+QI2,2022-09-29,Restricted Strong Convexity of Deep Learning Models with Smooth Activations,https://arxiv.org/abs/2209.15106v1
+QI2,2023-09-08,Connecting NTK and NNGP: A Unified Theoretical Framework for Wide Neural Network Learning Dynamics,https://arxiv.org/abs/2309.04522v3
+QI3,2019-12-06,A priori generalization error for two-layer ReLU neural network through minimum norm solution,https://arxiv.org/abs/1912.03011v3
+QI3,2019-05-19,A type of generalization error induced by initialization in deep neural networks,https://arxiv.org/abs/1905.07777v3
+QI3,2023-05-30,Benign Overfitting in Deep Neural Networks under Lazy Training,https://arxiv.org/abs/2305.19377v1
+QI3,2025-05-08,Precise gradient descent training dynamics for finite-width multi-layer neural networks,https://arxiv.org/abs/2505.04898v1
+QI3,2026-11-07,On Generalization in Bilevel Least Squares with Overparameterized Neural Networks,https://arxiv.org/abs/2611.10803v1
+QI3,2022-05-26,A Framework for Overparameterized Learning,https://arxiv.org/abs/2205.13507v2
+QI3,2024-10-24,A Random Matrix Theory Perspective on the Spectrum of Learned Features and Asymptotic Generalization Capabilities,https://arxiv.org/abs/2410.18938v2
+QI4,2021-08-12,On minimal representations of shallow ReLU networks,https://arxiv.org/abs/2108.05643v1
+QI4,2025-04-27,Newton-Puiseux Analysis for Interpretability and Calibration of Complex-Valued Neural Networks,https://arxiv.org/abs/2504.19176v2
+QI4,2026-11-25,Exact Integration of ReLU-type Neural Networks for Solving PDEs,https://arxiv.org/abs/2611.34085v1
+QI4,2020-08-20,On transversality of bent hyperplane arrangements and the topological expressiveness of ReLU neural networks,https://arxiv.org/abs/2008.09052v2
+QI4,2023-07-25,Piecewise Linear Functions Representable with Infinite Width Shallow ReLU Neural Networks,https://arxiv.org/abs/2307.14373v1
+QI4,2021-11-17,Traversing the Local Polytopes of ReLU Neural Networks: A Unified Approach for Network Verification,https://arxiv.org/abs/2111.08922v2
+QI4,2024-08-04,Why Rectified Power Unit Networks Fail and How to Improve It: An Effective Field Theory Perspective,https://arxiv.org/abs/2408.02697v6
+QI4,2021-10-06,On Margin Maximization in Linear and ReLU Networks,https://arxiv.org/abs/2110.02732v4
+QI4,2025-01-13,Graph Neural Networks for Transmission Grid Topology Control: Busbar Information Asymmetry and Heterogeneous Representations,https://arxiv.org/abs/2501.07186v3
+QI4,2023-10-03,Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks,https://arxiv.org/abs/2310.02244v5
+QI4,2020-03-02,Reachability Analysis for Feed-Forward Neural Networks using Face Lattices,https://arxiv.org/abs/2003.01226v1
+QI4,2024-12-11,Local Identifiability of Networks with Nonlinear Node Dynamics,https://arxiv.org/abs/2412.08472v4
+QI4,2026-09-23,Minimal-Norm Univariate Two-Layer ReLU Classification: Exact Solutions and Global Optimality with Skip Connections,https://arxiv.org/abs/2609.28438v1
+QI4,2025-07-22,Navigation through Non-Compact Symmetric Spaces: a mathematical perspective on Cartan Neural Networks,https://arxiv.org/abs/2507.16871v1
+QI4,2025-09-15,Learning Neural Networks by Neuron Pursuit,https://arxiv.org/abs/2509.12154v2
+QI4,2021-06-09,"Ghosts in Neural Networks: Existence, Structure and Role of Infinite-Dimensional Null Space",https://arxiv.org/abs/2106.04770v2
+QI4,2026-12-03,Rescaling shapes the geometry and dynamics of learning in ReLU networks,https://arxiv.org/abs/2612.06200v1
+QI4,2025-07-14,Rethinking Inductive Bias in Geographically Neural Network Weighted Regression,https://arxiv.org/abs/2507.09958v4
+QI4,2019-09-07,Auto-GNN: Neural Architecture Search of Graph Neural Networks,https://arxiv.org/abs/1909.03184v2
+QI4,2026-05-07,AffineLens: Capturing the Continuous Piecewise Affine Functions of Neural Networks,https://arxiv.org/abs/2605.06218v3
+QI4,2018-06-03,Minnorm training: an algorithm for training over-parameterized deep neural networks,https://arxiv.org/abs/1806.00730v2
+QI4,2021-08-30,Multiscale modeling of inelastic materials with Thermodynamics-based Artificial Neural Networks (TANN),https://arxiv.org/abs/2108.13137v3
+QI4,2018-08-10,Immunological recognition by artificial neural networks,https://arxiv.org/abs/1808.03386v2
+QI4,2025-08-11,Barron Space Representations for Elliptic PDEs with Homogeneous Boundary Conditions,https://arxiv.org/abs/2508.07559v3
+QI4,2024-12-24,Hypergraph Attacks via Injecting Homogeneous Nodes into Elite Hyperedges,https://arxiv.org/abs/2412.18365v1
+QI4,2023-07-25,Finding Money Launderers Using Heterogeneous Graph Neural Networks,https://arxiv.org/abs/2307.13499v1
+QI4,2026-11-03,Sheaf-MPNN: A Library for Sheaf Neural Networks as Message Passing,https://arxiv.org/abs/2611.04670v2
+QI4,2019-12-12,An Efficient Explorative Sampling Considering the Generative Boundaries of Deep Generative Neural Networks,https://arxiv.org/abs/1912.05827v1
+QI4,2025-10-30,A Survey of Heterogeneous Graph Neural Networks for Cybersecurity Anomaly Detection,https://arxiv.org/abs/2510.26307v3
+QI4,2026-07-12,When does distribution shift break graph neural networks calibration?,https://arxiv.org/abs/2607.10804v1
+QI4,2025-09-07,High-Quality Tomographic Image Reconstruction Integrating Neural Networks and Mathematical Optimization,https://arxiv.org/abs/2509.06082v1
+QI4,2019-10-22,Global Capacity Measures for Deep ReLU Networks via Path Sampling,https://arxiv.org/abs/1910.10245v1
+QI4,2026-11-28,Class-balanced cuts as a regularizer for trees with local neural networks,https://arxiv.org/abs/2611.39119v2
+QI4,2026-05-22,Automatic-Differentiation-Enabled Finite Element Model Updating: Learning Constitutive Neural Networks from Structural Deformation Data,https://arxiv.org/abs/2606.05199v2
+QI4,2024-12-10,A Dynamical Systems-Inspired Pruning Strategy for Addressing Oversmoothing in Graph Neural Networks,https://arxiv.org/abs/2412.07243v1
+QI4,2020-11-28,Learning from Incomplete Features by Simultaneous Training of Neural Networks and Sparse Coding,https://arxiv.org/abs/2011.14047v2
+QI4,2025-04-25,A Model Zoo on Phase Transitions in Neural Networks,https://arxiv.org/abs/2504.18072v2
+QI4,2026-05-19,Constraint-Aware Physics-Informed Neural Networks for SEIR Reaction-Diffusion Epidemic Models with Vital Dynamics,https://arxiv.org/abs/2605.19886v1
+QI4,2026-06-30,Tropical Geometry as a Restricted Architecture for Physics-Informed Neural Networks: Applications in Nonlinear Fluid-Structure Examples,https://arxiv.org/abs/2607.00237v1
+QI4,2021-08-05,Efficient recurrent neural network methods for anomalously diffusing single particle short and noisy trajectories,https://arxiv.org/abs/2108.02834v1
+QI4,2020-04-22,QUANOS- Adversarial Noise Sensitivity Driven Hybrid Quantization of Neural Networks,https://arxiv.org/abs/2004.11233v2
+QI4,2025-01-25,Extracting Forward Invariant Sets from Neural Network-Based Control Barrier Functions,https://arxiv.org/abs/2501.15189v1
+QI4,2012-04-18,Monthly sunspot number time series analysis and its modeling through autoregressive artificial neural network,https://arxiv.org/abs/1204.3991v1
+QI4,2024-03-27,"Learning in PINNs: Phase transition, diffusion equilibrium, and generalization",https://arxiv.org/abs/2403.18494v2
+QI4,2026-06-12,CANN-EUCLID: unsupervised constitutive artificial neural network model discovery from full-field data,https://arxiv.org/abs/2606.14565v2
+QI4,2020-12-01,NEAT: Non-linearity Aware Training for Accurate and Energy-Efficient Implementation of Neural Networks on 1T-1R Memristive Crossbars,https://arxiv.org/abs/2012.00261v1
+QI4,2021-10-18,Coherent oscillations in balanced neural networks driven by endogenous fluctuations,https://arxiv.org/abs/2110.09439v1
+QI4,2025-03-07,Bypassing the static input size of neural networks in flare forecasting by using spatial pyramid pooling,https://arxiv.org/abs/2503.05293v1
+QI4,2026-08-20,Learning piecewise-smooth dynamical systems,https://arxiv.org/abs/2608.19785v1
+QI4,2021-07-16,"An Uncertainty-Aware, Shareable and Transparent Neural Network Architecture for Brain-Age Modeling",https://arxiv.org/abs/2107.07977v1
+QI4,2022-04-15,"Topology-based Phase Identification of Bulk, Interface, and Confined Water using Edge-Conditioned Convolutional Graph Neural Network",https://arxiv.org/abs/2204.07633v1
+QI4,2026-06-27,On Surrogate Modeling of Static Response of AM Short-Fiber Thermoplastics Using Graph Neural Networks,https://arxiv.org/abs/2606.28996v1
+QI4,2026-03-10,Physics-structured cooperative neural network for baseline-free nuclear mass modeling,https://arxiv.org/abs/2603.09747v2
+QI4,2020-04-06,Absorbing phase transition with a continuously varying exponent in a quantum contact process: a neural network approach,https://arxiv.org/abs/2004.02672v4
+QI4,2021-10-18,Graph Convolution Neural Network For Weakly Supervised Abnormality Localization In Long Capsule Endoscopy Videos,https://arxiv.org/abs/2110.09110v1
+QI4,2019-04-04,Identifying Exoplanets with Deep Learning III: Automated Triage and Vetting of TESS Candidates,https://arxiv.org/abs/1904.02726v2
+QI4,2019-05-27,Interpretable deep Gaussian processes with moments,https://arxiv.org/abs/1905.10963v3
+QI4,2025-04-07,asKAN: Active Subspace embedded Kolmogorov-Arnold Network,https://arxiv.org/abs/2504.04669v2
+QI4,2022-11-12,Li-rich Giants Identified from LAMOST DR8 Low-Resolution Survey,https://arxiv.org/abs/2211.06608v1
+QI4,2026-10-07,STORK: Spatio-Temporal Observation of uterine contRactions via neural networKs,https://arxiv.org/abs/2610.09598v1
+QI4,2023-05-27,Inferring Individual Direct Causal Effects Under Heterogeneous Peer Influence,https://arxiv.org/abs/2305.17479v3
+QI4,2021-08-24,The staircase property: How hierarchical structure can guide deep learning,https://arxiv.org/abs/2108.10573v2
+QI4,2025-10-11,Universal Analog Computation: Fraïssé Limits of Dynamical Systems,https://arxiv.org/abs/2510.10184v2
+QI4,2023-06-08,On the Identification and Optimization of Nonsmooth Superposition Operators in Semilinear Elliptic PDEs,https://arxiv.org/abs/2306.05185v2
+QI4,2023-10-18,Hetero$^2$Net: Heterophily-aware Representation Learning on Heterogenerous Graphs,https://arxiv.org/abs/2310.11664v1
+QI4,2026-07-08,Bayesian Optimization of Genetic Algorithm Hyperparameters in a Multi-Fidelity Framework for Efficient Lattice Material Design,https://arxiv.org/abs/2607.07289v1
+QI4,2023-12-11,A GAN Approach for Node Embedding in Heterogeneous Graphs Using Subgraph Sampling,https://arxiv.org/abs/2312.06519v2
+QI4,2022-10-27,Rethinking the Reverse-engineering of Trojan Triggers,https://arxiv.org/abs/2210.15127v1
+QI4,2007-09-21,Dynamics of proteins: Light scattering study of dilute and dense colloidal suspensions of eye lens homogenates,https://arxiv.org/abs/0709.3536v1
+QI4,2023-01-17,Heterogeneous Multi-Robot Reinforcement Learning,https://arxiv.org/abs/2301.07137v1
+QI4,2025-12-18,CARONTE: a Physics-Informed Extreme Learning Machine-Based Algorithm for Plasma Boundary Reconstruction in Magnetically Confined Fusion Devices,https://arxiv.org/abs/2512.16689v1
+QI4,2019-11-06,Graph Transformer Networks,https://arxiv.org/abs/1911.06455v2
+QI4,2024-04-26,FTL: Transfer Learning Nonlinear Plasma Dynamic Transitions in Low Dimensional Embeddings via Deep Neural Networks,https://arxiv.org/abs/2404.17466v1
+QI4,2023-09-20,Heterogeneous Entity Matching with Complex Attribute Associations using BERT and Neural Networks,https://arxiv.org/abs/2309.11046v1
+QI4,2023-05-09,(433) Eros and (25143) Itokawa surface properties from reflectance spectra,https://arxiv.org/abs/2305.05700v1
+QI5,2024-06-10,Equivariant Neural Tangent Kernels,https://arxiv.org/abs/2406.06504v2
+QI5,2024-03-05,Emergent Equivariance in Deep Ensembles,https://arxiv.org/abs/2403.03103v2
+QI5,2024-10-02,Ensembles provably learn equivariance through data augmentation,https://arxiv.org/abs/2410.01452v2
+QI5,2021-02-25,Learning with invariances in random features and kernel models,https://arxiv.org/abs/2102.13219v1
+QI5,2021-05-21,Properties of the After Kernel,https://arxiv.org/abs/2105.10585v3
+OI1,2021,The Recurrent Neural Tangent Kernel,https://doi.org/10.48550/arxiv.2006.10246
+OI1,2020,Tensor Programs II: Neural Tangent Kernel for Any Architecture,https://doi.org/10.48550/arxiv.2006.14548
+OI1,2019,"Scaling Limits of Wide Neural Networks with Weight Sharing: Gaussian Process Behavior, Gradient Independence, and Neural Tangent Kernel Derivation",https://doi.org/10.48550/arxiv.1902.04760
+OI1,2019,A type of generalization error induced by initialization in deep neural networks,https://doi.org/10.48550/arxiv.1905.07777
+OI1,2022,Neural Tangent Kernel Analysis of Deep Narrow Neural Networks,https://doi.org/10.48550/arxiv.2202.02981
+OI1,2026,The Neural Tangent Kernel for Classification,https://doi.org/10.48550/arxiv.2605.17606
+OI1,2022,Representation Learning via Quantum Neural Tangent Kernels,https://doi.org/10.1103/prxquantum.3.030323
+OI1,2020,Disentangling Trainability and Generalization in Deep Neural Networks,https://doi.org/10.48550/arxiv.1912.13053
+OI1,2020,Deep learning versus kernel learning: an empirical study of loss landscape geometry and the time evolution of the Neural Tangent Kernel,https://doi.org/10.48550/arxiv.2010.15110
+OI1,2022,Neural Networks as Kernel Learners: The Silent Alignment Effect,https://doi.org/10.48550/arxiv.2111.00034
+OI1,2026,Topological Neural Tangent Kernel,https://doi.org/10.48550/arxiv.2605.01110
+OI1,2021,Tensor Programs IIb: Architectural Universality of Neural Tangent Kernel Training Dynamics,https://doi.org/10.48550/arxiv.2105.03703
+OI1,2022,"""Lossless"" Compression of Deep Neural Networks: A High-Dimensional Neural Tangent Kernel Approach",https://doi.org/10.52202/068431-0273
+OI1,2021,On the geometry of generalization and memorization in deep neural networks,https://doi.org/10.48550/arxiv.2105.14602
+OI1,2022,Applications of neural tangent kernel theory in deep learning,https://doi.org/10.17760/d20439229
+OI1,2021,On Interpretability of Artificial Neural Networks: A Survey,https://doi.org/10.1109/trpms.2021.3066428
+OI1,2021,Feature Learning in Infinite-Width Neural Networks,https://doi.org/10.48550/arxiv.2011.14522
+OI1,2019,A Fine-Grained Spectral Perspective on Neural Networks,https://doi.org/10.48550/arxiv.1907.10599
+OI1,2026,Exact spectral allocation in Fourier-feature neural tangent kernels,https://doi.org/10.21203/rs.3.rs-11338822/v1
+OI1,2020,Enhanced Recurrent Neural Tangent Kernels for Non-Time-Series Data,https://doi.org/10.48550/arxiv.2012.04859
+OI2,2026,Cryptanalytic Extraction of Isolated Bias-Free GLU Feed-Forward Blocks by Antipodal Separation,https://doi.org/10.48550/arxiv.2608.06631
+OI2,2026,Kernelized Linear Attention: Breaking the Capacity Wall with Symmetric Cones,https://doi.org/10.48550/arxiv.2607.17419
+OI2,2026,Feature Superposition in Neural Networks: From Theory to Practice,https://doi.org/10.48550/arxiv.2609.06862
+OI2,2025,Wasserstein Distributionally Robust Shallow Convex Neural Networks,https://doi.org/10.1287/ijoo.2024.0048
+OI2,2024,An exact branch-and-price-and-cut algorithm for a practical dial-a-ride problem,https://openalex.org/W7148212886
+OI2,2026,Homomorphic Federated Learning of Quantum Neural Networks in the Unit-Quaternion Representation,https://doi.org/10.48550/arxiv.2609.30581
+OI2,2024,A Reinforcement Learning Approach for Dynamic Rebalancing in Bike-Sharing Systems,https://openalex.org/W7148219161
+OI2,2024,Generalized Dial-A-Ride Problem on Road Networks with Time-dependent Travel Times,https://openalex.org/W7148184191
+OI2,2026,Cryptanalytic Extraction on a Single Full Transformer Block with Arbitrary Precision,https://doi.org/10.48550/arxiv.2611.39341
+OI2,2026,Polar Coordinates and Harmonic Embeddings: Geometry-Aware Neural Computation,https://doi.org/10.5281/zenodo.21796002
+OI2,2026,"Algebraic, Spectral, Topological, and Continuum Constructions for Generative Neural Compression: 55 Core-Lean 4 Declarations, Task-Period-p RoPE Harmonic Resonance, 2-Unitary Cayley-Dirac Sheaves, and Sub-5-Kilobit Zero-PRNG Decoders",https://doi.org/10.5281/zenodo.24916026
+OI2,2026,Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M,https://doi.org/10.48550/arxiv.2612.13092
+OI2,2026,Depth and Error Correction in Attention,https://doi.org/10.5281/zenodo.24540395
+OI2,2026,Full Parameter Extraction on Multilayer Transformers with Discrete Token-ID Inputs,https://doi.org/10.48550/arxiv.2612.30743
+OI2,2026,"CT — Metatron: Geometry, Constitution, and the Instrumental Science of Causal Measurement",https://doi.org/10.5281/zenodo.25384800
+OI2,2026,Noise-shaped Sampling and Annealing for Scalable On-the-edge Training of Binary and Ternary AI Models,https://doi.org/10.48550/arxiv.2610.22621
+OI2,2026,Reachability is not enough: Diagnosing long-range behavior in GNNs,https://doi.org/10.48550/arxiv.2609.33674
+OI2,2026,Full-parameter Extraction of GPT-2,https://doi.org/10.48550/arxiv.2612.10948
+OI2,2026,Can Quantum Machine Learning Outperform Classical Methods? An Automated Benchmarking Framework for Smart Grid Security,https://openalex.org/W7203956749
+OI2,2026,Math for AI safety: an invitation for mathematicians,https://doi.org/10.48550/arxiv.2609.15289
+OI3,2026,Feature Superposition in Neural Networks: From Theory to Practice,https://doi.org/10.48550/arxiv.2609.06862
+OI3,2024,"Learning from higher-order correlations, efficiently: hypothesis tests, random features, and neural networks",https://doi.org/10.52202/079017-2495
+OI3,2026,A survey of theory-grounded interpretability for deep neural networks,https://doi.org/10.1007/s44443-026-01061-2
+OI3,2025,"Learning from higher-order statistics, efficiently: hypothesis tests, random features, and neural networks",https://doi.org/10.1088/1742-5468/adeb6b
+OI3,2025,Deep Neural Networks and Brain Alignment: Brain Encoding and Decoding (Survey),https://doi.org/10.48550/arxiv.2307.10246
+OI3,2026,Canonical Minimal Polynomial Invariants from Noisy Data via Adaptive Sparse Nullspace Recovery and Gröbner Basis,https://doi.org/10.5281/zenodo.21836793
+OI3,2017,"Sparsity, redundancy and robustness in artificial neural networks for learning and memory",https://doi.org/10.70675/ad183481zd6eez4670zbd4cz6df5ab2e39ab
+OI3,2026,Physics Informed Neural Networks for Inverse Problems involving the heat equation,https://doi.org/10.15495/epub_ubt_00009758
+OI3,2026,Advanced state estimation in distribution networks using graph and physics-informed neural networks,https://openalex.org/W7133583679
+OI3,2026,Spatiotemporal Elements (SET) and Translate Neural Networks (TNN): Liquid-Metal Morphological Computing from Physical Particle Dynamics to Differentiable 3D Neural Architectures,https://doi.org/10.5281/zenodo.25128516
+OI3,2026,WallpaperNet: A General Blueprint for Wallpaper-Group-Equivariant Graph Neural Networks,https://doi.org/10.48550/arxiv.2611.39891
+OI3,2026,LoRA's Second Descent Extends Beyond Parameter Parity,https://doi.org/10.48550/arxiv.2610.04507
+OI3,2018,Exact and soft recovery of structured signals from atomic and total variation norm regularization,https://doi.org/10.14279/depositonce-7550
+OI3,2026,Map-Level Inference of Primordial Gravitational Waves from the CMB with Spherical Neural Networks,https://doi.org/10.48550/arxiv.2611.24939
+OI3,2026,"Layer-Wise Pruning, Automated Hyperparameter Tuning, and Precision-Aware Quantization for Neural Network Compression",https://doi.org/10.7274/35183311
+OI3,2026,A Representation-Based Sum-Product Neural Network for Higgs Boson Event Classification,https://doi.org/10.58830/ozgur.pub1403.c5646
+OI3,2026,Differentiable Kernel Methods with Error Certificates for Deep Learning Pipelines,https://doi.org/10.2139/ssrn.7415858
+OI3,2026,"QIRĀN-EIDOLITH v4: Hereditary Search, State-History Recovery, Exact Neutral-Corridor Compilation, and Reusable Evidence for Recursive Self-Improvement",https://doi.org/10.5281/zenodo.23438283
+OI3,2026,Neural LoFi with Backward Coupling: A Spectral Theory of Cross-Layer Feature Learning,https://doi.org/10.48550/arxiv.2610.32849
+OI3,2026,Scalable Spatiotemporal Inference with Biased Scan Attention Transformer Neural Processes,https://doi.org/10.48550/arxiv.2506.09163

@@ -73,3 +73,63 @@ def kernel_figure(out):
     cx.legend(loc="upper right", borderaxespad=.2)
     cx.grid(axis="x")
     save(fig, out/"kernels.png")
+
+
+def training_figures(out):
+    """Mean raw error with matched settings, then one complete angular slice."""
+    summary = read_rows(out/"fit_summary.csv")
+    fig, axes = plt.subplots(1, 3, figsize=(11.9, 3.7))
+    for ax, d in zip(axes, (2, 3, 5)):
+        for model, label, col in (("I", "Independent", RED), ("S", "Shared", BLUE)):
+            for start, ls, mk in (("ordinary", "-", "o"), ("centered", "--", "s")):
+                group = [r for r in summary if r["condition"] == "main"
+                         and r["start"] == start and int(r["d"]) == d and r["model"] == model]
+                x = numbers(group, "width")
+                y = numbers(group, "raw")
+                ax.fill_between(x, numbers(group, "raw_lo"), numbers(group, "raw_hi"),
+                                color=col, alpha=.09, linewidth=0)
+                ax.plot(x, y, ls=ls, marker=mk, ms=4.5, label=label+", "+start, color=col,
+                        markerfacecolor=col if start == "ordinary" else "white")
+        ax.set_xscale("log", base=4)
+        ax.set_xticks(x, [f"{int(j):,}" for j in x])
+        ax.grid(axis="y")
+        ax.set(title=f"d = {d}    ·    {2*d*d} training inputs", xlabel="Width",
+               ylim=(0, {2:.2, 3:.36, 5:.43}[d]))
+    axes[0].set_ylabel("Single-pass test RMSE")
+    handles, labels = axes[0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="upper center", ncol=4)
+    fig.subplots_adjust(wspace=.26, left=.062, right=.988, top=.78, bottom=.155)
+    save(fig, out/"widths.png")
+
+    # First seed in the protocol, never selected by performance.
+    from core import SEEDS, CONFIG, test_points, target
+    width = CONFIG["training"]["control_width"]
+    seed = SEEDS[0]
+    pts = test_points(2)
+    angles = np.degrees(np.arctan2(pts[:, 1], pts[:, 0])) % 360.
+    truth = target(pts, "mixed")
+    fig, axes = plt.subplots(1, 2, figsize=(11.9, 3.5), sharey=True)
+    extremes = []
+    with np.load(out/"fits_predictions.npz", allow_pickle=False) as archive:
+        for ax, model, label, col in zip(axes, ("I", "S"), ("Independent factors", "Shared factor"),
+                                         (RED, BLUE)):
+            pred = archive[f"main_ordinary_2_{width}_{model}_{seed}"]
+            raw = pred - truth
+            even = .5*(pred+np.roll(pred, len(pts)//2))-truth
+            ax.axhline(0., color="#9da5ac", lw=1.)
+            ax.plot(angles, raw, color=col, label="Single pass", lw=1.7)
+            ax.plot(angles, even, color=INK, ls="--", label="Average of opposite inputs", lw=1.6)
+            ax.scatter(np.arange(0, 360, 45), np.zeros(8), s=20, marker="o", edgecolors=INK,
+                       facecolors="white", zorder=4, label="Training directions")
+            extremes.extend([np.max(np.abs(raw)), np.max(np.abs(even))])
+            ax.set_xticks(np.arange(0, 361, 45))
+            ax.set(title=label, xlim=(-2, 362), xlabel="Angle (degrees)")
+            ax.grid(axis="x")
+    axes[0].set_ylim(-1.08*max(extremes), 1.08*max(extremes))
+    axes[0].set_ylabel("Signed prediction error")
+    handles, labels = axes[0].get_legend_handles_labels()
+    from matplotlib.lines import Line2D
+    handles[0] = Line2D([], [], color=MUTED, lw=1.8)
+    fig.legend(handles, labels, loc="upper center", ncol=3)
+    fig.subplots_adjust(wspace=.06, left=.062, right=.99, top=.78, bottom=.16)
+    save(fig, out/"angles.png")
