@@ -1,0 +1,40 @@
+{
+  "seeds": [17, 29, 43, 71, 101],
+  "directions_per_half": 2048,
+  "test_seed_base": 48701,
+  "target_seed_base": 271828,
+  "kernel": {
+    "dimensions": [2, 3, 5, 8],
+    "jacobian_widths": [64, 512, 4096, 65536],
+    "circle_sizes": [5, 6, 7, 8, 9, 12, 16, 24, 32, 48, 64, 96, 127, 128, 192, 256, 384, 512],
+    "irregular_sizes": [16, 32, 64, 128, 256],
+    "pinv_rtol": 1e-12,
+    "quadrature_nodes": 24,
+    "alias_cutoff": 16384
+  },
+  "training": {
+    "dimensions": [2, 3, 5],
+    "widths": [64, 256, 1024, 4096],
+    "control_width": 1024,
+    "primary_dimension": 5,
+    "gd_step_fraction": 0.8,
+    "gd_steps": 10000,
+    "adam_step_numerator": 0.1,
+    "adam_steps": 2000,
+    "train_stop_rms": 1e-7,
+    "train_fit_rms": 1e-5,
+    "minimum_difference": 0.01,
+    "perturbation_radians": 0.15
+  },
+  "support": {
+    "width": 256,
+    "n": 20000,
+    "epochs": 50,
+    "batch": 256,
+    "adam_step": 0.0001,
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.999,
+    "adam_epsilon": 1e-8,
+    "test_radii": [1.0, 2.0]
+  }
+}
