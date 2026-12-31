@@ -37,9 +37,9 @@ Every quadratic term has one leg in the row space of $D$. If $P$ projects onto $
 
 ### A diagnostic family
 
-Let $x$ be standard Gaussian and $z=Ux$ for a fixed orthogonal $U$. Each edge $e=\{i,j\}$ in a simple weighted graph defines one output $f_e(x)=\sqrt{w_e}z_i z_j$ with $i\ne j$ and $w_e>0$. An output isometry preserves the total squared loss. Work in the latent basis when writing the entries of $P$. Allow enough hidden units to cancel the tied linear skip. The current sufficient-width guess is $m\geq |E|+d$.
+Let $x$ be standard Gaussian and $z=Ux$ for a fixed orthogonal $U$. Each edge $e=\{i,j\}$ in a simple weighted graph defines one output $f_e(x)=\sqrt{w_e}z_i z_j$ with $i\ne j$ and $w_e>0$. An output isometry preserves the total squared loss. Work in the latent basis when writing the entries of $P$. Allow enough hidden units to cancel the tied linear skip. The proposed sufficient width is $m\geq |E|+d$.
 
-**Working conjecture, not a result.** For total population squared error, the optimal value at shared rank at most $r$ may be
+**Initial conjecture, examined below.** For total population squared error, the optimal value at shared rank at most $r$ may be
 
 $$
 R^*(r)=\min_{S\subseteq [d],\,|S|\leq r}
@@ -50,31 +50,44 @@ In words, choose up to $r$ variables. The predicted price of compression is the 
 
 **Illustration of the conjecture.** Compare three unit-weight edges sharing a center with three disjoint unit-weight edges in six dimensions. At $r=1$ the predicted total residuals are 0 and 2. Each individual target is a single product in either graph. A random rotation hides the coordinate pattern from the fitted model. These are analytic predictions, with no runs behind them.
 
-### Reasoning to carry forward
+### Pressure test of M · 31 December
 
-1. For fixed $D$, isolate the missing quadratic component on its nullspace. Under a Gaussian, orthogonality of centered quadratic forms suggests an unavoidable contribution $w_{ij}(p_{ii}p_{jj}+p_{ij}^2)$ per edge. Check the factor of two when using a symmetric coefficient rather than a Hessian, and track trace error when the intercept is unavailable.
-2. A rank-$(d-r)$ orthogonal projection defines a projection determinantal point process on omitted coordinates. Its pair inclusion probability is $p_{ii}p_{jj}-p_{ij}^2$. The sign difference suggests splitting the lower bound into expected omitted-edge weight and a nonnegative $2\sum_e w_e p_{ij}^2$ term. A second possible route rounds the diagonal by varying two entries with fixed sum. Both mathematical devices are established techniques. Their relevance to this target family needs a prior-work check.
-3. A coordinate choice should realize each covered edge with one product. Rows with a zero multiplicative factor can compensate the linear skip across outputs. Check the construction against the precise published parameterization. If the best coordinate set has a unique positive gap, near-optimal loss may force the learned subspace close to it. That possible stability result is more useful than an existence claim alone.
-4. Separate the minimum over subspaces from the residual for a fitted model. If a model misses the proposed floor, test insufficient $m$, regularization, missed subspace and optimization error individually. Enumerating covers is an oracle for small graphs, not a proposed scalable solver.
+**Screening derivation.** This checks whether the conjecture above is plausible enough to rank. It has not been numerically verified or independently reviewed. The relevant prior results and why several components are standard are in [novelty.md](novelty.md). Here r denotes the compressed dimension (called ℓ in the paper), never the shrinkage ratio. Use the bias-free core and total squared error, with unrestricted real weights. Assume $0\le r\le d$. Rotate to the latent coordinates. An isometric output embedding preserves lower bounds by projection and upper bounds by composing the readout.
 
-**Limits.** The simple sum uses orthogonal output coefficients. Correlated outputs can cancel, repeated variables introduce diagonal terms, and non-Gaussian fourth moments can change the geometry. At small $m$ a second constraint comes from the dimension of the output span. The shared-rank and hidden-width limits need not combine by a simple rule. LayerNorm inside the branches, as in [the survey's example, App. S.2.2](https://arxiv.org/abs/2504.13112), invalidates direct use of the quadratic calculation. A claim about the full normalized architecture would be premature.
+**First try to refute the interpretation.** The exact threshold alone is easy. The product of two linear forms restricted to a vector space vanishes identically only if one vanishes there. Thus each exactly fitted edge requires at least one coordinate vector in the row space. The graph analogy predates this proposal. Also the problem can be trivial if one output can mix the edges, or if hidden width is binding. An exact-fit example by itself would be weak.
 
-### Closest work located so far
+**Could a dense projection win at positive error?** Enlarge a deficient row space to dimension r for a lower bound. Write $P$ for the projection onto its orthogonal complement, $Q=I-P$, and $p_{ij}=P_{ij}$. For edge ij omit the square root weight temporarily and write $T=(e_i e_j^T+e_j e_i^T)/2$. For any residual matrix $R=T-H$, $PRP=PTP$. The linear skip cannot help by symmetry of the Gaussian. Expanding four Gaussian factors gives
 
-This is an overlap log. Only the entries labeled **read** support paper-level comparisons. Other rows identify what still has to be ruled out.
+$$
+\mathbb E (z^T R z)^2=2\|R\|_F^2+(\operatorname{tr}R)^2,\qquad
+2\|PTP\|_F^2=p_{ii}p_{jj}+p_{ij}^2,\qquad \operatorname{tr}(PTP)=p_{ij}.
+$$
 
-| Work and depth | Overlap | Difference or unresolved risk |
-|---|---|---|
-| [Cheng et al., MONet](https://arxiv.org/abs/2401.17992) · read | Exactly the shared projection and the shrinkage question. | Its monomial construction and accuracy sweep leave simultaneous approximation error for a multi-output target unresolved. This is the main anchor. |
-| [Chrysos et al., PDC](https://arxiv.org/abs/2104.07916) · read | Coupling and decoupling factors changes attainable polynomial coefficients. | The comparison varies factors across degrees. M fixes degree two and varies a subspace shared across outputs. |
-| [Chrysos et al., Hadamard survey](https://arxiv.org/abs/2504.13112) · read | Discusses rank and shows normalization in a Mu-Layer implementation. | It motivates the constraint and narrows where the proposed calculation applies. |
-| [Ta et al., low-rank adaptation in MONet](https://doi.org/10.1109/CVPR52734.2025.02267) · abstract | Same named architecture and low-rank factors. | The abstract concerns incremental learning and forgetting. Check whether the full text also bounds the function class under branch compression. |
-| [Identifiability of Deep Polynomial Neural Networks](https://arxiv.org/abs/2506.17093) · abstract | Algebraic characterization of polynomial parameterizations. | Generic parameter recovery and minimum approximation error for structured targets are different questions. A rank or variety characterization inside could still subsume part of M. |
-| [Independent sets and isotropic spaces](https://arxiv.org/abs/1904.03950v2) · title in M2/M3 | Direct connection between graphs and vanishing restrictions of forms. | High risk for the **zero-error threshold**. Check alternating versus symmetric forms, and whether a quantitative weighted approximation or stability theorem is already present. |
-| [Wang, UW thesis on polynomial vision and compression](https://minds.wisc.edu/items/531bdb12-2f20-4a5f-bee6-a79d9aec6f24) · title | Same research setting and compression vocabulary. | Check exactly what is tied across blocks and what is limited inside one block. No inference about the thesis results yet. |
-| [Tucker decomposition for interpretable neural ODEs](https://openreview.net/forum?id=1AmGKznxyD) · record | Polynomial vector fields and latent ranks. | Particularly relevant to a possible reproduction. The full workshop PDF was inaccessible. |
+The mixed residual blocks optimally vanish. For fixed trace on Q, equal diagonal entries minimize the squared norm. Minimize $2r a^2+(p_{ij}+ra)^2$ to get $QRQ=-p_{ij}Q/(r+2)$. The r=0 case is direct. Consequently the per-edge floor with this full-rank branch is
 
-Also retained in [papers.md](papers.md) are leads on bilinear MLPs, tensor recompression, second-order RNNs and tree tensor networks. Search still needs to distinguish the simultaneous zero set, approximation under an input law, and recovery from examples. None of the rows rules out prior work conclusively.
+$$
+w_{ij}\left(p_{ii}p_{jj}+p_{ij}^2+\frac{2p_{ij}^2}{r+2}\right).
+$$
+
+An intercept removes only the final term. Dropping it accidentally gives an incorrect fixed-branch formula for the published core. Equality for all edges at an arbitrary fixed branch is possible at $m\ge dr+d$. The products of each coordinate with each row-space basis form span every quadratic with $PHP=0$. Use d extra rows with B zero and A the coordinate basis to cancel each output's linear part through C. This is a sufficient construction. A smaller width suffices at the global optimum.
+
+**Rounding and recovery.** The numbers $s_i=p_{ii}$ lie in $[0,1]$ and sum to $d-r$. For any two fractional entries, slide them in opposite directions to either endpoint of the feasible interval. Choose endpoint probabilities that preserve both means. At least one entry becomes integral. The expected product of this pair decreases by the variance of the displacement. All other expected pair products stay fixed in this step. Iteration therefore produces an omitted set O of size $d-r$ with inclusion probabilities $s_i$ and expected omitted cost at most $\sum w_{ij}s_i s_j$. This is no larger than the loss bound above. Conversely, project onto the complement of a minimum-cost O. For each covered edge use its selected variable in BD and its other variable in A, route it to its output, and cancel the skip with at most d extra rows as above. Missed edges each cost their weight. This closes the proposed global formula for $m\ge |E|+d$ without any premise that optimization finds it.
+
+If the best omitted set $O_*$ is unique with gap $\Delta>0$ to the second best, loss within $\epsilon$ of optimum implies $\Pr(O\ne O_*)\le\epsilon/\Delta$. For a rank-r branch,
+
+$$
+\|P-P_*\|_F^2=2\sum_{i\notin O_*}p_{ii}
+=2\mathbb E |O\setminus O_*|\le 2\min(r,d-r)\,\epsilon/\Delta.
+$$
+
+This controls the projector only. If the fitted branch has deficient rank the argument controls its completion. If sets tie, even exact fits need not recover a coordinate subspace. For one edge in three coordinates choose a rank-two space containing its first endpoint and any linear combination of the other two coordinates.
+
+**Counterexamples and controls.**
+
+- Collapse the four unit edges of a complete bipartite 2 by 2 graph into one output. The target $(z_1+z_2)(z_3+z_4)$ has the same energy 4. One compressed direction suffices with a skip-cancelling unit, whereas separate outputs leave error 2 at r=1. The orthogonality restriction matters. For a full-column-rank output map the unmixed optimum times the extreme squared singular values brackets the mixed optimum by left inversion and forward composition.
+- On uniformly signed coordinate axes of radius $\sqrt d$ in the latent basis, covariance is still identity but every off-diagonal target is zero. Even the weighted optimum fails. Conversely on the sphere of radius $\sqrt d$, the fourth moment scales the pure quadratic loss by $d/(d+2)$ and the sign symmetry remains. Distinguish these two tests.
+- With one unit and one edge the tied skip cannot vanish without killing the product. Scaling A down by t and B up by $1/t$ takes the error to zero without attaining it. **Infimum and minimum differ.** More generally with unit weights the infimum at arbitrary m is $\max(R^*(r), |E|-m)$ where $R^*$ is the cover value. The output span has dimension at most m and the target outputs are orthonormal in mean square. Keep up to m covered edges from an optimal set and scale away their skips to approach the bound. This argument does not settle unequal weights at small m.
+- A real [normalized block](https://arxiv.org/abs/2504.13112) or a second layer need not satisfy the same restrictions. The open learning question is whether an observed excess error actually tracks subspace selection once width, weight growth and fitting error are accounted for.
 
 ### Possible small reproduction
 

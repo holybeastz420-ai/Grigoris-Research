@@ -1,0 +1,210 @@
+id,posted,title,url
+M8,2009-06-13,Weight of quadratic forms and graph states,https://arxiv.org/abs/0906.2488v3
+M9,2019-10-29,The Quantum Alternating Operator Ansatz on Maximum k-Vertex Cover,https://arxiv.org/abs/1910.13483v2
+M9,2014-09-22,Lift & Project Systems Performing on the Partial-Vertex-Cover Polytope,https://arxiv.org/abs/1409.6365v3
+M9,2026-05-11,Randomized Max-Vertex-Coverage Interdiction under Matroid Constraints,https://arxiv.org/abs/2605.10526v2
+M10,2024-04-15,Divisible design graphs from the symplectic graph,https://arxiv.org/abs/2404.09902v1
+M10,2015-04-04,Double Covers of Symplectic Dual Polar Graphs,https://arxiv.org/abs/1504.01067v2
+M10,2007-01-29,On the Pauli graphs of N-qudits,https://arxiv.org/abs/quant-ph/0701211v3
+M10,2019-04-08,From independent sets and vertex colorings to isotropic spaces and isotropic decompositions,https://arxiv.org/abs/1904.03950v2
+M10,2022-05-30,Embedding Graphs on Grassmann Manifold,https://arxiv.org/abs/2205.15068v1
+M10,2011-09-09,Velocity Polytopes of Periodic Graphs and a No-Go Theorem for Digital Physics,https://arxiv.org/abs/1109.1963v3
+M10,2010-09-20,Pauli graphs when the Hilbert space dimension contains a square: why the Dedekind psi function ?,https://arxiv.org/abs/1009.3858v2
+M10,2016-04-06,Linear Weingraten factorable surfaces in isotropic spaces,https://arxiv.org/abs/1604.01522v1
+M10,2026-11-20,"Symplectic Matroids, Stabilizer Codes, and Quantum Secret-Sharing",https://arxiv.org/abs/2611.27300v2
+M10,2026-09-25,The planted tensor problem over finite fields: algorithms and cryptography,https://arxiv.org/abs/2609.31256v1
+M11,2019-11-25,Projective Quadratic Regression for Online Learning,https://arxiv.org/abs/1911.10658v1
+E6,2025-04-15,Divergence of Empirical Neural Tangent Kernel in Classification Problems,https://arxiv.org/abs/2504.11130v2
+E6,2021-05-08,Tensor Programs IIb: Architectural Universality of Neural Tangent Kernel Training Dynamics,https://arxiv.org/abs/2105.03703v1
+E6,2024-04-19,The Positivity of the Neural Tangent Kernel,https://arxiv.org/abs/2404.12928v1
+E6,2019-10-15,"Neural tangent kernels, transportation mappings, and universal approximation",https://arxiv.org/abs/1910.06956v2
+E6,2023-02-03,Beyond the Universal Law of Robustness: Sharper Laws for Random Features and Neural Tangent Kernels,https://arxiv.org/abs/2302.01629v2
+E6,2020-10-28,Deep learning versus kernel learning: an empirical study of loss landscape geometry and the time evolution of the Neural Tangent Kernel,https://arxiv.org/abs/2010.15110v1
+E6,2025-05-27,Universal Value-Function Uncertainties,https://arxiv.org/abs/2505.21119v2
+E6,2025-11-14,STONE: Pioneering the One-to-N Universal Backdoor Threat in 3D Point Cloud,https://arxiv.org/abs/2511.11210v3
+E6,2021-06-16,Locality defeats the curse of dimensionality in convolutional teacher-student scenarios,https://arxiv.org/abs/2106.08619v3
+E6,2024-07-31,TASI Lectures on Physics for Machine Learning,https://arxiv.org/abs/2408.00082v1
+E6,2022-06-09,Overcoming the Spectral Bias of Neural Value Approximation,https://arxiv.org/abs/2206.04672v1
+E6,2026-06-08,Preserving Plasticity in Continual Learning via Dynamical Isometry,https://arxiv.org/abs/2606.09762v1
+E6,2024-10-09,Collective variables of neural networks: empirical time evolution and scaling laws,https://arxiv.org/abs/2410.07451v1
+E6,2025-11-13,EnchTable: Unified Safety Alignment Transfer in Fine-tuned Large Language Models,https://arxiv.org/abs/2511.09880v2
+E6,2019-04-27,Linearized two-layers neural networks in high dimension,https://arxiv.org/abs/1904.12191v3
+E6,2026-05-09,The Global Empirical NTK: Self-Referential Bias and Dimensionality of Gradient Descent Learning,https://arxiv.org/abs/2605.08746v2
+E6,2024-04-23,HOIN: High-Order Implicit Neural Representations,https://arxiv.org/abs/2404.14674v1
+E7,2010-07-16,Scattered Data Interpolation on Embedded Submanifolds with Restricted Positive Definite Kernels: Sobolev Error Estimates,https://arxiv.org/abs/1007.2825v2
+E7,2026-06-26,Kernel approximation beyond the native space -- with applications to approximation on manifolds,https://arxiv.org/abs/2606.28564v2
+E7,2025-01-03,Unified Native Spaces in Kernel Methods,https://arxiv.org/abs/2501.01825v1
+E7,2018-07-25,Greedy regularized kernel interpolation,https://arxiv.org/abs/1807.09575v1
+E7,2019-12-04,Graph signal interpolation with Positive Definite Graph Basis Functions,https://arxiv.org/abs/1912.02069v2
+E7,2026-08-27,Scale-uniform inverse inequalities for scaled kernel spaces,https://arxiv.org/abs/2608.26945v2
+E7,2023-12-15,Product kernels are efficient and flexible tools for high-dimensional scattered data interpolation,https://arxiv.org/abs/2312.09949v2
+E7,2012-05-15,Localized bases for kernel spaces on the unit sphere,https://arxiv.org/abs/1205.3255v1
+S6,2024-08-21,Macformer: Transformer with Random Maclaurin Feature Attention,https://arxiv.org/abs/2408.11656v1
+S6,2025-05-13,Tensor Sketch: Fast and Scalable Polynomial Kernel Approximation,https://arxiv.org/abs/2505.08146v2
+S6,2022-04-12,Local Random Feature Approximations of the Gaussian Kernel,https://arxiv.org/abs/2204.05667v1
+S6,2026-10-09,Learnable Low-Rank Polynomial Sketch for Effective Linear Attention,https://arxiv.org/abs/2610.14219v1
+S6,2026-06-08,Bernstein-Schur Kernels: Random Features by Sketched Modulation and Radial Randomization,https://arxiv.org/abs/2606.11255v2
+S6,2025-05-18,SchoenbAt: Rethinking Attention with Polynomial basis,https://arxiv.org/abs/2505.12252v1
+S7,2016-12-07,"Total positivity of sums, Hadamard products and Hadamard powers: Results and counterexamples",https://arxiv.org/abs/1612.02210v2
+S7,2022-09-16,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://arxiv.org/abs/2209.07736v2
+S7,1994-10-05,New Examples for Wightman Fields on a Manifold,https://arxiv.org/abs/hep-th/9410027v1
+C7,2021-11-05,The low-rank approximation of fourth-order partial-symmetric and conjugate partial-symmetric tensor,https://arxiv.org/abs/2111.03238v1
+C7,2026-12-07,Computing invariant subspaces of skew-symmetric matrices with Riemannian optimization,https://arxiv.org/abs/2612.11446v1
+C7,2020-01-31,Generalized Visual Information Analysis via Tensorial Algebra,https://arxiv.org/abs/2001.11708v2
+C7,2020-11-30,Low rank approximation of positive semi-definite symmetric matrices using Gaussian elimination and volume sampling,https://arxiv.org/abs/2011.14626v1
+C7,2020-05-04,The Multi-Symplectic Lanczos Algorithm and Its Applications to Color Image Processing,https://arxiv.org/abs/2005.01299v1
+A6,2025-10-20,Non-asymptotic error bounds for probability flow ODEs under weak log-concavity,https://arxiv.org/abs/2510.17608v1
+A6,2026-07-24,From Score Approximation to Distribution Approximation in Score-Based Diffusion Models,https://arxiv.org/abs/2607.22199v1
+A6,2025-08-05,Convergence of Deterministic and Stochastic Diffusion-Model Samplers: A Simple Analysis in Wasserstein Distance,https://arxiv.org/abs/2508.03210v2
+A6,2024-05-23,Diffusion models for Gaussian distributions: Exact solutions and Wasserstein errors,https://arxiv.org/abs/2405.14250v5
+A6,2026-02-27,Inference-time optimization for experiment-grounded protein ensemble generation,https://arxiv.org/abs/2602.24007v3
+A6,2026-08-03,A Unified Kullback--Leibler Divergence Analysis of Generative Diffusion Models via Entropy Production Rate,https://arxiv.org/abs/2608.02406v2
+A7,2023-06-26,Restart Sampling for Improving Generative Processes,https://arxiv.org/abs/2306.14878v2
+A7,2026-09-25,First-Order Stationarity of Reverse Diffusions,https://arxiv.org/abs/2609.31612v1
+A7,2025-06-13,The Effect of Stochasticity in Score-Based Diffusion Sampling: a KL Divergence Analysis,https://arxiv.org/abs/2506.11378v3
+A7,2025-06-18,Diffusion-based Counterfactual Augmentation: Towards Robust and Interpretable Knee Osteoarthritis Grading,https://arxiv.org/abs/2506.15748v1
+M12,2019-04-08,From independent sets and vertex colorings to isotropic spaces and isotropic decompositions,https://arxiv.org/abs/1904.03950v2
+M12,2026-12-21,Computational Complexity of Optimally Encoding a Qubit,https://arxiv.org/abs/2612.35413v1
+M12,2026-11-20,"Symplectic Matroids, Stabilizer Codes, and Quantum Secret-Sharing",https://arxiv.org/abs/2611.27300v2
+M12,2011-04-06,Quantum Codes and Symplectic Matroids,https://arxiv.org/abs/1104.1171v1
+M13,2020-11-09,Machinery for Proving Sum-of-Squares Lower Bounds on Certification Problems,https://arxiv.org/abs/2011.04253v2
+M13,2020-05-16,Reducibility and Statistical-Computational Gaps from Secret Leakage,https://arxiv.org/abs/2005.08099v2
+M13,2026-12-24,Low-Degree Upper Bounds in Statistical Testing,https://arxiv.org/abs/2612.43765v1
+M13,2020-09-13,Statistical Query Algorithms and Low-Degree Tests Are Almost Equivalent,https://arxiv.org/abs/2009.06107v3
+M13,2019-11-04,Lifting Sum-of-Squares Lower Bounds: Degree-$2$ to Degree-$4$,https://arxiv.org/abs/1911.01411v1
+M13,2022-11-14,Higher degree sum-of-squares relaxations robust against oblivious outliers,https://arxiv.org/abs/2211.07327v1
+M14,2026-05-11,Randomized Max-Vertex-Coverage Interdiction under Matroid Constraints,https://arxiv.org/abs/2605.10526v2
+M14,2020-12-08,Maximum Coverage with Cluster Constraints: An LP-Based Approximation Technique,https://arxiv.org/abs/2012.04420v1
+M14,2023-10-27,Last Truck Scheduling for Middle-mile Next-day Delivery Coverage,https://arxiv.org/abs/2310.18388v2
+M15,2026-09-24,Systems of parameters consisting of linear forms for monomial ideal quotients,https://arxiv.org/abs/2609.30081v2
+S8,2022-09-16,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://arxiv.org/abs/2209.07736v2
+S8,2022-02-27,The Spectral Bias of Polynomial Neural Networks,https://arxiv.org/abs/2202.13473v1
+S8,2022-07-18,On the Study of Sample Complexity for Polynomial Neural Networks,https://arxiv.org/abs/2207.08896v2
+S8,2026-03-01,Content-Aware Frequency Encoding for Implicit Neural Representations with Fourier-Chebyshev Features,https://arxiv.org/abs/2603.01028v1
+S8,2025-12-08,Physics-Informed Neural Networks for Joint Source and Parameter Estimation in Advection-Diffusion Equations,https://arxiv.org/abs/2512.07755v4
+S8,2025-11-10,Hybrid Autoencoders for Tabular Data: Leveraging Model-Based Augmentation in Low-Label Settings,https://arxiv.org/abs/2511.06961v1
+S9,2019-09-03,Oblivious Sketching of High-Degree Polynomial Kernels,https://arxiv.org/abs/1909.01410v5
+S9,2020-06-12,Scalable Control Variates for Monte Carlo Methods via Stochastic Optimization,https://arxiv.org/abs/2006.07487v2
+C8,2026-07-29,Exact Lagrangian Realization and Robust Strain Sensing in Incompressible Flow,https://arxiv.org/abs/2607.26895v1
+A8,2025-09-26,Factor-Based Conditional Diffusion Model for Contextual Portfolio Optimization,https://arxiv.org/abs/2509.22088v3
+A8,2025-08-14,Cross-view Generalized Diffusion Model for Sparse-view CT Reconstruction,https://arxiv.org/abs/2508.10313v1
+A8,2026-05-14,Language Generation as Optimal Control: Closed-Loop Diffusion in Latent Control Space,https://arxiv.org/abs/2605.14531v3
+E10,2026-01-05,Sharp inverse statements for kernel approximation: Superconvergence and saturation,https://arxiv.org/abs/2601.01808v1
+E10,2026-12-16,Fixed-Time Adaptive Neural Synchronization of Uncertain Riemann--Liouville Fractional Systems with Input Saturation and Actuator Faults,https://arxiv.org/abs/2612.26380v1
+E10,2018-10-18,Recovery of Saturated $γ$ Signal Waveforms by Artificial Neural Networks,https://arxiv.org/abs/1810.08200v1
+E10,2026-08-20,Superconvergence and aliasing saturation in Sloan iteration for spherical integral equations,https://arxiv.org/abs/2608.20098v1
+E10,2026-01-20,On the optimal shape parameter for kernel methods: Sharp direct and inverse statements,https://arxiv.org/abs/2601.14070v1
+E10,2024-01-03,Generalization Error Curves for Analytic Spectral Algorithms under Power-law Decay,https://arxiv.org/abs/2401.01599v4
+E10,2015-09-09,An RBF-FD polynomial method based on polyharmonic splines for the Navier-Stokes equations: Comparisons on different node layouts,https://arxiv.org/abs/1509.02615v1
+E10,2022-05-23,An intelligent controller for underactuated mechanical systems,https://arxiv.org/abs/2205.11585v2
+E10,2022-02-06,Consistency and Convergence of a High Order Accurate Meshless Method for Solution of Incompressible Fluid Flows,https://arxiv.org/abs/2202.02828v1
+E10,2022-10-01,Localized RBF methods for modeling infiltration using the Kirchhoff-transformed Richards equation,https://arxiv.org/abs/2210.00260v2
+E10,2026-03-24,3D NLTE Sodium abundances in late-type stars. Abundance corrections and synthetic spectra,https://arxiv.org/abs/2603.22975v1
+E10,2019-08-26,Dimension independent bounds for general shallow networks,https://arxiv.org/abs/1908.09880v2
+E10,2009-11-14,Nonlinear Approximation Using Gaussian Kernels,https://arxiv.org/abs/0911.2803v2
+E10,2025-10-22,Multilayer Perceptron Neural Network Model: A Novel Approach for LFP Contrast Sensitivity Tuning,https://arxiv.org/abs/2510.19636v1
+E11,2017-02-28,Approximation by translates of a single function of functions in space induced by the convolution with a given function,https://arxiv.org/abs/1702.08603v1
+E11,2026-11-16,Spectral Landmarks: Alignment of Landmark Kernel Translates with the Leading Eigenfunctions of a Kernel Operator,https://arxiv.org/abs/2611.20336v2
+E11,2020-12-15,Approximation by linear combinations of translates of a single function,https://arxiv.org/abs/2012.08086v3
+E11,2022-08-07,Fourier analysis in spaces of shifts,https://arxiv.org/abs/2208.03748v1
+E11,2026-12-23,Time-optimal control of periodic quantum systems,https://arxiv.org/abs/2612.38197v1
+E11,2020-04-02,Coloring graphs by translates in the circle,https://arxiv.org/abs/2004.01145v3
+E11,2020-08-20,Fractional Biorthogonal wavelets in $L^2(\mathbb R)$,https://arxiv.org/abs/2008.08964v1
+E11,2020-08-20,Fractional Multiresolution Analysis and Associated Scaling Functions in $L^2(\mathbb R)$,https://arxiv.org/abs/2008.09609v1
+E11,2023-01-17,Expansivity and periodicity in algebraic subshifts,https://arxiv.org/abs/2301.06868v1
+E11,2026-11-05,Photometric eclipse-center variations over the long cycles of Magellanic double-periodic variables,https://arxiv.org/abs/2611.08112v1
+E11,2017-11-18,Shift-invariant Spaces with Countably Many Mutually Orthogonal Generators on the Heisenberg group,https://arxiv.org/abs/1711.06902v2
+E11,2021-12-29,Characterisation of the Weyl-Hörmander classes by time-frequency shifts,https://arxiv.org/abs/2112.14461v2
+E11,2025-08-25,"Translation--Modulation Identities, Ergodic Log-Products and a Conditional Obstruction for Schwartz Functions",https://arxiv.org/abs/2508.18529v5
+E11,2026-12-23,Quantum signal processing by nondemolition measurements,https://arxiv.org/abs/2612.39553v1
+E11,2020-12-21,Completeness of Sets of Shifts in Invariant Banach Spaces of Tempered Distributions via Tauberian conditions,https://arxiv.org/abs/2012.11127v2
+E11,2008-05-25,Approximating with Gaussians,https://arxiv.org/abs/0805.3795v1
+E11,2023-05-31,Orbit recovery for band-limited functions,https://arxiv.org/abs/2306.00155v2
+E11,2026-12-18,Greedy kernel quadrature: entropy-based rates and optimal convergence of sequential Bayesian quadrature,https://arxiv.org/abs/2612.30488v1
+E11,2006-03-03,Minimum Area Venn Diagrams Whose Curves are Polyominoes,https://arxiv.org/abs/math/0603068v1
+E11,2025-11-20,FreqFlow: Long-term forecasting using lightweight flow matching,https://arxiv.org/abs/2511.16426v1
+E11,2021-07-26,General parameter-shift rules for quantum gradients,https://arxiv.org/abs/2107.12390v3
+E11,2020-08-10,Characterizing The Many-Body Localization via Studying State Sensitivity to Boundary Conditions,https://arxiv.org/abs/2008.03921v2
+E11,2023-09-18,Undecidability of translational monotilings,https://arxiv.org/abs/2309.09504v2
+E11,2014-02-10,Single- and two-qubit quantum gates using superimposed optical lattice potentials,https://arxiv.org/abs/1402.2141v1
+E11,2013-04-15,"Phase and Amplitude Dynamics in Large Systems of Coupled Oscillators: Growth Heterogeneity, Nonlinear Frequency Shifts and Cluster States",https://arxiv.org/abs/1304.3974v1
+E11,2019-05-28,Subshifts of Finite Type with a Hole,https://arxiv.org/abs/1905.11767v5
+E11,2022-11-11,Deterministic single-photon source in the ultrastrong coupling regime,https://arxiv.org/abs/2211.06334v1
+E11,2015-08-10,A Model for Competition for Ribosomes in the Cell,https://arxiv.org/abs/1508.02408v1
+E11,2016-08-26,A new foreperiod effect on single-trial phase coherence. Part I: existence and relevance,https://arxiv.org/abs/1611.00313v1
+E12,2015-05-28,Gaussian-Like Immersed Boundary Kernels with Three Continuous Derivatives and Improved Translational Invariance,https://arxiv.org/abs/1505.07529v4
+E12,2014-08-01,A Fast Summation Method for translation invariant kernels,https://arxiv.org/abs/1408.0210v3
+E12,2012-12-26,Multivariate approximation by translates of the Korobov function on Smolyak grids,https://arxiv.org/abs/1212.6160v2
+E13,2025-04-18,How Learnable Grids Recover Fine Detail in Low Dimensions: A Neural Tangent Kernel Analysis of Multigrid Parametric Encodings,https://arxiv.org/abs/2504.13412v1
+E13,2022-03-01,Iterative Optimization of Quarter Sampling Masks for Non-Regular Sampling Sensors,https://arxiv.org/abs/2203.00305v1
+E13,2014-04-30,High-Speed Tracking with Kernelized Correlation Filters,https://arxiv.org/abs/1404.7584v3
+S10,2019-12-19,Polynomial Neural Networks and Taylor maps for Dynamical Systems Simulation and Learning,https://arxiv.org/abs/1912.09986v1
+S10,2020-05-24,Physics-based polynomial neural networks for one-shot learning of dynamical systems from one or a few samples,https://arxiv.org/abs/2005.11699v2
+S10,2009-01-19,Multiple Interactions in Pythia 8,https://arxiv.org/abs/0901.2852v1
+S10,2004-02-07,Multiple Interactions and the Structure of Beam Remnants,https://arxiv.org/abs/hep-ph/0402078v2
+S10,2004-08-26,Transverse-Momentum-Ordered Showers and Interleaved Multiple Interactions,https://arxiv.org/abs/hep-ph/0408302v1
+S10,2002-11-27,Large-scale curvature and entropy perturbations for multiple interacting fluids,https://arxiv.org/abs/astro-ph/0211602v3
+S10,2022-09-16,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://arxiv.org/abs/2209.07736v2
+S10,2026-05-18,Radiative PIC simulations of relativistic pair plasma: multiple interacting current sheets and turbulent evolution,https://arxiv.org/abs/2605.19109v1
+S10,2018-02-17,Nonconvex Matrix Factorization from Rank-One Measurements,https://arxiv.org/abs/1802.06286v2
+S10,2020-12-21,Who will accept my request? Predicting response of link initiation in two-way relation networks,https://arxiv.org/abs/2012.11172v1
+S10,2025-12-12,The Impact of Initial Mass Dependent Convective Boundary Mixing on the Structure and Fates of Massive Stars,https://arxiv.org/abs/2512.11728v1
+S10,2021-02-08,Tracking e-cigarette warning label compliance on Instagram with deep learning,https://arxiv.org/abs/2102.04568v1
+S10,2025-06-19,A Scalable Factorization Approach for High-Order Structured Tensor Recovery,https://arxiv.org/abs/2506.16032v1
+S10,2023-11-06,"Multi-Step Optimal Tracking Control of Unknown Nonzero-Sum Games based on Least Squares and Linear Programming: An Application to a Fully-Automated, Dual-Hormone Artificial Pancreas",https://arxiv.org/abs/2311.03063v1
+S10,2003-10-28,Progress on Multiple Interactions,https://arxiv.org/abs/hep-ph/0310315v1
+S10,2020-07-29,Theory of gating in recurrent neural networks,https://arxiv.org/abs/2007.14823v5
+S10,2023-04-12,Best Practices for 2-Body Pose Forecasting,https://arxiv.org/abs/2304.05758v1
+S10,2022-12-07,LSVL: Large-scale season-invariant visual localization for UAVs,https://arxiv.org/abs/2212.03581v1
+S10,2026-02-23,Simulation-Ready Cluttered Scene Estimation via Physics-aware Joint Shape and Pose Optimization,https://arxiv.org/abs/2602.20150v3
+S10,2020-04-25,Growth on multiple interactive-essential resources in a self-cycling fermentor: An impulsive differential equations approach,https://arxiv.org/abs/2004.12242v1
+S10,2007-12-17,Azimuthal Asymmetry of Prompt Photons in Nuclear Collisions,https://arxiv.org/abs/0712.2829v2
+S10,2009-12-08,Jet Trimming,https://arxiv.org/abs/0912.1342v2
+S10,2025-04-08,Noisy Deep Ensemble: Accelerating Deep Ensemble Learning via Noise Injection,https://arxiv.org/abs/2504.05677v1
+S10,2024-05-19,Switched Flow Matching: Eliminating Singularities via Switching ODEs,https://arxiv.org/abs/2405.11605v2
+S10,2025-03-07,Topology-Driven Trajectory Optimization for Modelling Controllable Interactions Within Multi-Vehicle Scenario,https://arxiv.org/abs/2503.05471v1
+S10,2011-06-30,Anisotropic flow of charged particles at $\mathbf{\sqrt{s_{NN}} = 2.76}$ TeV measured with the ALICE detector,https://arxiv.org/abs/1106.6209v1
+S10,1994-07-27,Nuclear Broadening of Out-of-Plane Transverse Momentum in Di-Jet Production,https://arxiv.org/abs/hep-ph/9407386v1
+S10,2023-08-26,PE-MED: Prompt Enhancement for Interactive Medical Image Segmentation,https://arxiv.org/abs/2308.13746v1
+S10,2026-01-23,A robust and stable hybrid neural network/finite element method for 2D flows that generalizes to different geometries,https://arxiv.org/abs/2601.16598v2
+S10,2003-11-20,Staging Transformations for Multimodal Web Interaction Management,https://arxiv.org/abs/cs/0311029v1
+S10,2018-03-15,"Multiplicity Dependence of Charged Particle, $φ$ Meson and Multi-strange Particle Productions in p+p Collisions at $\sqrt{\rm s}$ = 200 GeV with PYTHIA Simulation",https://arxiv.org/abs/1803.05767v1
+S10,2025-07-07,Object-centric Denoising Diffusion Models for Physical Reasoning,https://arxiv.org/abs/2507.04920v1
+S10,2020-03-05,Lepton Pair Production Through Two Photon Process in Heavy Ion Collisions,https://arxiv.org/abs/2003.02947v2
+S10,2004-11-25,Adiabatic and entropy perturbations with interacting fluids and fields,https://arxiv.org/abs/astro-ph/0411703v2
+S10,2024-11-22,The Explabox: Model-Agnostic Machine Learning Transparency & Analysis,https://arxiv.org/abs/2411.15257v1
+S10,2006-06-10,Nuclear Broadening of Transverse Momentum in Drell-Yan Reactions,https://arxiv.org/abs/hep-ph/0606126v2
+S10,2018-10-02,Large batch size training of neural networks with adversarial training and second-order information,https://arxiv.org/abs/1810.01021v3
+S10,2023-03-14,The Random Hivemind: An Ensemble Deep Learner Application to Solar Energetic Particle Prediction Problem,https://arxiv.org/abs/2303.08092v2
+S10,2025-04-22,Ask2Loc: Learning to Locate Instructional Visual Answers by Asking Questions,https://arxiv.org/abs/2504.15918v2
+S10,2025-09-18,New formalism for perturbations of massive gravity theories around arbitrary background spacetimes,https://arxiv.org/abs/2509.15055v3
+S10,2009-07-06,Lorentz symmetry violation due to interactions of photons with the graviton background,https://arxiv.org/abs/0907.1032v2
+S10,2013-07-12,Multiple scattering effects on inclusive particle production in the large-x regime,https://arxiv.org/abs/1307.3557v1
+S10,2012-10-09,Consequences of a stochastic approach to the conformal invariance of inflationary correlators,https://arxiv.org/abs/1210.2497v2
+S10,2006-08-04,Time Evolution of Jets and Perturbative Color Neutralization,https://arxiv.org/abs/hep-ph/0608044v1
+S10,2026-01-21,StableWorld: Towards Stable and Consistent Long Interactive Video Generation,https://arxiv.org/abs/2601.15281v2
+S10,2020-10-15,Symmetric multifield oscillons,https://arxiv.org/abs/2010.07789v3
+S10,2013-04-10,The binary companion mass ratio distribution: an imprint of the star formation process?,https://arxiv.org/abs/1304.3123v1
+S10,2026-10-14,"Where to Start, How to Move: Analyzing Curricula under GRPO for Long-Horizon LLM Agents",https://arxiv.org/abs/2610.19349v1
+S10,2019-07-19,Liger: Combining Interaction Paradigms for Visual Analysis,https://arxiv.org/abs/1907.08345v2
+S10,2008-11-27,Event generation with SHERPA 1.1,https://arxiv.org/abs/0811.4622v1
+S10,2026-04-21,Structural Dynamics of G5 Stock Markets During Exogenous Shocks: A Random Matrix Theory-Based Complexity Gap Approach,https://arxiv.org/abs/2604.19107v1
+S10,2026-03-02,Defect dependent dynamic nanoindentation hardness of copper up to 25 000 s-1,https://arxiv.org/abs/2603.01845v1
+S10,2023-07-24,Theory of cellular homochirality and trait evolution in flocking systems,https://arxiv.org/abs/2307.14360v1
+S10,2024-05-05,Observation of Universal Expansion Anisotropy from Cold Atoms to Hot Quark-Gluon Plasma,https://arxiv.org/abs/2405.02847v5
+S10,2025-09-03,Tidally induced bar-like galaxies in simulated clusters,https://arxiv.org/abs/2509.03184v1
+S10,2020-01-23,Skyrmion Dynamics and Topological Sorting on Periodic Obstacle Arrays,https://arxiv.org/abs/2001.08835v1
+S10,2016-08-30,Game-Theoretic Modeling of Driver and Vehicle Interactions for Verification and Validation of Autonomous Vehicle Control Systems,https://arxiv.org/abs/1608.08589v1
+S10,2026-10-19,HORIA: 4D Human and Object Reconstruction from a Monocular Video with Interaction-Aware Re-Rendering,https://arxiv.org/abs/2610.25960v3
+S10,2024-07-09,FinCon: A Synthesized LLM Multi-Agent System with Conceptual Verbal Reinforcement for Enhanced Financial Decision Making,https://arxiv.org/abs/2407.06567v3
+S10,2016-09-15,Augmenting Collider Searches and Enhancing Discovery Potentials through Stochastic Jet Grooming,https://arxiv.org/abs/1609.04835v1
+S10,2009-03-05,"Decomposition, Reformulation, and Diving in University Course Timetabling",https://arxiv.org/abs/0903.1095v2
+S10,2023-10-31,Signature of Topological Semimetal in Harmonic-honeycomb ReO3,https://arxiv.org/abs/2310.20341v2
+S10,2025-12-22,DREAM: Dynamic Red-teaming across Environments for AI Models,https://arxiv.org/abs/2512.19016v2
+S10,2026-07-29,The Continuous Latent Ornstein--Uhlenbeck Dynamics Framework: A Lyapunov-based Multivariate Latent Process Model for Longitudinal Categorical Data,https://arxiv.org/abs/2607.27520v2
+S10,2017-06-14,"Nonlinear modeling of wave-topography interactions, shear instabilities and shear induced wave breaking using vortex method",https://arxiv.org/abs/1706.04343v3
+S10,2026-11-06,KnowEvo: Knowledge Evolution for Protein Optimization,https://arxiv.org/abs/2611.09013v1
+S10,2007-06-22,The spatial distribution of substellar objects in IC348 and the Orion Trapezium Cluster,https://arxiv.org/abs/0706.3328v1
+S10,2023-01-10,Multi-species generalization of the totally asymmetric simple exclusion process,https://arxiv.org/abs/2301.04066v1
+S10,2016-09-04,"Flaring of Blazars from an Analytical, Time-dependent Model for Combined Synchrotron and Synchrotron Self-Compton Radiative Losses of Multiple Ultrarelativistic Electron Populations",https://arxiv.org/abs/1609.00941v3
+A9,2026-07-13,Markov Chain Monte Carlo with Diffusion Paths,https://arxiv.org/abs/2607.11631v3
