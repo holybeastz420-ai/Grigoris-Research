@@ -1,0 +1,65 @@
+source,year,title,url
+2601.01808,2026,General superconvergence for kernel-based approximation,https://doi.org/10.1093/imanum/drag133
+2601.01808,2026,Approximation of High-Dimensional Functions: A Bit-Complexity View,https://doi.org/10.4208/jcm.2610-m2026-0151
+2601.01808,2026,Reliable sampling-based RKHS norm estimation via superconvergence,https://doi.org/10.48550/arxiv.2605.20091
+2601.01808,2026,Non-asymptotic Analysis of Matérn Regression: The Roles of Target and Kernel Lengthscales,https://doi.org/10.48550/arxiv.2608.22553
+2601.01808,2026,A higher order lattice-based method for high-dimensional numerical integration using periodization,https://doi.org/10.48550/arxiv.2610.01113
+2601.01808,2026,Greedy kernel quadrature: entropy-based rates and optimal convergence of sequential Bayesian quadrature,https://doi.org/10.48550/arxiv.2612.30488
+2012.08086,2025,On Convergence in Norm of Functions in L^p Spaces by Convolution Using Dilation Kernel,https://doi.org/10.20956/j.v22i1.44148
+2302.02639,2026,Approximation of functions: Optimal sampling and complexity,https://doi.org/10.1017/s0962492925100287
+2302.02639,2026,Constructive discretization and approximation in reproducing kernel Hilbert spaces,https://doi.org/10.48550/arxiv.2602.18719
+2302.02639,2025,Sampling recovery in 𝐿₂ and other norms,https://doi.org/10.1090/mcom/4148
+2302.02639,2025,Sampling projections in the uniform norm,https://doi.org/10.1016/j.jmaa.2025.129873
+2302.02639,2026,Random nodes with positive weights: Richter-Tchakaloff rules and optimal positive quadrature,https://doi.org/10.48550/arxiv.2610.32699
+2302.02639,2025,Approximation in Hilbert spaces of the Gaussian and related analytic kernels,https://doi.org/10.1093/imanum/draf050
+2302.02639,2026,Optimal Quadrature Errors and Sampling Numbers for Sobolev Spaces with Logarithmic Perturbation on Spheres,https://doi.org/10.1007/s00365-026-09776-1
+2302.02639,2026,Optimal quadrature for weighted function spaces on multivariate domains,https://doi.org/10.1093/imanum/drag094
+2302.02639,2025,Tractability results for integration in subspaces of the Wiener algebra,https://doi.org/10.1016/j.jco.2025.101948
+2302.02639,2024,Intractability results for integration in tensor product spaces,https://doi.org/10.1016/j.jco.2024.101901
+2302.02639,2023,On the power of iid information for linear approximation,https://doi.org/10.30970/ana.2023.1.88
+2302.02639,2024,Optimal Algorithms for Numerical Integration: Recent Results and Open Problems,https://doi.org/10.1007/978-3-031-59762-6_5
+2302.02639,2023,The curse of dimensionality for the L-discrepancy with finite p,https://doi.org/10.1016/j.jco.2023.101769
+2302.02639,2023,On the information complexity for integration in subspaces of the Wiener algebra,https://doi.org/10.1016/j.jco.2023.101819
+2302.02639,2023,Strong tractability for multivariate integration in a subspace of the Wiener algebra,https://doi.org/10.48550/arxiv.2306.01541
+2302.02639,2024,Selected aspects of tractability analysis,https://doi.org/10.1016/j.jco.2024.101869
+2302.02639,2025,Periodieke hoog-dimensionale benadering met gegenereerde puntensets en rang-1 roosters,https://openalex.org/W7111964757
+2302.02639,2026,Chebyshev Pseudospectral Collocation Method with Trigonometric Analytic Differentiation for Nonlinear Singular Boundary Value Problems in Physiology,https://doi.org/10.52783/pmj.v36.i1s.6579
+2302.02639,2026,Random feature policy iteration for inverse mean field games with complex geometry and high dimensions,https://doi.org/10.48550/arxiv.2611.14883
+2302.02639,2026,Tight Sequential Confidence Intervals for Online Kernel Regression,https://doi.org/10.48550/arxiv.2611.19772
+2302.02639,2026,Estimates for discrete energies on spheres of arbitrary dimension,https://doi.org/10.48550/arxiv.2612.02915
+2308.06052,2026,General superconvergence for kernel-based approximation,https://doi.org/10.1093/imanum/drag133
+2308.06052,2026,Stationary MMD Points,https://doi.org/10.48550/arxiv.2505.20754
+2308.06052,2026,Kernel Interpolation on Generalized Sparse Grids,https://doi.org/10.1137/25m1761264
+2308.06052,2026,On the optimal shape parameter for kernel methods: Sharp direct and inverse statements,https://doi.org/10.48550/arxiv.2601.14070
+2308.06052,2026,Minimal subsampled rank-1 lattices for multivariate approximation with optimal convergence rate,https://doi.org/10.1090/mcom/4212
+2308.06052,2026,Sharp inverse statements for kernel approximation: Superconvergence and saturation,https://doi.org/10.48550/arxiv.2601.01808
+2308.06052,2026,Bayesian quadrature,https://doi.org/10.1108/ftmal-06-2026-0132
+2308.06052,2026,Multilevel lattice-based kernel approximation for elliptic PDEs with random coefficients,https://doi.org/10.1007/s00211-026-01571-1
+2308.06052,2026,Approximation of High-Dimensional Functions: A Bit-Complexity View,https://doi.org/10.4208/jcm.2610-m2026-0151
+2308.06052,2026,Lattice Rules Meet Kernel Cubature,https://doi.org/10.1007/978-3-032-10590-5_12
+2308.06052,2026,Piecewise linear interpolation via kernels,https://doi.org/10.48550/arxiv.2603.01555
+2308.06052,2026,Lattice-Based Deep Neural Networks: Regularity and Tailored Regularization,https://doi.org/10.1007/978-3-032-10590-5_2
+2308.06052,2025,Gaussian Process Regression under Computational and Epistemic Misspecification,https://doi.org/10.1137/23m1624749
+2308.06052,2026,The Frame Kernel Method for Multiscale Operator Learning,https://doi.org/10.48550/arxiv.2608.25084
+2308.06052,2026,Computation and Learning in High Dimensions,https://doi.org/10.4171/owr/2025/37
+2308.06052,2025,Kernel interpolation in Sobolev spaces of hybrid regularity,https://doi.org/10.48550/arxiv.2512.12684
+2308.06052,2025,Computation and Learning in High Dimensions,https://doi.org/10.14760/owr-2025-37
+2308.06052,2026,Optimal compression of kernel matrices by interpolets with application to high-dimensional approximation,https://doi.org/10.48550/arxiv.2608.22560
+2308.06052,2026,A higher order lattice-based method for high-dimensional numerical integration using periodization,https://doi.org/10.48550/arxiv.2610.01113
+2308.06052,2026,Multiple lattice approximation for elliptic PDEs with periodic random coefficients,https://doi.org/10.48550/arxiv.2612.23817
+2308.06052,2026,Greedy kernel quadrature: entropy-based rates and optimal convergence of sequential Bayesian quadrature,https://doi.org/10.48550/arxiv.2612.30488
+2505.11435,2026,On the optimal shape parameter for kernel methods: Sharp direct and inverse statements,https://doi.org/10.48550/arxiv.2601.14070
+2505.11435,2026,Sharp inverse statements for kernel approximation: Superconvergence and saturation,https://doi.org/10.48550/arxiv.2601.01808
+2505.11435,2026,Bayesian quadrature,https://doi.org/10.1108/ftmal-06-2026-0132
+2505.11435,2026,Approximation of High-Dimensional Functions: A Bit-Complexity View,https://doi.org/10.4208/jcm.2610-m2026-0151
+2505.11435,2026,Piecewise linear interpolation via kernels,https://doi.org/10.48550/arxiv.2603.01555
+2505.11435,2026,Reliable sampling-based RKHS norm estimation via superconvergence,https://doi.org/10.48550/arxiv.2605.20091
+2505.11435,2026,Non-asymptotic Analysis of Matérn Regression: The Roles of Target and Kernel Lengthscales,https://doi.org/10.48550/arxiv.2608.22553
+2505.11435,2026,Spectral equivalence of unsymmetric kernel matrices and applications,https://doi.org/10.1007/s10543-025-01104-6
+2505.11435,2025,Escaping the native space of Sobolev kernels by interpolation,https://doi.org/10.48550/arxiv.2512.07262
+2505.11435,2021,Scale estimation and rate-unbiasedness for Gaussian processes under smoothness misspecification,https://doi.org/10.48550/arxiv.2110.02810
+2505.11435,2026,Kernel methods in the deep Ritz framework: theory and practice,https://doi.org/10.1007/s44207-026-00019-6
+2505.11435,2026,Divergence-free interpolation of tangential vector fields via matrix-valued kernels,https://doi.org/10.48550/arxiv.2608.05547
+2505.11435,2026,A higher order lattice-based method for high-dimensional numerical integration using periodization,https://doi.org/10.48550/arxiv.2610.01113
+2505.11435,2026,Merge Tree Interleavings for River Network Analysis,https://openalex.org/W7252969649
+2505.11435,2026,Greedy kernel quadrature: entropy-based rates and optimal convergence of sequential Bayesian quadrature,https://doi.org/10.48550/arxiv.2612.30488

@@ -1,0 +1,509 @@
+id,date,title,url
+Q1,2023-03-18,Inverse Cubature and Quadrature Kalman filters,https://arxiv.org/abs/2303.10322v2
+Q1,2022-02-22,On Average-Case Error Bounds for Kernel-Based Bayesian Quadrature,https://arxiv.org/abs/2202.10615v2
+Q1,2024-01-11,Kernelized Normalizing Constant Estimation: Bridging Bayesian Quadrature and Bayesian Optimization,https://arxiv.org/abs/2401.05716v1
+Q1,2014-08-20,"Spatial low-discrepancy sequences, spherical cone discrepancy, and applications in financial modeling",https://arxiv.org/abs/1408.4609v1
+Q1,2024-04-26,Intractability results for integration in tensor product spaces,https://arxiv.org/abs/2404.17163v1
+Q1,2019-03-06,Explicit error bounds for randomized Smolyak algorithms and an application to infinite-dimensional integration,https://arxiv.org/abs/1903.02276v1
+Q1,2024-09-27,$L_2$-approximation using randomized lattice algorithms,https://arxiv.org/abs/2409.18757v3
+Q1,2026-04-23,Spherical Cap $L_2$ Discrepancy -- Blessing of Dimensionality and a Distance-Kernel Variant,https://arxiv.org/abs/2604.21340v2
+Q2,2016-06-02,Tent-transformed lattice rules for integration and approximation of multivariate non-periodic functions,https://arxiv.org/abs/1606.00648v1
+Q2,2015-01-08,Optimal quasi-Monte Carlo rules on order 2 digital nets for the numerical integration of multivariate periodic functions,https://arxiv.org/abs/1501.01800v2
+Q2,2020-01-07,Optimal quadrature formulas for non-periodic functions in Sobolev space and its application to CT image reconstruction,https://arxiv.org/abs/2001.02636v2
+Q2,2026-08-07,Multivariate integration and approximation in weighted Sobolev spaces of low fractional smoothness,https://arxiv.org/abs/2608.06685v1
+Q2,2022-08-08,Numerical Solution of Nonlinear Periodic Optimal Control Problems Using a Fourier Integral Pseudospectral Method,https://arxiv.org/abs/2208.04305v3
+Q2,2024-09-19,"QMC integration based on arbitrary (t,m,s)-nets yields optimal convergence rates on several scales of function spaces",https://arxiv.org/abs/2409.12879v2
+Q2,2014-11-11,Numerical integration in $\log$-Korobov and $\log$-cosine spaces,https://arxiv.org/abs/1411.2715v1
+Q2,2025-04-04,Besov regularity of multivariate non-periodic functions in terms of half-period cosine coefficients and consequences for recovery and numerical integration,https://arxiv.org/abs/2504.03903v1
+Q2,2024-09-27,$L_2$-approximation using randomized lattice algorithms,https://arxiv.org/abs/2409.18757v3
+Q2,2021-09-23,Component-by-component construction of randomized rank-1 lattice rules achieving almost the optimal randomized error rate,https://arxiv.org/abs/2109.11694v2
+Q2,2024-07-18,Möbius-Transformed Trapezoidal Rule,https://arxiv.org/abs/2407.13650v2
+Q2,2026-10-01,A higher order lattice-based method for high-dimensional numerical integration using periodization,https://arxiv.org/abs/2610.01113v1
+Q2,2023-04-10,Fourier-Gegenbauer Pseudospectral Method for Solving Periodic Fractional Optimal Control Problems,https://arxiv.org/abs/2304.04454v6
+Q2,2026-07-10,Averages in the Elliott--Halberstam problem twisted by the Möbius function with Sobolev and Hölder--Zygmund weights,https://arxiv.org/abs/2607.09110v2
+Q2,2021-06-23,A note on concatenation of quasi-Monte Carlo and plain Monte Carlo rules in high dimensions,https://arxiv.org/abs/2106.12184v4
+Q2,2026-10-12,Beyond periodicity: Fourier methods for optimal control,https://arxiv.org/abs/2610.17386v1
+Q2,2020-07-13,Fast approximation by periodic kernel-based lattice-point interpolation with application in uncertainty quantification,https://arxiv.org/abs/2007.06367v3
+Q2,2026-12-26,Subgroup Rank-1 Lattices: Structured Quadrature with an $O(n\log d)$ Feature Transform and Deterministic Guarantees in Korobov and Sobolev Spaces,https://arxiv.org/abs/2612.42471v1
+Q2,2020-01-09,Digit-by-digit and component-by-component constructions of lattice rules for periodic functions with unknown smoothness,https://arxiv.org/abs/2001.02978v1
+Q2,2025-09-03,AR-KAN: Autoregressive-Weight-Enhanced Kolmogorov-Arnold Network for Time Series Forecasting,https://arxiv.org/abs/2509.02967v3
+Q2,2017-09-11,The analysis of vertex modified lattice rules in a non-periodic Sobolev space,https://arxiv.org/abs/1709.03449v1
+Q2,2015-10-28,Tight error bounds for rank-1 lattice sampling in spaces of hybrid mixed smoothness,https://arxiv.org/abs/1510.08336v2
+Q2,2018-12-11,Multivariate Newton Interpolation,https://arxiv.org/abs/1812.04256v6
+Q2,2014-06-20,Extremal functions in de Branges and Euclidean spaces,https://arxiv.org/abs/1406.5456v1
+Q3,2026-11-29,Hybrid Moments and Mean Square Discrepancies for Quintic Character and Exponential Sums,https://arxiv.org/abs/2611.39627v1
+Q3,2023-07-19,$L^1$ means of exponential sums with multiplicative coefficients. I,https://arxiv.org/abs/2307.10329v1
+Q3,2026-12-12,Discrepancy of sums of real powers and second-moment estimates,https://arxiv.org/abs/2612.20263v1
+Q3,2018-01-23,General and Refined Montgomery Lemmata,https://arxiv.org/abs/1801.07701v1
+Q3,2026-08-17,Coded Hankel Polynomial Chaos: Spectral Identification of Dominant Polynomial-Chaos Modes,https://arxiv.org/abs/2608.16126v1
+Q4,2024-01-29,Optimal quadrature errors and sampling numbers for Sobolev spaces with logarithmic perturbation on spheres,https://arxiv.org/abs/2401.16199v1
+Q5,2024-07-04,Grid-Aware Real-Time Dispatch of Microgrid with Generalized Energy Storage: A Prediction-Free Online Optimization Approach,https://arxiv.org/abs/2407.03716v3
+Q5,2026-12-15,Multiple lattice approximation for elliptic PDEs with periodic random coefficients,https://arxiv.org/abs/2612.23817v1
+Q5,2026-10-01,A higher order lattice-based method for high-dimensional numerical integration using periodization,https://arxiv.org/abs/2610.01113v1
+Q5,2023-03-31,Lattice-based kernel approximation and serendipitous weights for parametric PDEs in very high dimensions,https://arxiv.org/abs/2303.17755v3
+Q5,2026-12-06,Conformal Crystal Graph Transformer with Robust Encoding of Periodic Invariance,https://arxiv.org/abs/2612.10046v1
+Q5,2025-04-22,Multilevel lattice-based kernel approximation for elliptic PDEs with random coefficients,https://arxiv.org/abs/2504.15810v2
+Q5,2025-10-30,"Finite Sample MIMO System Identification with Multisine Excitation: Nonparametric, Direct, and Two-step Parametric Estimators",https://arxiv.org/abs/2510.26929v1
+Q5,2020-10-05,Feature selection and processing of turbulence modeling based on an artificial neural network,https://arxiv.org/abs/2010.02051v1
+Q5,2026-08-23,Non-asymptotic Analysis of Matérn Regression: The Roles of Target and Kernel Lengthscales,https://arxiv.org/abs/2608.22553v1
+Q5,2023-08-11,Doubling the rate -- improved error bounds for orthogonal projection with application to interpolation,https://arxiv.org/abs/2308.06052v3
+Q5,2015-11-06,Joint Investment and Operation of Microgrid,https://arxiv.org/abs/1511.01984v1
+Q5,2015-01-30,Disaggregation of Remotely Sensed Soil Moisture in Heterogeneous Landscapes using Holistic Structure based Models,https://arxiv.org/abs/1501.07680v2
+Q5,2023-05-04,Wall Modeling of Turbulent Flows with Varying Pressure Gradients Using Multi-Agent Reinforcement Learning,https://arxiv.org/abs/2305.02540v3
+Q5,2026-09-12,SONAR: A Structure-Consistent Neural Operator for Null-Space-Aware Sparse View CT Reconstruction,https://arxiv.org/abs/2609.13688v1
+Q5,2020-09-14,Adaptive Methods for Short-Term Electricity Load Forecasting During COVID-19 Lockdown in France,https://arxiv.org/abs/2009.06527v1
+Q5,2013-09-10,Cluster expansion of multicomponent ionic systems with controlled accuracy: Importance of long-range interactions in heterovalent ionic systems,https://arxiv.org/abs/1309.2516v2
+Q6,2012-12-26,Multivariate approximation by translates of the Korobov function on Smolyak grids,https://arxiv.org/abs/1212.6160v2
+Q6,2025-11-12,A lattice algorithm with multiple shifts for function approximation in Korobov spaces,https://arxiv.org/abs/2511.09071v2
+Q6,2026-01-28,A note on approximation in weighted Korobov spaces via multiple rank-1 lattices,https://arxiv.org/abs/2601.20290v2
+Q6,2026-04-01,A deterministic multiple-shift lattice algorithm for function approximation in Korobov and half-period Cosine spaces,https://arxiv.org/abs/2604.01146v4
+Q6,2020-02-22,Kernel interpolation with continuous volume sampling,https://arxiv.org/abs/2002.09677v1
+Q6,2014-04-12,"The static and dynamic polarisability, and the Stark and black-body radiation frequency shifts of the molecular hydrogen ions H2+, HD+, and D2+",https://arxiv.org/abs/1404.3284v1
+Q6,2023-06-16,Samplet basis pursuit: Multiresolution scattered data approximation with sparsity constraints,https://arxiv.org/abs/2306.10180v4
+Q6,2026-09-11,Structure-preserving quasi-interpolation for vector-valued function with multiple physical constraints,https://arxiv.org/abs/2609.12912v1
+Q6,2026-03-05,Worst-case $L_p$-approximation of periodic functions using median lattice algorithms,https://arxiv.org/abs/2603.05271v2
+Q6,2025-09-29,Universal $L_2$-approximation using median lattice algorithms,https://arxiv.org/abs/2509.24582v2
+Q6,2026-12-18,Greedy kernel quadrature: entropy-based rates and optimal convergence of sequential Bayesian quadrature,https://arxiv.org/abs/2612.30488v1
+Q6,2025-01-25,$L_2$-approximation using median lattice algorithms,https://arxiv.org/abs/2501.15331v3
+Q6,2026-09-01,Greedy sampling designs via reduced basis methods: optimal recovery in the uniform norm,https://arxiv.org/abs/2609.01578v1
+Q6,2026-09-14,A sharp bound for sampling widths in the uniform norm: kernel $D$-optimal designs and oversampling,https://arxiv.org/abs/2609.15556v1
+Q6,2024-07-29,Greedy Adaptive Local Recovery of Functions in Sobolev Spaces,https://arxiv.org/abs/2407.19864v1
+Q6,2026-12-19,Anchored Nyström Gaussian Process Surrogates in the Noiseless Regime,https://arxiv.org/abs/2612.32639v1
+Q6,2026-10-20,Trace Inverse Estimates and Kernel-based Meshfree Galerkin Methods for Elliptic Interface Problems,https://arxiv.org/abs/2610.27537v2
+Q7,2023-02-14,Extending error bounds for radial basis function interpolation to measuring the error in higher order Sobolev norms,https://arxiv.org/abs/2302.07306v2
+Q7,2024-02-24,Optimal Rates and Saturation for Noiseless Kernel Ridge Regression,https://arxiv.org/abs/2402.15718v2
+Q7,2024-01-02,Optimal Rates of Kernel Ridge Regression under Source Condition in Large Dimensions,https://arxiv.org/abs/2401.01270v1
+Q7,2026-12-12,The Positivity Barrier in Empirical-to-Gaussian Approximation,https://arxiv.org/abs/2612.19842v1
+Q8,2025-11-19,A Quantifier-Reversal Approximation Paradigm for Recurrent Neural Networks,https://arxiv.org/abs/2511.15326v1
+Q10,2018-06-01,k-Space Deep Learning for Reference-free EPI Ghost Correction,https://arxiv.org/abs/1806.00153v3
+Q10,2024-07-28,Sharp Bounds for Poly-GNNs and the Effect of Graph Noise,https://arxiv.org/abs/2407.19567v1
+Q10,2025-01-03,Learning Fricke signs from Maass form Coefficients,https://arxiv.org/abs/2501.02105v2
+Q10,2024-04-25,Fidelity and criticality in the nonreciprocal Aubry-Andr{é}-Harper model,https://arxiv.org/abs/2404.16704v3
+O1,2026,Suboptimality of Gaussian quadrature for Freud and logistic weights in weighted Sobolev spaces,https://doi.org/10.48550/arxiv.2611.11545
+O1,2026,Optimal Quadrature Errors and Sampling Numbers for Sobolev Spaces with Logarithmic Perturbation on Spheres,https://doi.org/10.1007/s00365-026-09776-1
+O1,2025,Optimal quadrature formulas in the Sobolev space of complex-valued functions,https://doi.org/10.29229/uzmj.2025-4-19
+O1,2016,Optimal order quasi-Monte Carlo integration in weighted Sobolev spaces of arbitrary smoothness,https://doi.org/10.1093/imanum/drw011
+O1,2018,The Analysis of Vertex Modified Lattice Rules in a Non-periodic Sobolev Space,https://doi.org/10.1007/978-3-319-72456-0_43
+O1,2020,Lower bounds for the error of quadrature formulas for Hilbert spaces,https://doi.org/10.1016/j.jco.2020.101544
+O1,2014,Complexity of oscillatory integration for univariate Sobolev spaces,https://doi.org/10.1016/j.jco.2014.07.001
+O1,2024,On determination of optimal coefficients of a quadrature formula of Hermite type in the Sobolev space W˜2(m) (T1),https://doi.org/10.1063/5.0199865
+O1,2019,Effective Dimension of Some Weighted Pre-Sobolev Spaces with Dominating Mixed Partial Derivatives,https://doi.org/10.1137/17m1158975
+O1,2015,Covering of spheres by spherical caps and worst-case error for equal weight cubature in Sobolev spaces,https://doi.org/10.1016/j.jmaa.2015.05.079
+O1,2025,Randomized Quadrature with Periodic Kernels: Applications to Cavalieri Volume Estimation,https://doi.org/10.5566/ias.3810
+O1,2015,On the Equivalence between Kernel Quadrature Rules and Random Feature Expansions,https://doi.org/10.48550/arxiv.1502.06800
+O1,2026,Subgroup Rank-1 Lattices: Structured Quadrature with an $O(n\log d)$ Feature Transform and Deterministic Guarantees in Korobov and Sobolev Spaces,https://doi.org/10.48550/arxiv.2612.42471
+O1,2026,Optimality of Quasi-Monte Carlo Methods and Suboptimality of the Sparse-Grid Gauss–Hermite Rule in Gaussian Sobolev Spaces,https://doi.org/10.1137/25m1794346
+O1,2024,An optimal interpolation formula of Hermite type in the Sobolev space,https://doi.org/10.2298/fil2423305h
+O1,2025,Discrete Geodesic Calculus in the Space of Sobolev Curves,https://doi.org/10.48550/arxiv.2505.10298
+O1,2026,Optimal quadrature for weighted function spaces on multivariate domains,https://doi.org/10.1093/imanum/drag094
+O1,2023,Suboptimality of Gauss–Hermite Quadrature and Optimality of the Trapezoidal Rule for Functions with Finite Smoothness,https://doi.org/10.1137/22m1480276
+O1,2026,Optimal numerical integration for functions in fractional Gaussian Sobolev spaces,https://doi.org/10.48550/arxiv.2604.03659
+O1,1999,Intractability Results for Positive Quadrature Formulas and Extremal Problems for Trigonometric Polynomials,https://doi.org/10.1006/jcom.1999.0507
+O2,2026,Sharp inverse statements for kernel approximation: Superconvergence and saturation,https://doi.org/10.48550/arxiv.2601.01808
+O2,2026,On the optimal shape parameter for kernel methods: Sharp direct and inverse statements,https://doi.org/10.48550/arxiv.2601.14070
+O2,2025,Sharp inverse statements for kernel interpolation,https://doi.org/10.1090/mcom/4094
+O2,2025,Sobolev Algorithm for Local Smoothness Analysis (SALSA) via Sharp Direct and Inverse Statements,https://doi.org/10.48550/arxiv.2512.17377
+O2,2005,Fluctuations of Temperature and Turbulent Radial Energy Transport in the Edge Plasma of the Wendelstein 7-AS Stellarator,https://openalex.org/W1604208980
+O2,2026,3DSS: 3D Surface Splatting for Inverse Rendering,https://doi.org/10.48550/arxiv.2605.05876
+O2,2021,Fine structure and radial evolution of sheath regions driven by interplanetary coronal mass ejections,https://openalex.org/W3120547581
+O2,2026,Computer Meta-Operational Mathematics: A Complete and Rigorous Extension of Meta-Operational Mathematics to Computer Operations and Their Compositional Inverses,https://doi.org/10.5281/zenodo.20431363
+O2,2024,Data-Driven Kernel Designs for Optimized Greedy Schemes: A Machine Learning Perspective,https://doi.org/10.1137/23m1551201
+O2,2026,Approximation of High-Dimensional Functions: A Bit-Complexity View,https://doi.org/10.4208/jcm.2610-m2026-0151
+O2,2012,Ballistic transport in one-dimensional magnetic nanojunctions:A first-principles Wannier function approach,https://openalex.org/W241276637
+O2,2026,A practitioner’s guide to Kolmogorov–Arnold networks,https://doi.org/10.1016/j.cosrev.2026.100991
+O2,2026,Error estimates for vector field interpolation based on generalized matrix-valued kernels,https://doi.org/10.48550/arxiv.2608.04313
+O2,2003,Measurement of the Diffractive Structure Function of the Antiproton in Proton-Antiproton Collisions at √s = 1800 and 630 GeV,https://doi.org/10.48496/eq1c-s910
+O2,2026,General superconvergence for kernel-based approximation,https://doi.org/10.1093/imanum/drag133
+O2,2026,Spectral Alignment of Kernel Matrices and Applications,https://doi.org/10.1137/24m1694677
+O2,2023,Data-driven mode shape selection and model-based vibration suppression of 3-RRR parallel manipulator with flexible actuation links,https://doi.org/10.48550/arxiv.2310.06542
+O2,2026,Reliable sampling-based RKHS norm estimation via superconvergence,https://doi.org/10.48550/arxiv.2605.20091
+O2,2026,A-PIKS: Active Learning for Physics-Informed Kernel Methods,https://doi.org/10.48550/arxiv.2612.15598
+O2,1986,Diffusion and mass transfer in supercritical fluids,https://doi.org/10.1002/aic.690321214
+O3,2021,"Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges",https://doi.org/10.48550/arxiv.2104.13478
+O3,2026,"Kernel Design in Particle Mesh Ewald Methods: Splitting, Interpolation, and Upsampling",https://doi.org/10.48550/arxiv.2611.23737
+O3,2008,Kernel Learning: Automatic Selection of Optimal Kernels,https://openalex.org/W2949658187
+O3,2025,Grid Search Based Hyperparameter-Tuned Deep Learning Model for Osteoporosis Diagnosis with Bi-Cubic Interpolation of X-Ray Images,https://doi.org/10.1007/s44230-025-00102-9
+O3,2020,The Nyquist sampling rate for spiraling curves,https://doi.org/10.1016/j.acha.2020.01.005
+O3,2014,Sampling Curves With Finite Rate of Innovation,https://doi.org/10.1109/tsp.2013.2292033
+O3,2024,Neural Operators with Localized Integral and Differential Kernels,https://doi.org/10.48550/arxiv.2402.16845
+O3,2020,Fourier Features Let Networks Learn High Frequency Functions in Low Dimensional Domains,https://doi.org/10.48550/arxiv.2006.10739
+O3,2022,Image Subtraction in Fourier Space,https://doi.org/10.3847/1538-4357/ac7394
+O3,2026,Interpretable and Frugal Learning Systems Employing Multiresolution Pyramids and Volterra Kernels,https://doi.org/10.48550/arxiv.2606.15011
+O3,2008,Machine learning in the service of understanding human learning: an ideal observer-based analysis of the learning curve,https://openalex.org/W2952245652
+O3,2026,Boundary-to-Grid Multiscale Operator Learning for Varying Domains and Boundary Conditions,https://doi.org/10.48550/arxiv.2612.25505
+O3,2026,"Koopman Operator, Koopman Spectrum, and Their Learning on Reproducing Kernel Banach Spaces",https://doi.org/10.48550/arxiv.2612.23590
+O3,2026,Preconditioned additive gaussian processes with fourier acceleration,https://doi.org/10.3934/fods.2026013
+O3,2005,Shading by Quaternion Interpolation,https://openalex.org/W2120717997
+O3,2026,The Kernel Spectrum Is Not Enough: Close Pairs Drive Catastrophic Overfitting,https://doi.org/10.5281/zenodo.24769640
+O3,2020,Malliavin--Mancino Estimators Implemented with Nonuniform Fast Fourier Transforms,https://doi.org/10.1137/20m1325903
+O3,2008,Fourier-based invariant image descriptors,https://openalex.org/W2488264323
+O3,2026,Non-asymptotic Analysis of Matérn Regression: The Roles of Target and Kernel Lengthscales,https://doi.org/10.48550/arxiv.2608.22553
+O3,2015,An Image Recapture Detection Algorithm Based on Learning Dictionaries of Edge Profiles,https://doi.org/10.1109/tifs.2015.2392566
+O4,2014,Quadrature rules and distribution of points on manifolds,https://doi.org/10.2422/2036-2145.201103_007
+O4,2013,Efficient Algorithms for the Computation of Optimal Quadrature Points on Riemannian Manifolds,https://openalex.org/W278479801
+O4,2019,Optimal Monte Carlo integration on closed manifolds,https://doi.org/10.1007/s11222-019-09894-w
+O4,2013,Discrepancy and numerical integration in Sobolev spaces on metric measure spaces,https://openalex.org/W2205789149
+O4,2023,Random points are optimal for the approximation of Sobolev functions,https://doi.org/10.1093/imanum/drad014
+O4,2026,Optimal Monte Carlo integration on matrix manifolds,https://doi.org/10.48550/arxiv.2610.16965
+O4,2018,Points on manifolds with asymptotically optimal covering radius,https://doi.org/10.1016/j.jco.2018.03.002
+O4,2026,Optimal quadrature for weighted function spaces on multivariate domains,https://doi.org/10.1093/imanum/drag094
+O4,2022,"Gauss Quadrature for Freud Weights, Modulation Spaces, and Marcinkiewicz-Zygmund Inequalities",https://doi.org/10.48550/arxiv.2208.01122
+O4,2015,On the Equivalence between Kernel Quadrature Rules and Random Feature Expansions,https://doi.org/10.48550/arxiv.1502.06800
+O4,2015,Covering of spheres by spherical caps and worst-case error for equal weight cubature in Sobolev spaces,https://doi.org/10.1016/j.jmaa.2015.05.079
+O4,2025,Integral Representations of Sobolev Spaces via ReLU$^k$ Activation Function and Optimal Error Estimates for Linearized Networks,https://doi.org/10.48550/arxiv.2505.00351
+O4,2026,Random nodes with positive weights: Richter-Tchakaloff rules and optimal positive quadrature,https://doi.org/10.48550/arxiv.2610.32699
+O4,2026,Approximation of PDE solution manifolds: Sparse-grid interpolation and quadrature,https://doi.org/10.48550/arxiv.2601.22825
+O4,2018,Approximate Quadrature Measures on Data-Defined Spaces,https://doi.org/10.1007/978-3-319-72456-0_41
+O4,2026,Greedy kernel quadrature: entropy-based rates and optimal convergence of sequential Bayesian quadrature,https://doi.org/10.48550/arxiv.2612.30488
+O4,2020,"Sampling, Marcinkiewicz–Zygmund inequalities, approximation, and quadrature rules",https://doi.org/10.1016/j.jat.2020.105455
+O4,2025,Discrete Geodesic Calculus in the Space of Sobolev Curves,https://doi.org/10.48550/arxiv.2505.10298
+O4,2014,QMC designs: Optimal order Quasi Monte Carlo integration schemes on the sphere,https://doi.org/10.1090/s0025-5718-2014-02839-1
+O4,2020,Cubature formulas and Sobolev inequalities,https://doi.org/10.48550/arxiv.2012.08109
+O6,2020,"Sampling, Marcinkiewicz–Zygmund inequalities, approximation, and quadrature rules",https://doi.org/10.1016/j.jat.2020.105455
+O6,2022,Sampling discretization and related problems,https://doi.org/10.1016/j.jco.2022.101653
+O6,2021,Curve Based Approximation of Measures on Manifolds by Discrepancy Minimization,https://doi.org/10.1007/s10208-021-09491-2
+O6,2014,Discrete Fourier analysis - Structures in sumsets,https://openalex.org/W2425289631
+O6,2026,Resolving Tusnády's Problem,https://doi.org/10.48550/arxiv.2611.06998
+O6,2026,"Walsh Analysis in the Twenty-First Century: Convergence, Summability, Nonlinear Approximation, Universality, and Digital Applications",https://doi.org/10.48550/arxiv.2611.09010
+O6,2025,Parameter choice strategies for regularized least squares approximation of noisy continuous functions on the unit circle,https://doi.org/10.1016/j.apnum.2025.10.005
+O6,2026,An Optimization Approach to Weight Collocation for Scattered Spherical Data,https://doi.org/10.48550/arxiv.2607.20085
+O6,2013,Optimal cubature in Besov spaces with dominating mixed smoothness on the unit square,https://doi.org/10.1016/j.jco.2013.09.001
+O6,2016,Hyperbolic Cross Approximation,https://doi.org/10.48550/arxiv.1601.03978
+O6,2017,Mapping properties of multi-parameter multipliers,https://openalex.org/W2790026231
+O6,2013,Applications of classical approximation theory to periodic basis function networks and computational harmonic analysis,https://doi.org/10.1007/s13373-013-0043-1
+O6,2015,Distributing many points on spheres: Minimal energy and designs,https://doi.org/10.1016/j.jco.2015.02.003
+O6,2021,A New Upper Bound for Sampling Numbers,https://doi.org/10.1007/s10208-021-09504-0
+O6,2026,Minimal subsampled rank-1 lattices for multivariate approximation with optimal convergence rate,https://doi.org/10.1090/mcom/4212
+O6,2026,Short spherical $t$-design curves,https://doi.org/10.48550/arxiv.2607.15386
+O6,2026,Quasi-Monte Carlo hyperinterpolation,https://doi.org/10.1016/j.cam.2026.117612
+O6,2026,Random nodes with positive weights: Richter-Tchakaloff rules and optimal positive quadrature,https://doi.org/10.48550/arxiv.2610.32699
+O6,2023,On the reconstruction of functions from values at subsampled quadrature points,https://doi.org/10.1090/mcom/3896
+O6,2025,Optimal sampling for least-squares approximation,https://doi.org/10.1007/s10208-025-09738-2
+O7,2022,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://doi.org/10.48550/arxiv.2209.07736
+O7,2026,Extrapolation across Phase Transitions with Polynomial and Kernel Regression: Error Bounds and Power-Law Scaling,https://doi.org/10.48550/arxiv.2611.38278
+O7,2026,A Proper SQ PTAS for Agnostic Learning of Arbitrarily Biased ReLUs,https://doi.org/10.48550/arxiv.2612.46328
+O7,2026,Attention Function as an Intrinsic Inductive Bias: How Models' Behavior Diverges in Novel Contexts,https://doi.org/10.48550/arxiv.2609.39188
+O7,2026,"The cost of assuming nothing: Inductive bias in deep learning, from first principles to the life sciences",https://doi.org/10.5281/zenodo.21807015
+O7,2021,"Random Features for Kernel Approximation: A Survey on Algorithms, Theory, and Beyond",https://doi.org/10.1109/tpami.2021.3097011
+O7,2022,Neural Tangent Kernel: A Survey,https://doi.org/10.48550/arxiv.2208.13614
+O7,2022,"Optimal bump functions for shallow ReLU networks: Weight decay, depth separation and the curse of dimensionality",https://doi.org/10.48550/arxiv.2209.01173
+O7,2026,Exactness at Inference: A Representational Criterion for Out-of-Distribution Generalization,https://doi.org/10.48550/arxiv.2609.24942
+O7,2026,Learning to Extrapolate to New Tasks: A Relational Approach to Task Extrapolation,https://doi.org/10.48550/arxiv.2605.30132
+O7,2022,"On Connecting Deep Trigonometric Networks with Deep Gaussian Processes: Covariance, Expressivity, and Neural Tangent Kernel",https://doi.org/10.48550/arxiv.2203.07411
+O7,2023,Theory of graph neural networks: representation and learning,https://doi.org/10.4171/icm2022/162
+O7,2026,Enhancing neural network extrapolation in thermo-fluid systems using steady-state solutions,https://doi.org/10.48550/arxiv.2606.18417
+O7,2020,Infinite attention: NNGP and NTK for deep attention networks,https://doi.org/10.48550/arxiv.2006.10540
+O7,2018,Gaussian Process Behaviour in Wide Deep Neural Networks,https://doi.org/10.48550/arxiv.1804.11271
+O7,2026,A practitioner’s guide to Kolmogorov–Arnold networks,https://doi.org/10.1016/j.cosrev.2026.100991
+O7,2024,Feature contamination: Neural networks learn uncorrelated features and fail to generalize,https://doi.org/10.48550/arxiv.2406.03345
+O7,2026,Softplus Attention with Re-weighting Boosts Length Extrapolation in Large Language Models,https://doi.org/10.48550/arxiv.2501.13428
+O7,2026,On the Expressivity of Selective State-Space Layers: A Multivariate Polynomial Approach,https://doi.org/10.48550/arxiv.2502.02209
+O7,2024,Two Stones Hit One Bird: Bilevel Positional Encoding for Better Length Extrapolation,https://doi.org/10.48550/arxiv.2401.16421
+D1,2020-04-01,Lower Bounds for the Error of Quadrature Formulas for Hilbert Spaces,https://arxiv.org/abs/2004.00274v2
+D1,2014-08-26,New lower bound estimates for quadratures of bounded analytic functions,https://arxiv.org/abs/1408.6024v2
+D1,2015-11-12,Optimal quadrature rules for isogeometric analysis,https://arxiv.org/abs/1511.03882v1
+D1,2024-01-14,How sharp are error bounds? --lower bounds on quadrature worst-case errors for analytic functions,https://arxiv.org/abs/2401.07196v2
+D1,2017-02-15,Dispersion optimized quadratures for isogeometric analysis,https://arxiv.org/abs/1702.04540v3
+D1,2014-10-30,Optimal quadrature formulas with derivatives in Sobolev space,https://arxiv.org/abs/1410.8423v1
+D1,2026-11-16,Optimal Quadrature and the Curse of Dimensionality for a Veronese Class,https://arxiv.org/abs/2611.21004v1
+D1,2024-12-23,Optimal quadrature for weighted function spaces on multivariate domains,https://arxiv.org/abs/2412.17546v1
+D1,2016-09-05,Optimal Quadrature Formulas for the Sobolev Space $H^1$,https://arxiv.org/abs/1609.01146v1
+D1,2023-04-04,Machine Learning Discovery of Optimal Quadrature Rules for Isogeometric Analysis,https://arxiv.org/abs/2304.01802v1
+D1,2008-12-11,"On an optimal quadrature formula in Sobolev space $L_2^{(m)} (0,1)$",https://arxiv.org/abs/0812.2081v1
+D1,2009-11-16,"Optimal Quadrature Formulas with Positive Coefficients in $L_2^{(m)}(0,1)$ Space",https://arxiv.org/abs/0911.2896v1
+D1,2021-02-15,Optimal quadrature formulas for computing of Fourier integrals in a Hilbert space,https://arxiv.org/abs/2102.07551v1
+D1,2010-05-02,"Optimal quadrature formulas of closed type in the space $L_2^{(m)}(0,1)$",https://arxiv.org/abs/1005.0163v1
+D1,2019-07-31,Construction of optimal quadrature formulas exact for exponentional-trigonometric functions by Sobolev's method,https://arxiv.org/abs/1907.13289v1
+D1,2019-07-30,On an optimal quadrature formula for approximation of Fourier integrals in the space $L_2^{(1)}$,https://arxiv.org/abs/1907.12702v1
+D1,2021-02-15,"On an optimal quadrature formula for approximation of Fourier integrals in the space $W_2^{(1,0)}$",https://arxiv.org/abs/2102.07516v1
+D1,2019-08-01,"The order of convergence of an optimal quadrature formula with derivative in the space $W_2^{(2,1)}$",https://arxiv.org/abs/1908.00450v1
+D1,2024-01-29,Optimal quadrature errors and sampling numbers for Sobolev spaces with logarithmic perturbation on spheres,https://arxiv.org/abs/2401.16199v1
+D1,2010-10-25,"Optimal Quadrature Formulas in the Sense of Sard in $W_2^{(m,m-1)}$ Space",https://arxiv.org/abs/1010.5172v1
+D1,2016-07-14,Accurate and efficient numerical calculation of stable densities via optimized quadrature and asymptotics,https://arxiv.org/abs/1607.04247v3
+D1,2026-12-01,"An Exponentially Fitted Optimal Quadrature Formula With First Derivative in the Space $W_2^{(3,2)}(0,1)$",https://arxiv.org/abs/2612.00947v1
+D1,2008-10-30,"Calculation of Coefficients of the Optimal Quadrature Formulas in the $W_2^{m,m-1}(0,1)$ Space",https://arxiv.org/abs/0810.5421v1
+D1,2008-11-01,"Calculation of the Norm of the Error Functional of Optimal Quadrature Formulas in the Space $W_2^{(2,1)}(0,1)$",https://arxiv.org/abs/0811.0064v1
+D1,2017-07-02,"Optimal quadrature formulas for the Cauchy type singular integral in the Sobolev space $L_2^{(2)}(0,1)$",https://arxiv.org/abs/1707.00242v1
+D1,2020-01-07,Optimal quadrature formulas for non-periodic functions in Sobolev space and its application to CT image reconstruction,https://arxiv.org/abs/2001.02636v2
+D1,2016-12-29,"Dispersion-optimized quadrature rules for isogeometric analysis: modified inner products, their dispersion properties, and optimally blended schemes",https://arxiv.org/abs/1612.09097v1
+D2,2020-04-01,Lower Bounds for the Error of Quadrature Formulas for Hilbert Spaces,https://arxiv.org/abs/2004.00274v2
+D2,2013-11-08,Entropy and sampling numbers of classes of ridge functions,https://arxiv.org/abs/1311.2005v1
+D2,2016-04-01,Product rules are optimal for numerical integration in classical smoothness spaces,https://arxiv.org/abs/1604.00261v1
+D2,2013-04-11,The Curse of Dimensionality for Numerical Integration of Smooth Functions II,https://arxiv.org/abs/1304.3372v2
+D2,2012-11-05,The Curse of Dimensionality for Numerical Integration of Smooth Functions,https://arxiv.org/abs/1211.0871v2
+D2,2018-04-11,The curse of dimensionality for numerical integration on general domains,https://arxiv.org/abs/1804.03957v1
+D2,2022-04-26,A sharp upper bound for sampling numbers in $L_{2}$,https://arxiv.org/abs/2204.12621v2
+D2,2014-09-23,Some Results on the Complexity of Numerical Integration,https://arxiv.org/abs/1409.6714v2
+D2,2023-07-13,Optimal Algorithms for Numerical Integration: Recent Results and Open Problems,https://arxiv.org/abs/2307.06787v1
+D2,2015-01-08,Optimal quasi-Monte Carlo rules on order 2 digital nets for the numerical integration of multivariate periodic functions,https://arxiv.org/abs/1501.01800v2
+D2,2026-02-23,"Extreme $L_p$ discrepancy, numerical integration and the curse of dimensionality",https://arxiv.org/abs/2602.19760v3
+D2,2016-09-05,Optimal Quadrature Formulas for the Sobolev Space $H^1$,https://arxiv.org/abs/1609.01146v1
+D2,2026-11-16,Optimal Quadrature and the Curse of Dimensionality for a Veronese Class,https://arxiv.org/abs/2611.21004v1
+D3,2017-02-05,Rational integrability of trigonometric polynomial potentials on the flat torus,https://arxiv.org/abs/1702.01432v1
+D3,2026-03-08,The Integration of Stepanov Remotely Almost Periodic Functions,https://arxiv.org/abs/2603.07503v1
+D3,2003-09-05,More About Trigonometric Series and Integration,https://arxiv.org/abs/math/0309115v1
+D3,2013-05-14,Modified trigonometric integrators,https://arxiv.org/abs/1305.3216v2
+D3,2023-02-06,New lower bounds for the integration of periodic functions,https://arxiv.org/abs/2302.02639v2
+D3,2013-03-14,On estimates of trigonometrical integrals,https://arxiv.org/abs/1303.3455v1
+D3,2001-01-02,Some divergent trigonometric integrals,https://arxiv.org/abs/math/0101011v1
+D3,2006-12-22,Path Integrals on a Compact Manifold with Non-negative Curvature,https://arxiv.org/abs/math/0612711v1
+D3,2013-02-28,Order estimates of the best $n$-term orthogonal trigonometric approximations of the classes ${\cal F}_{q}^ψ$ of periodic functions in the integral metrics,https://arxiv.org/abs/1302.7130v2
+D3,2020-11-30,Log-trigonometric integrals and elliptic functions,https://arxiv.org/abs/2012.01161v1
+D3,2017-02-09,Trigonometric integrators for quasilinear wave equations,https://arxiv.org/abs/1702.02981v3
+D3,2015-06-15,Erdős-Surányi sequences and trigonometric integrals,https://arxiv.org/abs/1506.04555v1
+D3,2016-06-28,Integral of radical trigonometric functions revisited,https://arxiv.org/abs/1606.08544v3
+D3,2021-11-11,On estimates for trigonometric integrals with quadratic phase,https://arxiv.org/abs/2111.10732v1
+D3,2016-06-02,Tent-transformed lattice rules for integration and approximation of multivariate non-periodic functions,https://arxiv.org/abs/1606.00648v1
+D3,2015-08-12,Trigonometric time integrators for the Zakharov system,https://arxiv.org/abs/1508.02900v2
+D3,2020-09-28,Time-slicing approximation of Feynman path integrals on compact manifolds,https://arxiv.org/abs/2009.13281v3
+D3,2017-07-11,Integration by parts and quasi-invariance for the horizontal Wiener measure on a foliated compact manifold,https://arxiv.org/abs/1707.03135v3
+D3,2007-05-16,The integrals in Gradshteyn and Ryzhik. Part 5: Some trigonometric integrals,https://arxiv.org/abs/0705.2379v1
+D3,2012-06-28,Integrable modules for Lie Torus,https://arxiv.org/abs/1206.6609v2
+D3,2018-02-22,Integrals in Gradshteyn and Ryzhik: Hyperbolic and trigonometric function,https://arxiv.org/abs/1803.00632v1
+D3,2003-10-08,On Kontsevich integral of torus knots,https://arxiv.org/abs/math/0310111v3
+D3,2007-07-20,Integral Concentration of idempotent trigonometric polynomials with gaps,https://arxiv.org/abs/0707.3023v2
+D3,2004-07-27,Torus Actions and Integrable Systems,https://arxiv.org/abs/math/0407455v1
+D3,2023-08-06,Automorphic Integrals with Rational Period Functions and Arithmetical Identities,https://arxiv.org/abs/2308.03039v1
+D3,2026-09-14,How well do fast discrete trigonometric transforms work for parametric numerical integration?,https://arxiv.org/abs/2609.15577v1
+D3,2004-02-19,Singular integral operators on non-compact manifolds and analysis on polyhedral domains,https://arxiv.org/abs/math/0402322v1
+D3,2014-07-18,Special values of trigonometric Dirichlet series and Eichler integrals,https://arxiv.org/abs/1407.5119v1
+D3,2024-12-26,Asymptotic expansions for the generalised trigonometric integral and its zeros,https://arxiv.org/abs/2412.19174v2
+D3,2023-03-09,Approximation of generalized Poisson integrals by interpolation trigonometric polynomials,https://arxiv.org/abs/2303.05568v2
+D3,2002-03-04,Integrable tops and non-commutative torus,https://arxiv.org/abs/nlin/0203003v1
+D3,2014-11-27,A trigonometric integrator for the constrained ring polymer Hamiltonian dynamics,https://arxiv.org/abs/1411.7451v3
+D3,2025-12-30,Integrality of a trigonometric determinant arising from a conjecture of Sun,https://arxiv.org/abs/2512.24012v1
+D3,2025-08-07,Uniform asymptotic expansions for generalised trigonometric integrals and their zeros,https://arxiv.org/abs/2508.05872v1
+D3,2013-04-01,Explicit constructions of quasi-Monte Carlo rules for the numerical integration of high dimensional periodic functions,https://arxiv.org/abs/1304.0329v1
+D3,2014-09-20,Optimal point sets for quasi-Monte Carlo integration of bivariate periodic functions with bounded mixed derivatives,https://arxiv.org/abs/1409.5894v2
+D3,2019-05-06,On the integrability of the Benjamin-Ono equation on the torus,https://arxiv.org/abs/1905.01849v2
+D3,2020-03-03,On differentiation of integrals in the infinite-dimensional torus,https://arxiv.org/abs/2003.01633v2
+D3,2015-10-26,Trigonometric version of quantum-classical duality in integrable systems,https://arxiv.org/abs/1510.07509v1
+D3,2014-07-11,Error analysis of trigonometric integrators for semilinear wave equations,https://arxiv.org/abs/1407.3042v3
+D3,2026-09-17,"Trigonometric Nosé--Hoover oscillator: chaos, periodic orbits and integrability",https://arxiv.org/abs/2609.19958v1
+D3,2015-07-20,On quasi-periodicity properties of fractional integrals and fractional derivatives of periodic functions,https://arxiv.org/abs/1507.05567v1
+D3,2009-08-19,Integral TQFT for a one-holed torus,https://arxiv.org/abs/0908.2796v3
+D3,2004-04-14,A computation of the Kontsevich integral of torus knots,https://arxiv.org/abs/math/0404264v2
+D3,2022-10-06,Deformational rigidity of integrable metrics on the torus,https://arxiv.org/abs/2210.02961v1
+D3,2022-08-05,Automorphic Integrals with Log-polynomial Period Functions and Arithmetical Identities,https://arxiv.org/abs/2208.03102v1
+D3,2016-01-27,The Kato class on compact manifolds with integral bounds on the negative part of Ricci curvature,https://arxiv.org/abs/1601.07441v2
+D3,2019-12-31,Gauge Theory and Boundary Integrability II: Elliptic and Trigonometric Case,https://arxiv.org/abs/1912.13441v1
+D3,2014-05-03,Approximation of classes of convolutions of periodic functions by Zygmund sums in integral metrics,https://arxiv.org/abs/1405.0571v1
+D3,2022-07-04,Some exponential and trigonometric integrals involving the log gamma function,https://arxiv.org/abs/2207.01621v1
+D3,2020-08-07,A sequence of elementary integrals related to integrals studied by Glaisher that contain trigonometric and hyperbolic functions,https://arxiv.org/abs/2008.04097v2
+D3,1993-06-22,Integrable extensions of the rational and trigonometric $A_N$ Calogero Moser potentials,https://arxiv.org/abs/hep-th/9306112v3
+D3,2022-05-04,General spherical harmonic bra-ket overlap integrals of trigonometric functions,https://arxiv.org/abs/2205.02337v2
+D3,2018-12-11,Trigonometric integrable tops from solutions of associative Yang-Baxter equation,https://arxiv.org/abs/1812.04209v3
+D3,2015-01-08,Optimal quasi-Monte Carlo rules on order 2 digital nets for the numerical integration of multivariate periodic functions,https://arxiv.org/abs/1501.01800v2
+D3,2010-05-19,Some trigonometric integrals involving the log gamma and the digamma function,https://arxiv.org/abs/1005.3469v1
+D3,2022-05-06,Two-dimensional massive integrable models on a torus,https://arxiv.org/abs/2205.03359v3
+D3,2015-08-15,On an integrable magnetic geodesic flow on the two-torus,https://arxiv.org/abs/1508.03745v2
+D3,2016-01-16,On the integrable magnetic geodesic flow on a 2-torus,https://arxiv.org/abs/1601.04160v1
+D3,2019-02-24,First integral by means of the uniformization over the torus,https://arxiv.org/abs/1902.08931v3
+D3,2005-09-23,Integral Bases for Certain TQFT-Modules of the Torus,https://arxiv.org/abs/math/0509565v1
+D3,2016-10-16,On first integrals of geodesic flows on a two-torus,https://arxiv.org/abs/1610.04822v1
+D3,2021-09-15,Recurrence relations for off-shell Bethe vectors in trigonometric integrable models,https://arxiv.org/abs/2109.07528v3
+D3,2013-11-27,"$F_4$ Quantum Integrable, rational and trigonometric models: space-of-orbits view",https://arxiv.org/abs/1311.6854v2
+D3,2011-11-29,Multiple integral representation for the trigonometric SOS model with domain wall boundaries,https://arxiv.org/abs/1111.6683v2
+D3,2018-05-11,On energy conservation by trigonometric integrators in the linear case with application to wave equations,https://arxiv.org/abs/1805.04305v1
+D3,2007-07-14,"The integrals in Gradshteyn and Ryzhik. Part9: Combinations of logarithms, rational and trigonometric functions",https://arxiv.org/abs/0707.2124v1
+D3,2018-11-06,One-stage explicit trigonometric integrators for effectively solving quasilinear wave equations,https://arxiv.org/abs/1811.02252v4
+D3,2018-12-31,Some trigonometric integrals and the Fourier transform of a spherically symmetric exponential function,https://arxiv.org/abs/1812.11730v1
+D3,2010-04-14,The integrals in Gradshteyn and Ryzhik. Part 13: Trigonometric forms of the beta function,https://arxiv.org/abs/1004.2439v1
+D3,2010-03-01,Bäcklund Transformations as exact integrable time-discretizations for the trigonometric Gaudin model,https://arxiv.org/abs/1003.0389v2
+D3,2021-02-12,Unified Compact Numerical Quadrature Formulas for Hadamard Finite Parts of Singular Integrals of Periodic Functions,https://arxiv.org/abs/2102.06461v1
+D3,2013-04-29,Bethe Vectors of Quantum Integrable Models with GL(3) Trigonometric $R$-Matrix,https://arxiv.org/abs/1304.7602v2
+D3,2005-05-27,Exact cohomology sequences with integral coefficients for torus actions,https://arxiv.org/abs/math/0505607v2
+D3,1997-12-23,Quadratically integrable geodesic flows on the torus and on the Klein bottle,https://arxiv.org/abs/solv-int/9712019v1
+D4,2013-09-13,Multivariate Anisotropic Interpolation on the Torus,https://arxiv.org/abs/1309.3432v2
+D4,2023-08-30,Spectral statistics of interpolating random circulant matrix and its applications to random circulant graphs,https://arxiv.org/abs/2308.16296v2
+D4,2020-07-13,Fast approximation by periodic kernel-based lattice-point interpolation with application in uncertainty quantification,https://arxiv.org/abs/2007.06367v3
+D4,2024-08-23,Gagliardo-Nirenberg interpolation inequality for symmetric spaces on Noncommutative torus,https://arxiv.org/abs/2408.13094v2
+D4,2026-09-02,Scattered data interpolation on the torus by compactly supported multinode Shepard operators,https://arxiv.org/abs/2609.02259v1
+D4,2000-09-30,Morita Equivalence and Interpolation of The Dirac-Born-infeld Theory on the Non-Commutative Torus,https://arxiv.org/abs/hep-th/0010001v1
+D6,2014-10-30,Optimal quadrature formulas with derivatives in Sobolev space,https://arxiv.org/abs/1410.8423v1
+D6,2016-09-05,Optimal Quadrature Formulas for the Sobolev Space $H^1$,https://arxiv.org/abs/1609.01146v1
+D6,2020-01-07,Optimal quadrature formulas for non-periodic functions in Sobolev space and its application to CT image reconstruction,https://arxiv.org/abs/2001.02636v2
+D6,2008-12-11,"On an optimal quadrature formula in Sobolev space $L_2^{(m)} (0,1)$",https://arxiv.org/abs/0812.2081v1
+D6,2026-11-08,Suboptimality of Gaussian quadrature for Freud and logistic weights in weighted Sobolev spaces,https://arxiv.org/abs/2611.11545v1
+D6,2024-01-29,Optimal quadrature errors and sampling numbers for Sobolev spaces with logarithmic perturbation on spheres,https://arxiv.org/abs/2401.16199v1
+D6,2017-07-02,"Optimal quadrature formulas for the Cauchy type singular integral in the Sobolev space $L_2^{(2)}(0,1)$",https://arxiv.org/abs/1707.00242v1
+D6,2018-05-18,Numerical quadrature in the Brillouin zone for periodic Schrodinger operators,https://arxiv.org/abs/1805.07144v2
+D6,2026-12-26,Subgroup Rank-1 Lattices: Structured Quadrature with an $O(n\log d)$ Feature Transform and Deterministic Guarantees in Korobov and Sobolev Spaces,https://arxiv.org/abs/2612.42471v1
+D6,2006-02-03,7 dB quadrature squeezing at 860 nm with periodically-poled KTiOPO4,https://arxiv.org/abs/quant-ph/0602036v3
+D6,2021-02-12,Unified Compact Numerical Quadrature Formulas for Hadamard Finite Parts of Singular Integrals of Periodic Functions,https://arxiv.org/abs/2102.06461v1
+D6,2021-02-12,Exactness and Convergence Properties of Some Recent Numerical Quadrature Formulas for Supersingular Integrals of Periodic Functions,https://arxiv.org/abs/2102.06469v1
+D7,2019-11-04,Time/Accuracy Tradeoffs for Learning a ReLU with respect to Gaussian Marginals,https://arxiv.org/abs/1911.01462v1
+D7,2025-10-05,Configuration-Dependent Lower Bounds for Approximation by Shallow ReLU$^k$ Networks on the Sphere,https://arxiv.org/abs/2510.04060v3
+D7,2018-02-26,"Limits on representing Boolean functions by linear combinations of simple functions: thresholds, ReLUs, and low-degree polynomials",https://arxiv.org/abs/1802.09121v1
+D7,2023-02-24,Lower Bounds on the Depth of Integral ReLU Neural Networks via Lattice Polytopes,https://arxiv.org/abs/2302.12553v1
+D7,2026-10-31,Parameter Bounds and Inverse Approximation for Linearized ReLU$^k$ Networks on the Sphere,https://arxiv.org/abs/2611.00656v1
+D7,2026-08-12,Exact ReLU realization of binary affine refinement iterates via reflection folding and cone switching,https://arxiv.org/abs/2609.11962v1
+D7,2026-10-10,Convergence of Least Squares Methods for PDEs on R^d with Shallow ReLU^k Networks,https://arxiv.org/abs/2610.14457v2
+D7,2026-11-10,Geometry-Dependent Approximation and Stability Properties of Shallow ReLU$^k$ Networks on Bounded Euclidean Domains,https://arxiv.org/abs/2611.13952v1
+D7,2025-05-16,A Training Framework for Optimal and Stable Training of Polynomial Neural Networks,https://arxiv.org/abs/2505.11589v1
+D7,2025-02-21,EHands: Quantum Protocol for Polynomial Computation on Real-Valued Encoded States,https://arxiv.org/abs/2502.15928v3
+D7,2026-09-18,Weighted Quantum Signal Processing: Low-Depth Polynomial Approximation with Applications to Kolmogorov-Arnold Networks,https://arxiv.org/abs/2609.21567v4
+D7,2026-05-02,The Banach-Butterfly Invariant: Influence-Adaptive Walsh Geometry for Ternary Polynomial Threshold Functions,https://arxiv.org/abs/2605.01637v1
+F1,2022-05-26,On the Inconsistency of Kernel Ridgeless Regression in Fixed Dimensions,https://arxiv.org/abs/2205.13525v3
+F1,2024-09-27,"Classical Statistical (In-Sample) Intuitions Don't Generalize Well: A Note on Bias-Variance Tradeoffs, Overfitting and Moving from Fixed to Random Designs",https://arxiv.org/abs/2409.18842v1
+F2,2019-05-26,Asymptotic learning curves of kernel methods: empirical data v.s. Teacher-Student paradigm,https://arxiv.org/abs/1905.10843v8
+F2,2020-02-07,Spectrum Dependent Learning Curves in Kernel Regression and Wide Neural Networks,https://arxiv.org/abs/2002.02561v7
+F2,2021-10-23,Learning curves for Gaussian process regression with power-law priors and targets,https://arxiv.org/abs/2110.12231v2
+F2,2026-09-28,"First Learn, Then Memorize: The Spectral Bias of Diffusion Models",https://arxiv.org/abs/2609.35377v1
+F2,2026-10-29,The Dynamics of Spectral Bias in Operator Learning,https://arxiv.org/abs/2611.34988v1
+F3,2022-02-10,A Directional Equispaced interpolation-based Fast Multipole Method for oscillatory kernels,https://arxiv.org/abs/2202.04894v1
+F3,2026-01-26,A mixed interpolation-regression method for numerical integration on the unit circle using zeros of para-orthogonal polynomials,https://arxiv.org/abs/2601.18721v1
+F3,2016-10-04,Pick interpolation on the polydisc: small families of sufficient kernels,https://arxiv.org/abs/1610.01080v1
+F3,2010-07-16,Scattered Data Interpolation on Embedded Submanifolds with Restricted Positive Definite Kernels: Sobolev Error Estimates,https://arxiv.org/abs/1007.2825v2
+F3,2024-07-31,Quasi-interpolation using generalized Gaussian kernels,https://arxiv.org/abs/2407.21283v2
+F3,2024-03-31,Connection Heat Kernel On Connection Lattices And Connection Discrete Torus,https://arxiv.org/abs/2404.00668v1
+F3,2020-05-22,Consistency of Empirical Bayes And Kernel Flow For Hierarchical Parameter Estimation,https://arxiv.org/abs/2005.11375v2
+F3,2024-03-21,On Weighted Trigonometric Regression for Suboptimal Designs in Circadian Biology Studies,https://arxiv.org/abs/2403.14452v1
+F3,2026-08-05,Minimal-Norm Extensions of Stationary Kernels on Subgroups of Locally Compact Abelian Groups and Gaussian Conditioning,https://arxiv.org/abs/2608.04853v1
+F3,2018-04-06,Least Squares Wavelet-based Estimation for Additive Regression Models using Non Equally-Spaced Designs,https://arxiv.org/abs/1804.03015v1
+F3,2026-02-24,Local Fréchet regression with toroidal predictors,https://arxiv.org/abs/2602.20572v1
+F3,2020-05-10,"Permutationally Invariant, Reproducing Kernel-Based Potential Energy Surfaces for Polyatomic Molecules: From Formaldehyde to Acetone",https://arxiv.org/abs/2005.04667v2
+F3,2022-01-04,Gaussian Process Regression in the Flat Limit,https://arxiv.org/abs/2201.01074v3
+F3,2018-05-20,Wasserstein regularization for sparse multi-task regression,https://arxiv.org/abs/1805.07833v3
+F3,2026-12-23,Outlier Rejection for 3D Imaging Sonar via Isotonic Regression,https://arxiv.org/abs/2612.38246v1
+F3,2018-03-12,Empirical Wavelet-based Estimation for Non-linear Additive Regression Models,https://arxiv.org/abs/1803.04558v1
+F3,2024-07-12,Error Bounds for a Kernel-Based Constrained Optimal Smoothing Approximation,https://arxiv.org/abs/2407.09040v2
+F3,2026-12-01,Local Fréchet Regression for Manifold-Valued Random Fields under Spatial Dependence,https://arxiv.org/abs/2612.01607v2
+F3,2006-10-12,Multiple Regression Analysis of the Variable Component in the Near-Infrared Region for Type 1 AGN MCG+08-11-011,https://arxiv.org/abs/astro-ph/0610347v1
+F3,2003-11-06,"Zak transform, Weil representation, and integral operators with theta-kernels",https://arxiv.org/abs/math/0311080v1
+F3,2017-06-20,Nonparametric estimation of the kernel function of symmetric stable moving average random functions,https://arxiv.org/abs/1706.06289v2
+F3,2026-03-02,Wrapped flat-top kernel density estimation with circular data,https://arxiv.org/abs/2603.01402v1
+F3,2026-04-26,Bayesian change-plane regression,https://arxiv.org/abs/2604.23851v2
+F3,2019-05-30,Operator-theoretic framework for forecasting nonlinear time series with kernel analog techniques,https://arxiv.org/abs/1906.00464v3
+F3,2014-11-04,Kernel estimate and capacity in Dirichlet type spaces,https://arxiv.org/abs/1411.1036v1
+F3,2026-11-14,Classification of critical points of heat kernels on flat tori and Riemann theta functions,https://arxiv.org/abs/2611.19067v3
+F3,2026-09-16,Fast Learning Rates for Physics-Informed Kernel Methods,https://arxiv.org/abs/2609.18901v1
+F4,2019-05-29,On the Inductive Bias of Neural Tangent Kernels,https://arxiv.org/abs/1905.12173v2
+F4,2022-10-18,Disentangling the Predictive Variance of Deep Ensembles through the Neural Tangent Kernel,https://arxiv.org/abs/2210.09818v1
+F4,2020-09-22,Deep Neural Tangent Kernel and Laplace Kernel Have the Same RKHS,https://arxiv.org/abs/2009.10683v5
+F4,2026-10-25,The Symmetry of Differential Neural Tangent Kernel under the Orthogonal Group,https://arxiv.org/abs/2610.34023v1
+F4,2023-02-02,Understanding Reconstruction Attacks with the Neural Tangent Kernel and Dataset Distillation,https://arxiv.org/abs/2302.01428v2
+F4,2018-06-20,Neural Tangent Kernel: Convergence and Generalization in Neural Networks,https://arxiv.org/abs/1806.07572v4
+F4,2024-12-09,Is the neural tangent kernel of PINNs deep learning general partial differential equations always convergent ?,https://arxiv.org/abs/2412.06158v1
+F4,2026-07-07,A Function-Space Dichotomy for Compositional Learning: Exponential Sub-Optimality of the Neural Tangent Kernel,https://arxiv.org/abs/2607.06382v1
+F5,2024-06-18,When Are Bias-Free ReLU Networks Effectively Linear Networks?,https://arxiv.org/abs/2406.12615v3
+F6,2024-06-18,When Are Bias-Free ReLU Networks Effectively Linear Networks?,https://arxiv.org/abs/2406.12615v3
+F6,2010-02-03,Bias-Free Shear Estimation using Artificial Neural Networks,https://arxiv.org/abs/1002.0838v3
+F6,2019-06-13,Robust and interpretable blind image denoising via bias-free convolutional neural networks,https://arxiv.org/abs/1906.05478v3
+F6,2026-08-06,Cryptanalytic Extraction of Isolated Bias-Free GLU Feed-Forward Blocks by Antipodal Separation,https://arxiv.org/abs/2608.06631v1
+F6,2021-12-02,Fighting Fire with Fire: Contrastive Debiasing without Bias-free Data via Generative Bias-transformation,https://arxiv.org/abs/2112.01021v2
+F6,2024-10-19,CosFairNet:A Parameter-Space based Approach for Bias Free Learning,https://arxiv.org/abs/2410.15094v1
+F6,2024-01-04,An AI-enabled Bias-Free Respiratory Disease Diagnosis Model using Cough Audio: A Case Study for COVID-19,https://arxiv.org/abs/2401.02996v1
+F6,2014-07-09,Bias-free simulation of diffusion-limited aggregation on a square lattice,https://arxiv.org/abs/1407.2586v1
+F7,2021-09-13,Uniform Generalization Bounds for Overparameterized Neural Networks,https://arxiv.org/abs/2109.06099v3
+F7,2020-07-28,Theory of Deep Convolutional Neural Networks II: Spherical Analysis,https://arxiv.org/abs/2007.14285v1
+F8,2020-07-13,Fast approximation by periodic kernel-based lattice-point interpolation with application in uncertainty quantification,https://arxiv.org/abs/2007.06367v3
+F9,2025-04-29,Sobolev norm inconsistency of kernel interpolation,https://arxiv.org/abs/2504.20617v2
+F9,2024-04-19,The phase diagram of kernel interpolation in large dimensions,https://arxiv.org/abs/2404.12597v1
+F10,2022-10-28,Equally spaced points are optimal for Brownian Bridge kernel interpolation,https://arxiv.org/abs/2210.15959v1
+F10,2019-05-26,Asymptotic learning curves of kernel methods: empirical data v.s. Teacher-Student paradigm,https://arxiv.org/abs/1905.10843v8
+QX1,2024-04-19,The Positivity of the Neural Tangent Kernel,https://arxiv.org/abs/2404.12928v1
+QX1,2026-07-11,The Differential Neural Tangent Kernel and Its Positivity,https://arxiv.org/abs/2607.10200v1
+QX1,2021-06-06,Reverse Engineering the Neural Tangent Kernel,https://arxiv.org/abs/2106.03186v4
+QX1,2018-06-20,Neural Tangent Kernel: Convergence and Generalization in Neural Networks,https://arxiv.org/abs/1806.07572v4
+QX1,2023-01-14,Understanding the Spectral Bias of Coordinate Based MLPs Via Training Dynamics,https://arxiv.org/abs/2301.05816v4
+QX1,2026-10-03,"Checkable NTK Positivity and Finite-Width Gradient Descent for Scalar- and Vector-Valued PINNs with Strong-Form, Weak-Form, and Nonlocal Linear Constraints",https://arxiv.org/abs/2610.04357v2
+QX1,2026-11-20,Renormalized Entropy from Symmetries: Simplicity Bias and Neural Heat Death,https://arxiv.org/abs/2611.27889v1
+QX1,2019-05-23,Gradient Descent can Learn Less Over-parameterized Two-layer Neural Networks on Classification Problems,https://arxiv.org/abs/1905.09870v3
+QX1,2020-09-22,Tensor Programs III: Neural Matrix Laws,https://arxiv.org/abs/2009.10685v3
+QX1,2026-12-02,"Endpoint-Typed Lifted Geometry, Critical-Bundle Transport, and Target-Metric Preservation in Deep Feature Learning",https://arxiv.org/abs/2612.04625v1
+QX1,2025-10-11,INR-Bench: A Unified Benchmark for Implicit Neural Representations in Multi-Domain Regression and Reconstruction,https://arxiv.org/abs/2510.10188v1
+QX1,2026-02-09,Linearization Explains Fine-Tuning in Large Language Models,https://arxiv.org/abs/2602.08239v1
+QX1,2025-12-17,Understanding NTK Variance in Implicit Neural Representations,https://arxiv.org/abs/2512.15169v1
+QX1,2022-04-29,Wide and Deep Neural Networks Achieve Optimality for Classification,https://arxiv.org/abs/2204.14126v1
+QX1,2020-06-04,Network size and weights size for memorization with two-layers neural networks,https://arxiv.org/abs/2006.02855v2
+QX1,2026-11-29,Where You Backpropagate Matters: Token Hypothesis for Memory-Efficient Fine-Tuning,https://arxiv.org/abs/2611.40111v1
+QX1,2019-05-24,"What Can ResNet Learn Efficiently, Going Beyond Kernels?",https://arxiv.org/abs/1905.10337v3
+QX1,2026-05-08,Convergence Analysis of Newton's Method for Neural Networks in the Overparameterized Limit,https://arxiv.org/abs/2605.08352v3
+QX1,2026-10-16,How Finite-Rank Bottlenecks Shape the Low-Rank Adaptation Landscape,https://arxiv.org/abs/2610.23343v1
+QX1,2026-12-22,Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers,https://arxiv.org/abs/2612.37426v1
+QX3,2025-10-05,Configuration-Dependent Lower Bounds for Approximation by Shallow ReLU$^k$ Networks on the Sphere,https://arxiv.org/abs/2510.04060v3
+QX3,2026-10-31,Parameter Bounds and Inverse Approximation for Linearized ReLU$^k$ Networks on the Sphere,https://arxiv.org/abs/2611.00656v1
+QX3,2026-11-10,Geometry-Dependent Approximation and Stability Properties of Shallow ReLU$^k$ Networks on Bounded Euclidean Domains,https://arxiv.org/abs/2611.13952v1
+QX3,2026-10-10,Convergence of Least Squares Methods for PDEs on R^d with Shallow ReLU^k Networks,https://arxiv.org/abs/2610.14457v2
+QX3,2019-08-26,Dimension independent bounds for general shallow networks,https://arxiv.org/abs/1908.09880v2
+QX3,2025-11-04,Condition Numbers and Eigenvalue Spectra of Shallow Networks on Spheres,https://arxiv.org/abs/2511.02625v2
+QX3,2026-03-16,ReLU Barrier Functions for Nonlinear Systems with Constrained Control: A Union of Invariant Sets Approach,https://arxiv.org/abs/2603.15286v1
+QX3,2026-08-07,Optimal Neural Network Approximation via Empirical Least Squares with Deterministic Samples,https://arxiv.org/abs/2608.06687v1
+QX3,2019-02-06,On ADMM in Deep Learning: Convergence and Saturation-Avoidance,https://arxiv.org/abs/1902.02060v3
+QX3,2026-10-27,Intrinsic Information-Theoretic Analysis of ReLU Nets,https://arxiv.org/abs/2610.36864v1
+QX3,2026-10-03,A Locally Conservative Enriched Linearized Neural Network Approximation to Elliptic PDEs,https://arxiv.org/abs/2610.04524v1
+QX3,2026-07-06,Deep Neural Variation Spaces: A Unifying Perspective on Depth and Complexity,https://arxiv.org/abs/2607.05546v2
+QX3,2024-09-21,Component-based Sketching for Deep ReLU Nets,https://arxiv.org/abs/2409.14174v1
+QX3,2025-10-09,Integral Signatures of Activation Functions: A 9-Dimensional Taxonomy and Stability Theory for Deep Learning,https://arxiv.org/abs/2510.08456v1
+QX3,2021-07-04,Data-Driven Learning of Feedforward Neural Networks with Different Activation Functions,https://arxiv.org/abs/2107.01702v2
+QX3,2024-12-28,TeLU Activation Function for Fast and Stable Deep Learning,https://arxiv.org/abs/2412.20269v2
+QX3,2026-10-08,Rare Gate Disagreements Can Limit Plasticity: When Gradient Flow Mispredicts Finite-Batch SGD,https://arxiv.org/abs/2610.11475v1
+QX3,2026-10-16,Hybrid Cones: Set Representation with Sharp Unions of Minimal Overhead for Nonlinear and Switched Linear Systems,https://arxiv.org/abs/2610.22815v1
+QX4,2020-02-07,Spectrum Dependent Learning Curves in Kernel Regression and Wide Neural Networks,https://arxiv.org/abs/2002.02561v7
+QX5,2025-07-30,Hybrid Shifted Gegenbauer Integral-Pseudospectral Method for Solving Time-Fractional Benjamin-Bona-Mahony-Burgers Equation,https://arxiv.org/abs/2507.23099v2
+QX6,2026-08-06,Divergence-free interpolation of tangential vector fields via matrix-valued kernels,https://arxiv.org/abs/2608.05547v1
+QX6,2026-12-18,Greedy kernel quadrature: entropy-based rates and optimal convergence of sequential Bayesian quadrature,https://arxiv.org/abs/2612.30488v1
+QX6,2024-01-27,Integral Operator Approaches for Scattered Data Fitting on Spheres,https://arxiv.org/abs/2401.15294v3
+QX6,2026-05-14,Large Dimensional Kernel Ridge Regression: Extending to Product Kernels,https://arxiv.org/abs/2605.14524v1
+QX7,2016-07-28,A Tunably-Accurate Laguerre Petrov-Galerkin Spectral Method for Multi-Term Fractional Differential Equations on the Half Line,https://arxiv.org/abs/1607.08579v1
+OX1,2026,Optimal Sobolev Approximation by Deterministic and Random Shallow Sigmoidal Networks,https://doi.org/10.48550/arxiv.2608.19797
+OX1,2011,Kernel Functions and Meshless Methods,https://doi.org/10.14658/pupj-drna-2011-special_issue-1
+OX1,2026,Improving Function Space Flow Matching with Kernel Optimal Transport,https://doi.org/10.48550/arxiv.2609.38049
+OX1,2018,Ambient Approximation of Functions and Functionals on Embedded Submanifolds,https://doi.org/10.26083/tuprints-00008101
+OX1,2025,Kolmogorov-Arnold Networks for Interpretable and Efficient Function Approximation,https://doi.org/10.20944/preprints202504.1742.v1
+OX1,2017,Nonlinear System Identification with Kernels : Applications of Derivatives in Reproducing Kernel Hilbert Spaces,https://doi.org/10.70675/c6fc2635z583ez4a95z85caza26fc58eb65e
+OX1,2026,An approximation theory perspective on machine learning,https://doi.org/10.1016/j.neunet.2026.108841
+OX1,2026,Periodic KPP equations in hyperbolic space,https://doi.org/10.48550/arxiv.2611.02923
+OX1,2025,Extension and neural operator approximation of the electrical impedance tomography inverse map,https://doi.org/10.48550/arxiv.2511.20361
+OX1,2026,"Reproducing Kernel Methods for Machine Learning, PDEs, and Statistics",https://doi.org/10.1137/1.9781611978940
+OX1,2017,Fourier‐based numerical approximation of the Weertman equation for moving dislocations,https://doi.org/10.1002/nme.5723
+OX1,2016,System identification with input uncertainties : an EM kernel-based approach,https://openalex.org/W2403248113
+OX1,2026,"Exact Conformal Spectrum, Instanton Collapse of Free Log-Sobolev, Global Free T2 Across [0,1), and Sharp Single-Plaquette LSI Obstructions for Gross-Witten-Wadia and 2D Lattice Yang-Mills",https://doi.org/10.5281/zenodo.25624220
+OX1,2011,Generalized Algebraic Kernels and Multipole Expansions for Massively Parallel Vortex Particle Methods,https://openalex.org/W1599489306
+OX1,2026,Spectral and Directional Approximation in Sparse Variational Gaussian Processes,https://doi.org/10.48550/arxiv.2612.24419
+OX1,2018,Finite-dimensional approximation and control of shear flows,https://doi.org/10.4233/uuid:68de92fd-0185-4e08-b911-253358708a9c
+OX1,2026,"Density-Selected Many-Body-to-Pixel Inverse Readout in Ultracold Gases: Scaling Laws, Optimal Readout Time, and Many-Body-Limited Saturation",https://doi.org/10.5281/zenodo.20178841
+OX1,2026,Passive quantum memory with periodic Pauli checks: Bounded lifetime under scalar noise in two dimensions and a decidability boundary in four,https://doi.org/10.5281/zenodo.25177076
+OX1,2016,On the Mathematical Justification of the total Quasi-Steady State Approximation in Enzyme Kinetics,https://openalex.org/W2595367515
+OX1,2024,On adaptive and flexible numerical methods for the approximation of radiative transfer problems,https://doi.org/10.3990/1.9789036564144
+OX2,2022,Surprises in high-dimensional ridgeless least squares interpolation,https://doi.org/10.1214/21-aos2133
+OX2,2026,On Generalization in Bilevel Least Squares with Overparameterized Neural Networks,https://doi.org/10.48550/arxiv.2611.10803
+OX2,2025,Wasserstein Distributionally Robust Shallow Convex Neural Networks,https://doi.org/10.1287/ijoo.2024.0048
+OX2,2026,Fully Deterministic Shallow Neural Networks with Localized Activations: Condition Number Estimates,https://doi.org/10.48550/arxiv.2610.09357
+OX2,2026,The Rectifier Is the Reader: Identifiability of One-Sided Neural Codes and the Two-Sided Ledger,https://doi.org/10.5281/zenodo.21482978
+OX2,2026,Neural spectral bias and conformal correlators I introduction and applications,https://doi.org/10.1016/j.nuclphysb.2026.117609
+OX2,2026,Threshold Kernels: How Discrete Jumps Govern Dense Low-Bit Training,https://doi.org/10.48550/arxiv.2612.38260
+OX2,2022,Domain specific convolutional neural networks for dMRI and M/EEG signal analysis,https://doi.org/10.70675/a8b255d5zc4cdz4edczbf6cz0131f10bc96b
+OX2,2026,Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks,https://doi.org/10.48550/arxiv.2612.37603
+OX2,2021,Deep Networks Provably Classify Data on Curves,https://doi.org/10.48550/arxiv.2107.14324
+OX2,2024,Solving the Crew Split Problem: Innovative Team Formation Strategies for the Crew Pairing Problem,https://openalex.org/W7148194560
+OX2,2026,Perceptrons and localization of attention's mean-field landscape,https://doi.org/10.48550/arxiv.2601.21366
+OX2,2026,Riemannian-Manifold Steering: Geometry-Aware Generative Autoencoders for Label-Free Steering,https://doi.org/10.48550/arxiv.2605.24942
+OX2,2023,Higher Order Gauge Equivariant CNNs on Riemannian Manifolds and Applications,https://doi.org/10.48550/arxiv.2305.16657
+OX2,2020,Proceedings of the 19th Python in Science Conference,https://doi.org/10.25080/majora-342d178e-02b
+OX2,2026,Medical Image Processing at Native Resolutions with Spatially Continuous Deep Learning Models,https://doi.org/10.18130/hxac-ak70
+OX2,2023,Modern multimodal methods in brain MRI,https://doi.org/10.3384/9789180751360
+OX2,2024,Deep learning with Lipschitz constraints,https://doi.org/10.70675/0c74dbdfz8185z43baz9026z9472eba47667
+OX2,2024,A graph-structured distance for heterogeneous datasets with meta variables,https://openalex.org/W4414878045
+OX2,2026,Searching for Hidden Structure: Between Physics and Artificial Intelligence,https://openalex.org/W7223075221
+OX3,2026,Every Neural Network Is a Code: A Unified Theory of Implicit Coding in Neural Networks,https://doi.org/10.21203/rs.3.rs-11731108/v1
+OX3,2026,A survey of theory-grounded interpretability for deep neural networks,https://doi.org/10.1007/s44443-026-01061-2
+OX3,2026,"Deep Learning for Spatio-Temporal Pesticide Exposure Modeling : Extrapolation, Interpretability, and Constraints",https://doi.org/10.70675/f2334819z3c24z4164zbfd4ze6e97bbd0d61
+OX3,2026,A Primer on Bayesian Neural Networks: Review and Debates,https://doi.org/10.1214/24-sts969
+OX3,2024,How Graph Neural Networks Learn: Lessons from Training Dynamics,https://doi.org/10.48550/arxiv.2310.05105
+OX3,2025,Physics-Informed Neural Networks and Neural Operators for Parametric PDEs,https://doi.org/10.48550/arxiv.2511.04576
+OX3,2023,Don’t blame Dataset Shift! Shortcut Learning due to Gradients and Cross Entropy,https://doi.org/10.52202/075280-3146
+OX3,2026,Extending the Context of Pretrained LLMs by Dropping Their Positional Embeddings,https://doi.org/10.48550/arxiv.2512.12167
+OX3,2025,Machine Learning for Mitigating Adversarial Influence in Networked Systems: Methods and Applications in Global Supply-Chains,https://doi.org/10.17863/cam.131732
+OX3,2026,"Same Error, Different Function: The Optimizer as an Implicit Prior in Financial Time Series",https://doi.org/10.48550/arxiv.2603.02620
+OX3,2023,What can a Single Attention Layer Learn? A Study Through the Random Features Lens,https://doi.org/10.52202/075280-0521
+OX3,2026,There Will Be a Scientific Theory of Deep Learning,https://doi.org/10.48550/arxiv.2604.21691
+OX3,2026,The Hamilton-Jacobi Theory of Deep Learning,https://doi.org/10.48550/arxiv.2605.28983
+OX3,2026,"Partial differential equations in the age of machine learning: a critical synthesis of classical, machine learning, and hybrid methods",https://doi.org/10.1007/s10462-026-11677-5
+OX3,2026,"A Multi-Layer Classification System for Artificial Intelligence Structures: Axiomatization, Extensibility, and Periodic-Table Predictions",https://doi.org/10.5281/zenodo.20815711
+OX3,2025,Mamba Modulation: On the Length Generalization of Mamba Models,https://doi.org/10.52202/085713-0653
+OX3,2026,RoVE: Rotary Value Embeddings Attention for Relative Position-dependent Value Pathways,https://doi.org/10.48550/arxiv.2606.11275
+OX3,2026,"The Attribution Impossibility: No Feature Ranking Is Faithful, Stable, and Complete Under Collinearity",https://doi.org/10.5281/zenodo.19468378
+OX3,2024,On Implicit Smoothness Regularization in Deep Learning,https://openalex.org/W7113608224
+OX3,2026,When AI meets quantum information: A comprehensive review,https://doi.org/10.48550/arxiv.2607.00365

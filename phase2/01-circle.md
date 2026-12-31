@@ -1,6 +1,6 @@
 # Exact angular calculation for independent products
 
-These are derivations for the kernels in [step 1](01-weight-sharing.md), with the same raw scaling. This is a statement about deterministic approximation on a circle. Step 2 checks the provenance of the rate. No novelty claim is needed for the calculation.
+These are derivations for the kernels in [step 1](01-weight-sharing.md), with the same raw scaling. This is a statement about deterministic approximation on a circle. [Step 2](02-rate-prior-work.md) shows how the rate follows from published results. The calculation here is a cross-check.
 
 Parameterize a unit vector by $x(t)=(\cos t,\sin t)$, with uniform probability $dt/(2\pi)$. Use the complex orthonormal functions $e^{ijt}$ for integer j. A quadratic on this circle is
 $$

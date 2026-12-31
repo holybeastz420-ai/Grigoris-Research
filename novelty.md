@@ -1,4 +1,8 @@
-# Phase 1 · Attempts to rule out the five leading ideas
+# Prior work on exact learning with shared factors
+
+**Phase 2 decision, 31 December 2026.** [The circle rate follows from known results](phase2/02-rate-prior-work.md), including the fixed-target lower bound with arbitrary centers. The rectified-power parity identity also has direct precedent. [The contrast under study](phase2/01-weight-sharing.md) is the effect of repeating a projection on *exact recovery* with finitely many training directions, and how much of that prediction holds for finite trained networks. Treat the earlier priority assessment below as an archive.
+
+## Phase 1 · Attempts to rule out the five leading ideas
 
 31 December 2026 · [Ranking and all 16 candidates](ideas.md) · [Mathematical checks](analysis.md) · [Author ledger](papers.md)
 

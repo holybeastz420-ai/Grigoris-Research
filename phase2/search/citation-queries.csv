@@ -1,0 +1,6 @@
+source,url,total,returned,status
+2601.01808,https://api.openalex.org/works?filter=cites%3AW7118568504&per_page=100&select=publication_year%2Ctitle%2Cid%2Cdoi,6,6,ok
+2012.08086,https://api.openalex.org/works?filter=cites%3AW3111339623&per_page=100&select=publication_year%2Ctitle%2Cid%2Cdoi,1,1,ok
+2302.02639,https://api.openalex.org/works?filter=cites%3AW4383217780&per_page=100&select=publication_year%2Ctitle%2Cid%2Cdoi,21,21,ok
+2308.06052,https://api.openalex.org/works?filter=cites%3AW4406599192&per_page=100&select=publication_year%2Ctitle%2Cid%2Cdoi,21,21,ok
+2505.11435,https://api.openalex.org/works?filter=cites%3AW4417094438&per_page=100&select=publication_year%2Ctitle%2Cid%2Cdoi,15,15,ok
