@@ -4,7 +4,7 @@
 
 ## How to read this list
 
-The first table covers all **58** matched arXiv works. Of these, **41** have full scientific reading notes, including two qualified entries below. One further journal paper was read through an institutional copy. The remaining tables preserve additional works, alternate titles, submissions and ambiguous records separately. Their rows overlap. Adding them would overcount publications.
+The first table covers all **58** matched arXiv works. Of these, **41** have full scientific reading notes, including three qualified entries below. The remaining **17** were skimmed. One further journal paper was read through an institutional copy. The remaining tables preserve additional works, alternate titles, submissions and ambiguous records separately. Their rows overlap. Adding them would overcount publications.
 
 - **Full** means the scientific text including substantive appendices was read in the linked version. Bibliographies, repeated tables, individual generated examples and checklists were not read item by item. This does not certify a separate camera-ready version or every plotted value.
 - **Full study¹** means the main paper and scientific appendices were read, with individual harmful example completions omitted. **Skimmed** indicates selected sections. **Unread** includes downloads, title checks and abstracts without a paper-level reading. A note identifies abstract-only checks where available.
@@ -51,59 +51,59 @@ The first table covers all **58** matched arXiv works. Of these, **41** have ful
 
 | First posted | Work and version | Read | Other record | Index |
 |---|---|---|---|---|
-| 2023-11-02 | [On the Convergence of Encoder-only Shallow Transformers](https://arxiv.org/abs/2311.01575v2) · 2311.01575v2 | Unread | NeurIPS 2023 | B36, U20, S27 |
-| 2023-10-28 | [Maximum Independent Set: Self-Training through Dynamic Programming](https://arxiv.org/abs/2310.18672v1) · 2310.18672v1 | Unread | NeurIPS 2023 | B35, U19, S33 |
-| 2023-06-08 | [Federated Learning under Covariate Shifts with Generalization Guarantees](https://arxiv.org/abs/2306.05325v1) · 2306.05325v1 | Unread | TMLR 2023 | B34, U42, S38 |
-| 2023-05-30 | [Benign Overfitting in Deep Neural Networks under Lazy Training](https://arxiv.org/abs/2305.19377v1) · 2305.19377v1 | Unread | ICML 2023 | B33, U21, S28 |
+| 2023-11-02 | [On the Convergence of Encoder-only Shallow Transformers](https://arxiv.org/abs/2311.01575v2) · 2311.01575v2 | Skimmed | NeurIPS 2023 | B36, U20, S27 |
+| 2023-10-28 | [Maximum Independent Set: Self-Training through Dynamic Programming](https://arxiv.org/abs/2310.18672v1) · 2310.18672v1 | Skimmed | NeurIPS 2023 | B35, U19, S33 |
+| 2023-06-08 | [Federated Learning under Covariate Shifts with Generalization Guarantees](https://arxiv.org/abs/2306.05325v1) · 2306.05325v1 | Skimmed | TMLR 2023 | B34, U42, S38 |
+| 2023-05-30 | [Benign Overfitting in Deep Neural Networks under Lazy Training](https://arxiv.org/abs/2305.19377v1) · 2305.19377v1 | Skimmed | ICML 2023 | B33, U21, S28 |
 | 2023-03-24 | [Regularization of polynomial networks for image recognition](https://arxiv.org/abs/2303.13896v1) · 2303.13896v1 | Full | CVPR 2023 | B39, U22, S21 |
-| 2023-02-17 | [Revisiting adversarial training for the worst-performing class](https://arxiv.org/abs/2302.08872v1) · 2302.08872v1 | Unread | TMLR 2023 | B37, U44, S48 |
+| 2023-02-17 | [Revisiting adversarial training for the worst-performing class](https://arxiv.org/abs/2302.08872v1) · 2302.08872v1 | Skimmed | TMLR 2023 | B37, U44, S48 |
 | 2022-09-16 | [Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study](https://arxiv.org/abs/2209.07736v2) · 2209.07736v2 | Full | NeurIPS 2022 | B41, U26, S30 |
 | 2022-09-15 | [Sound and Complete Verification of Polynomial Networks](https://arxiv.org/abs/2209.07235v2) · 2209.07235v2 | Full | NeurIPS 2022 | B46, U25, S50 |
-| 2022-09-15 | [Robustness in deep learning: The good (width), the bad (depth), and the ugly (initialization)](https://arxiv.org/abs/2209.07263v4) · 2209.07263v4 | Unread | NeurIPS 2022 | B47, U23, S19 |
-| 2022-09-15 | [Generalization Properties of NAS under Activation and Skip Connection Search](https://arxiv.org/abs/2209.07238v4) · 2209.07238v4 | Unread | NeurIPS 2022 | B48, U24, S20 |
+| 2022-09-15 | [Robustness in deep learning: The good (width), the bad (depth), and the ugly (initialization)](https://arxiv.org/abs/2209.07263v4) · 2209.07263v4 | Skimmed | NeurIPS 2022 | B47, U23, S19 |
+| 2022-09-15 | [Generalization Properties of NAS under Activation and Skip Connection Search](https://arxiv.org/abs/2209.07238v4) · 2209.07238v4 | Skimmed | NeurIPS 2022 | B48, U24, S20 |
 | 2022-06-14 | [Adversarial Audio Synthesis with Complex-valued Polynomial Networks](https://arxiv.org/abs/2206.06811v2) · 2206.06811v2 | Full | ICML audio synthesis workshop 2022 | B45, S43 |
 | 2022-02-27 | [The Spectral Bias of Polynomial Neural Networks](https://arxiv.org/abs/2202.13473v1) · 2202.13473v1 | Full | ICLR 2022 | B43, U29, S17 |
 | 2022-02-10 | [Controlling the Complexity and Lipschitz Constant improves polynomial nets](https://arxiv.org/abs/2202.05068v1) · 2202.05068v1 | Full | ICLR 2022 | B42, U30, S39 |
-| 2021-12-24 | [Cluster-guided Image Synthesis with Unconditional Models](https://arxiv.org/abs/2112.12911v1) · 2112.12911v1 | Unread | CVPR 2022 | B52, U28, S54 |
-| 2021-09-17 | [Self-Supervised Neural Architecture Search for Imbalanced Datasets](https://arxiv.org/abs/2109.08580v2) · 2109.08580v2 | Unread | ICMLW 2021 | B49, U54 |
-| 2021-07-07 | [Tensor Methods in Computer Vision and Deep Learning](https://arxiv.org/abs/2107.03436v1) · 2107.03436v1 | Unread | PIEEE 2021 | B51, U46, S1 |
+| 2021-12-24 | [Cluster-guided Image Synthesis with Unconditional Models](https://arxiv.org/abs/2112.12911v1) · 2112.12911v1 | Skimmed | CVPR 2022 | B52, U28, S54 |
+| 2021-09-17 | [Self-Supervised Neural Architecture Search for Imbalanced Datasets](https://arxiv.org/abs/2109.08580v2) · 2109.08580v2 | Skimmed | ICMLW 2021 | B49, U54 |
+| 2021-07-07 | [Tensor Methods in Computer Vision and Deep Learning](https://arxiv.org/abs/2107.03436v1) · 2107.03436v1 | Skimmed | PIEEE 2021 | B51, U46, S1 |
 | 2021-07-06 | [Poly-NL: Linear Complexity Non-local Layers with Polynomials](https://arxiv.org/abs/2107.02859v1) · 2107.02859v1 | Full | ICCV 2021 | B55, U32, S23 |
 | 2021-04-16 | [Augmenting Deep Classifiers with Polynomial Neural Networks](https://arxiv.org/abs/2104.07916v2) · 2104.07916v2 | Full | ECCV 2022 | B53, U27, S16 |
 | 2021-04-11 | [CoPE: Conditional image generation using Polynomial Expansions](https://arxiv.org/abs/2104.05077v3) · 2104.05077v3 | Full | NeurIPS 2021 | B57, U31, S31 |
 | 2020-09-09 | [Multilinear Latent Conditioning for Generating Unseen Attribute Combinations](https://arxiv.org/abs/2009.04075v1) · 2009.04075v1 | Full | ICML 2020 | B62, U35, S32 |
-| 2020-07-17 | [Unsupervised Controllable Generation with Self-Training](https://arxiv.org/abs/2007.09250v2) · 2007.09250v2 | Unread | IJCNN 2021 / ICMLW 2020 | B64, U33, U55, S57 |
+| 2020-07-17 | [Unsupervised Controllable Generation with Self-Training](https://arxiv.org/abs/2007.09250v2) · 2007.09250v2 | Skimmed | IJCNN 2021 / ICMLW 2020 | B64, U33, U55, S57 |
 | 2020-06-20 | [Deep Polynomial Neural Networks](https://arxiv.org/abs/2006.13026v2) · 2006.13026v2 | Full | TPAMI 2021 | B67, U45, S3 |
 | 2020-03-08 | [Π-nets: Deep Polynomial Neural Networks](https://arxiv.org/abs/2003.03828v2) · 2003.03828v2 | Full | CVPR 2020 | B58, U36, S7 |
-| 2020-02-11 | [Reconstructing the Noise Manifold for Image Denoising](https://arxiv.org/abs/2002.04147v2) · 2002.04147v2 | Unread | ECCV 2020 | B59, U34, S53 |
+| 2020-02-11 | [Reconstructing the Noise Manifold for Image Denoising](https://arxiv.org/abs/2002.04147v2) · 2002.04147v2 | Skimmed | ECCV 2020 | B59, U34, S53 |
 | 2019-08-19 | [PolyGAN: High-Order Polynomial Generators](https://arxiv.org/abs/1908.06571v2) · 1908.06571v2 | Full | Preprint 2019 | B69, S24 |
-| 2018-05-22 | [Robust Conditional Generative Adversarial Networks](https://arxiv.org/abs/1805.08657v2) · 1805.08657v2 | Unread | ICLR 2019 | B70, U37, S2 |
-| 2018-03-08 | [Motion deblurring of faces](https://arxiv.org/abs/1803.03330v1) · 1803.03330v1 | Unread | IJCV 2019 | B72, U49, S18 |
-| 2018-01-20 | [Visual Data Augmentation through Learning](https://arxiv.org/abs/1801.06665v1) · 1801.06665v1 | Unread | Preprint 2018 | B74, S62 |
-| 2017-04-27 | [Deep Face Deblurring](https://arxiv.org/abs/1704.08772v2) · 1704.08772v2 | Unread | CVPRW 2017 | B77, U57, S15 |
-| 2016-03-18 | [A Comprehensive Performance Evaluation of Deformable Face Tracking "In-the-Wild"](https://arxiv.org/abs/1603.06015v2) · 1603.06015v2 | Unread | IJCV 2018 | B82, U51, S5 |
+| 2018-05-22 | [Robust Conditional Generative Adversarial Networks](https://arxiv.org/abs/1805.08657v2) · 1805.08657v2 | Skimmed | ICLR 2019 | B70, U37, S2 |
+| 2018-03-08 | [Motion deblurring of faces](https://arxiv.org/abs/1803.03330v1) · 1803.03330v1 | Skimmed | IJCV 2019 | B72, U49, S18 |
+| 2018-01-20 | [Visual Data Augmentation through Learning](https://arxiv.org/abs/1801.06665v1) · 1801.06665v1 | Skimmed | Preprint 2018 | B74, S62 |
+| 2017-04-27 | [Deep Face Deblurring](https://arxiv.org/abs/1704.08772v2) · 1704.08772v2 | Skimmed | CVPRW 2017 | B77, U57, S15 |
+| 2016-03-18 | [A Comprehensive Performance Evaluation of Deformable Face Tracking "In-the-Wild"](https://arxiv.org/abs/1603.06015v2) · 1603.06015v2 | Skimmed | IJCV 2018 | B82, U51, S5 |
 
 ## Additional publications and related works
 
 | Year or venue | Work | Read | Record notes |
 |---|---|---|---|
-| AAAI 2026 | [Beyond Neuron-Level Sparsity: Achieving Faithful and Interpretable LLMs with Mixture of Decoders](https://doi.org/10.1609/aaai.v40i47.41340) | Unread | B0. Related MxD presentation record. Check format before counting. |
+| AAAI 2026 | [Beyond Neuron-Level Sparsity: Achieving Faithful and Interpretable LLMs with Mixture of Decoders](https://doi.org/10.1609/aaai.v40i47.41340) | Unread | B0. Related MxD presentation record. Two pages (39811–12) per [OpenAlex](https://api.openalex.org/works/https://doi.org/10.1609/aaai.v40i47.41340). |
 | AI Magazine 2026 | [Machine learning we can trust: tensor algebra and the design of reliable foundation models](https://doi.org/10.1002/aaai.70095) | Unread | B3, U38, S77. Position article. Publisher full text unavailable. |
-| DSAA 2024 | [Architecture Design: From Neural Networks to Foundation Models](https://doi.org/10.1109/DSAA61799.2024.10722783) | Unread | B28. Tutorial record. |
-| ECCV workshops 2024 | [MI-NeRF: Learning a Single NeRF for Multiple Identities](https://doi.org/10.1007/978-3-031-92591-7_30) | Unread | B31, S74. Related to the face NeRF preprint B20. Confirm differences. |
+| DSAA 2024 | [Architecture Design: From Neural Networks to Foundation Models](https://doi.org/10.1109/DSAA61799.2024.10722783) | Unread | B28. Tutorial record, pp. 1–3. |
+| ECCV workshops 2024 | [MI-NeRF: Learning a Single NeRF for Multiple Identities](https://doi.org/10.1007/978-3-031-92591-7_30) | Unread | B31, S74. Related to the face NeRF preprint B20. [OpenAlex](https://api.openalex.org/works/https://doi.org/10.1007/978-3-031-92591-7_30) links B20, proceedings pp. 451–469 unverified. |
 | TPAMI 2023 | [Linear Complexity Self-Attention With 3rd Order Polynomials](https://doi.org/10.1109/TPAMI.2022.3231971) | Full | B38, U43, S34. Poly-SA journal extension of Poly-NL. [Oxford copy](https://ora.ox.ac.uk/objects/uuid:ee0acf37-70f2-43b8-b5e2-2171881254fe/files/s6t053h31x). |
-| ECCV 2022 | [MimicME: A Large Scale Diverse 4D Database for Facial Expression Analysis](https://doi.org/10.1007/978-3-031-20074-8_27) | Unread | B40, S22. [Proceedings copy](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136680457.pdf). |
+| ECCV 2022 | [MimicME: A Large Scale Diverse 4D Database for Facial Expression Analysis](https://doi.org/10.1007/978-3-031-20074-8_27) | Skimmed | B40, S22. [Proceedings copy](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136680457.pdf). |
 | ECCV 2020 | [Reconstructing the Noise Variance Manifold for Image Denoising](https://doi.org/10.1007/978-3-030-58545-7_36) | Unread | B60, S64. Title variant of B59. Verify version. |
-| IJCV 2020 | [RoCGAN: Robust Conditional GAN](https://doi.org/10.1007/s11263-020-01348-5) | Unread | B65, U48, S11. Journal extension of B70. |
+| IJCV 2020 | [RoCGAN: Robust Conditional GAN](https://doi.org/10.1007/s11263-020-01348-5) | Skimmed | B65, U48, S11. Journal extension of B70. |
 | Pattern Recognition Letters 2020 | [NAPS: Non-adversarial polynomial synthesis](https://doi.org/10.1016/j.patrec.2020.11.006) | Unread² | B66, U47, S61. See thesis chapter 7 below. |
 | TIP 2018 | [IPST: Incremental Pictorial Structures for Model-Free Tracking of Deformable Objects](https://doi.org/10.1109/TIP.2018.2816121) | Unread | B75, U52, S51. Tracking. |
-| IJCV 2018/19 | [The Menpo Benchmark for Multi-pose 2D and 3D Facial Landmark Localisation and Tracking](https://doi.org/10.1007/s11263-018-1134-y) | Unread | B76, U50, S6. Online and issue dates may differ. |
+| IJCV 2018/19 | [The Menpo Benchmark for Multi-pose 2D and 3D Facial Landmark Localisation and Tracking](https://doi.org/10.1007/s11263-018-1134-y) | Skimmed | B76, U50, S6. Online and issue dates may differ. |
 | TPAMI 2017/18 | [PD2T: Person-Specific Detection, Deformable Tracking](https://doi.org/10.1109/TPAMI.2017.2769654) | Unread | B71, U53, S44. Online and issue dates may differ. |
 | CVPRW 2017 | [The Menpo Facial Landmark Localisation Challenge: A Step Towards the Solution](https://doi.org/10.1109/CVPRW.2017.263) | Unread | B78, U58, S4. Challenge paper. |
 | ICCVW 2017 | [The 3D Menpo Facial Landmark Tracking Challenge](https://doi.org/10.1109/ICCVW.2017.16) | Unread | B79, U56, S12. Challenge paper. |
 | ICCVW 2015 | [The First Facial Landmark Tracking in-the-Wild Challenge: Benchmark and Results](https://doi.org/10.1109/ICCVW.2015.132) | Unread | B83, U59, S0. Also B81. |
 | ICCVW 2015 | [Offline Deformable Face Tracking in Arbitrary Videos](https://doi.org/10.1109/ICCVW.2015.126) | Unread | B84, U60, S8. Tracking. |
-| BMVC 2015 | [Surface Based Object Detection in RGBD Images](https://doi.org/10.5244/C.29.187) | Unread | B85, U61, S58. [BMVA copy](https://www.bmva-archive.org.uk/bmvc/2015/papers/paper187/paper187.pdf). |
-| Book chapter 2024 | [Tensor methods in deep learning](https://doi.org/10.1016/B978-0-32-391772-8.00021-1) | Unread | S47. Separate from the 2021 survey. |
+| BMVC 2015 | [Surface Based Object Detection in RGBD Images](https://doi.org/10.5244/C.29.187) | Skimmed | B85, U61, S58. [BMVA copy](https://www.bmva-archive.org.uk/bmvc/2015/papers/paper187/paper187.pdf). |
+| Book chapter 2024 | [Tensor methods in deep learning](https://doi.org/10.1016/B978-0-32-391772-8.00021-1) | Unread | S47. pp. 1009–1048. Separate from the 2021 survey. |
 | PhD thesis 2020/21 | [Polynomial function approximation and its application to deep generative models](https://doi.org/10.25560/90057) | Skimmed² | B63, U62, S75. UW lists 2021 and Scholar lists 2020. |
 
 ## Other public submissions, proposals and variant titles
@@ -141,6 +141,10 @@ These are records of work. Submission, withdrawal and workshop labels are preser
 | B44 | [Augmenting Deep Classifiers with Polynomial Neural Networks 19](https://www.semanticscholar.org/paper/9a5887aab1ccbc02ec9d23065b2712ae0a3cf8ee) | Unread separately | Looks like an extraction artifact for B53. |
 | B81 | [The first Facial Landmark Tracking in-the-Wild Challenge: benchmark and results. In: 2015 IEEE International Conference on Computer Vision, 7-13 Dec 2015,](https://www.semanticscholar.org/paper/1ca6e315219fe274a59b2f138e687d1463fbb341) | Unread separately | Likely duplicate of B83. |
 | B12 | [Everything Everywhere All at Once: LLMs can In-Context Learn Multiple Tasks in Superposition](https://www.semanticscholar.org/paper/a3a210a7d53cefaccab2ca501b88d3f0449c9efa) | Unread separately | Duplicate title of B23. Check final version. |
+
+## Coverage check
+
+All 28 first posted in 2024–26 have scientific readings as defined above. An older paper with a new revision stays in its original cohort (e.g. B36). On resumption I used the [OpenAlex DOI lookup](https://docs.openalex.org/) on additional publication rows, and tried the public OpenReview notes API by ID for the remaining O/V records (403). The B0 download, B3 direct PDF, O47 and O62 API PDFs, and two B83 university copies returned 403. B31 returned no usable publisher PDF. B60 links back to the skimmed preprint in OpenAlex. B66 has no open copy listed there. Missing distinct versions, older closed papers, workshop submissions and uncertain aliases remain marked unread. No claim of exhaustive full-text coverage.
 
 ## Reading notes by source
 
@@ -192,6 +196,27 @@ Numbers below are reported by the papers. The last column records interpretation
 | [2402.09177v2](https://arxiv.org/abs/2402.09177v2) | §§1–5, limitations, A–G scientific discussion, examples omitted | Context changes multi-turn safety outcomes. Human and automated evaluation disagree, particularly on smaller models. Appendix F covers failures of the auxiliary model. | The ablation uses a selected small set. Report judge, denominator and failures before comparing rates. |
 | [2401.11618v2](https://arxiv.org/abs/2401.11618v2) | §§1–5, A–C including B.11, Props. 1–3 | ELLE measures deviation from linear interpolation using three values. The adaptive version reacts to spikes. A cheaper variant misses a piecewise linear kink in B.11. | Taylor interpretation requires smoothness. Fig. 14 distinguishes sudden collapse from gradual robust overfitting. Include forward-pass overhead. |
 | [2009.04075v1](https://arxiv.org/abs/2009.04075v1) | §§1–8, Eqs. 11–14, Table 2 | MLC-VAE factors conditional latent means and tests withheld combinations. Digit accuracy decreases from 90 to 50.4 percent moving from nine to fifteen missing pairs. | Predicting withheld pairs with shared factors does not establish uniqueness. Which pairs are withheld could matter at fixed count. |
+| [2311.01575v2](https://arxiv.org/abs/2311.01575v2) | pp. 1, 5, 9–10 | Shallow transformer convergence bounds depend on attention scaling and initialization. Discusses near-pooling at large width. | A 2023 venue with v2 dated December 2026. Sufficient widths can differ from empirical thresholds. |
+| [2310.18672v1](https://arxiv.org/abs/2310.18672v1) | pp. 1, 6, Thm. 2 | Recursive maximum independent set search chooses between two subgraphs. A consistent comparator suffices. | Consistency across all graphs is a strong requirement. On small graphs enumerate directly. |
+| [2306.05325v1](https://arxiv.org/abs/2306.05325v1) | pp. 1–3, Fig. 1 | FTW-ERM uses density ratios for within-client and between-client covariate shifts under common conditionals. | For missing panels check whether the observed conditional changes before using reweighting. |
+| [2305.19377v1](https://arxiv.org/abs/2305.19377v1) | pp. 1, 5, 8, Table 1 | Studies benign overfitting under separation and gives an NTK regression bound involving effective dimension. | Track sample count relative to dimension and distinguish regression from classification. |
+| [2302.08872v1](https://arxiv.org/abs/2302.08872v1) | pp. 1, 10, §6 | Class-focused training improves the worst class and bottom fifth with a mixing-dependent tradeoff in mean accuracy. | Report averages and subgroup loss together. |
+| [2209.07263v4](https://arxiv.org/abs/2209.07263v4) | pp. 1, 4, §3.2 | Width changes perturbation stability differently in under- and over-parameterized settings. | First-order average stability and worst-case guarantees answer different questions. |
+| [2209.07238v4](https://arxiv.org/abs/2209.07238v4) | pp. 1, 10, §6 | Bounds NTK minimum eigenvalues across activation mixtures and skips, then uses them for architecture search. | A minimum eigenvalue alone cannot describe which targets occupy weak modes. |
+| [2112.12911v1](https://arxiv.org/abs/2112.12911v1) | pp. 1–2, 4, Alg. 1 | Cluster-specific latent samplers use implicit maximum likelihood. Layer choice affects semantic attributes. | A cluster needs independent interpretation before treating it as an attribute label. |
+| [2109.08580v2](https://arxiv.org/abs/2109.08580v2) | pp. 1, 3, §§3–4 | Uses self-supervised architecture search followed by labeled fine-tuning with imbalance adjustments. | Account for labels separately in search and evaluation. |
+| [2107.03436v1](https://arxiv.org/abs/2107.03436v1) | pp. 1, 3, 12–15, §V | Contrasts tensor contraction, regression and convolution factorization, including joint parameterization across layers. | A shared factor across layers has a different constraint from a shared input projection across outputs. |
+| [2007.09250v2](https://arxiv.org/abs/2007.09250v2) | pp. 1, 4, Eq. 2 | ST-GAN uses cumulants of discriminator features and a factorized latent mixing model after warm-up. | Latent factor recovery depends on distributional information beyond covariance. |
+| [2002.04147v2](https://arxiv.org/abs/2002.04147v2) | pp. 1, 8, Eqs. 2–5 | Noise reconstruction uses a target pathway with code and feature alignment. | Check whether noise or clean image is being modeled before comparing losses. |
+| [1805.08657v2](https://arxiv.org/abs/1805.08657v2) | pp. 1, 5, Fig. 2 | RoCGAN shares decoders between regression and autoencoding and penalizes latent distance. | Shared parameters alone need not align codes. |
+| [1803.03330v1](https://arxiv.org/abs/1803.03330v1) | pp. 1, 6, Fig. 2 | Uses paired sharp and blurred paths and intermediate restoration for faces. | Inference discards training-only branches. Include identity metrics. |
+| [1801.06665v1](https://arxiv.org/abs/1801.06665v1) | pp. 1, 4, Fig. 3 | Learns a linear temporal transformation in an encoded space from nearby frames. | Local changes need not extrapolate to long temporal gaps. |
+| [1704.08772v2](https://arxiv.org/abs/1704.08772v2) | pp. 1, 4, §3 | Learns restoration on artificial blur with face localization at inference. | Distinguish blur synthesis from real motion and localization errors. |
+| [1603.06015v2](https://arxiv.org/abs/1603.06015v2) | pp. 1, 8, Table 1 | Compares detection, model-free tracking and landmark localization pipelines. | Detector choice is part of the benchmark. |
+| [B40](https://doi.org/10.1007/978-3-031-20074-8_27) | pp. 1, 8 | MimicME registers moving faces to a common topology using landmarks and 3D fits. | Check subject balance in Fig. 3 and Table 2. |
+| [B65](https://doi.org/10.1007/s11263-020-01348-5) | pp. 2665, 2670 | The RoCGAN journal version discusses skip information flow, decorrelation and noise on lateral connections. | Separate these regularizers from decoder sharing. |
+| [B76](https://doi.org/10.1007/s11263-018-1134-y) | pp. 599, 611 | Menpo uses pose-dependent 2D markup and consistent 3D correspondence. | Error distributions include a thresholded failure rate. |
+| [B85](https://doi.org/10.5244/C.29.187) | pp. 1, 5 | Rendered depth views initialize viewpoint components for RGBD detection. | Compare against viewpoint supervision when attributing gains to depth features. |
 
 For the extrapolation paper I also checked the relevant statements in the [NeurIPS proceedings](https://proceedings.neurips.cc/paper_files/paper/2022/file/acb3565a58dea4c39c84af35d4225d97-Paper-Conference.pdf) and [supplement](https://proceedings.neurips.cc/paper_files/paper/2022/file/acb3565a58dea4c39c84af35d4225d97-Supplemental-Conference.pdf). This was a targeted comparison.
 
