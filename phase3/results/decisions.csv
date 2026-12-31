@@ -1,0 +1,5 @@
+task,main,calibrated,ordinary,adam,gates,sustained
+energy,1,0,0,1,bilinear reglu swiglu,0
+interaction,0,1,1,0,reglu swiglu,0
+mixed,1,0,0,1,reglu swiglu,0
+digits,0,1,1,1,bilinear reglu swiglu,0
