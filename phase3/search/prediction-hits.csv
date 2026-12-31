@@ -1,0 +1,212 @@
+id,date,title,url
+F1,2019-10-03,Harnessing the Power of Infinitely Wide Deep Nets on Small-data Tasks,https://arxiv.org/abs/1910.01663v3
+F1,2026-12-23,Quantum Information Geometry under Quantum Channels for Kernel Learning,https://arxiv.org/abs/2612.39042v1
+F1,2026-08-29,The ZZ feature map induces a signless Laplacian metric: a closed-form classical surrogate for quantum kernel regression,https://arxiv.org/abs/2608.29422v2
+F2,2026-12-02,"Endpoint-Typed Lifted Geometry, Critical-Bundle Transport, and Target-Metric Preservation in Deep Feature Learning",https://arxiv.org/abs/2612.04625v1
+F3,2025-07-24,Neural Tangent Kernels and Fisher Information Matrices for Simple ReLU Networks with Random Hidden Weights,https://arxiv.org/abs/2507.18555v2
+F3,2020-07-03,On the Similarity between the Laplace and Neural Tangent Kernels,https://arxiv.org/abs/2007.01580v2
+F3,2021-04-07,Spectral Analysis of the Neural Tangent Kernel for Deep Residual Networks,https://arxiv.org/abs/2104.03093v1
+F3,2019-12-03,Towards Understanding the Spectral Bias of Deep Learning,https://arxiv.org/abs/1912.01198v3
+F3,2025-03-14,Neural Tangent Kernel of Neural Networks with Loss Informed by Differential Operators,https://arxiv.org/abs/2503.11029v1
+F3,2025-06-09,Neural Tangent Kernel Analysis to Probe Convergence in Physics-informed Neural Solvers: PIKANs vs. PINNs,https://arxiv.org/abs/2506.07958v1
+F3,2024-07-25,Towards the Spectral bias Alleviation by Normalizations in Coordinate Networks,https://arxiv.org/abs/2407.17834v1
+F3,2025-02-01,On the study of frequency control and spectral bias in Wavelet-Based Kolmogorov Arnold networks: A path to physics-informed KANs,https://arxiv.org/abs/2502.00280v1
+F3,2025-05-20,New Evidence of the Two-Phase Learning Dynamics of Neural Networks,https://arxiv.org/abs/2505.13900v1
+F3,2022-03-17,On the Spectral Bias of Convolutional Neural Tangent and Gaussian Process Kernels,https://arxiv.org/abs/2203.09255v1
+F3,2022-09-16,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://arxiv.org/abs/2209.07736v2
+F3,2025-04-18,How Learnable Grids Recover Fine Detail in Low Dimensions: A Neural Tangent Kernel Analysis of Multigrid Parametric Encodings,https://arxiv.org/abs/2504.13412v1
+F3,2026-02-03,Shortcut Features as Top Eigenfunctions of NTK: A Linear Neural Network Case and More,https://arxiv.org/abs/2602.03066v1
+F3,2025-08-20,QuadINR: Hardware-Efficient Implicit Neural Representations Through Quadratic Activation,https://arxiv.org/abs/2508.14374v1
+F3,2022-01-12,Implicit Bias of MSE Gradient Optimization in Underparameterized Neural Networks,https://arxiv.org/abs/2201.04738v1
+F3,2022-04-30,NeuralEF: Deconstructing Kernels by Deep Neural Networks,https://arxiv.org/abs/2205.00165v4
+F3,2021-01-13,Reproducing Activation Function for Deep Learning,https://arxiv.org/abs/2101.04844v2
+F3,2026-09-28,"First Learn, Then Memorize: The Spectral Bias of Diffusion Models",https://arxiv.org/abs/2609.35377v1
+F3,2024-11-22,Learnable Activation Functions in Physics-Informed Neural Networks for Solving Partial Differential Equations,https://arxiv.org/abs/2411.15111v4
+F3,2025-12-17,Understanding NTK Variance in Implicit Neural Representations,https://arxiv.org/abs/2512.15169v1
+F3,2026-12-18,Fast INR Training by NTK Preconditioning without the NTK,https://arxiv.org/abs/2612.31098v1
+F3,2026-05-08,Convergence Analysis of Newton's Method for Neural Networks in the Overparameterized Limit,https://arxiv.org/abs/2605.08352v3
+F3,2021-05-07,"Uniform Convergence, Adversarial Spheres and a Simple Remedy",https://arxiv.org/abs/2105.03491v2
+F3,2024-05-13,"Train Faster, Perform Better: Modular Adaptive Training in Over-Parameterized Models",https://arxiv.org/abs/2405.07527v1
+F3,2026-02-26,Dynamics of neural scaling laws in random feature regression with powerlaw-distributed kernel eigenvalues,https://arxiv.org/abs/2602.23039v2
+F3,2026-02-16,Pseudo-differential-enhanced physics-informed neural networks,https://arxiv.org/abs/2602.14663v4
+F4,2024-10-10,Bilinear MLPs enable weight-based mechanistic interpretability,https://arxiv.org/abs/2410.08417v2
+F4,2025-06-29,Masked Gated Linear Unit,https://arxiv.org/abs/2506.23225v1
+F4,2026-02-12,Deep Kernel Fusion for Transformers,https://arxiv.org/abs/2602.11808v1
+F4,2026-12-07,Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100,https://arxiv.org/abs/2612.12081v2
+F4,2026-10-27,PipeLink: Contract-Guided Linking of GPU Kernel Components,https://arxiv.org/abs/2610.37200v1
+F4,2026-05-20,The Devil is in the Condition Numbers: Why is GLU Better than non-GLU Structure?,https://arxiv.org/abs/2605.20749v2
+F4,2026-05-05,Tile-Level Activation Overlap for Efficient LLM Inference,https://arxiv.org/abs/2607.02521v1
+F4,2022-12-05,LMEC: Learnable Multiplicative Absolute Position Embedding Based Conformer for Speech Recognition,https://arxiv.org/abs/2212.02099v1
+F4,2025-02-03,Converting MLPs into Polynomials in Closed Form,https://arxiv.org/abs/2502.01032v1
+F4,2019-01-30,"Trisections, intersection forms and the Torelli group",https://arxiv.org/abs/1901.10834v1
+F4,2023-02-15,A property of $γ$ curves derived from topology of relative trisected 4-manifolds,https://arxiv.org/abs/2302.07965v2
+F4,2015-08-05,Schiffer variations and Abelian differentials,https://arxiv.org/abs/1508.01100v2
+F4,2026-12-01,A Hands-On Introduction to Modern Decoder-Only Transformers,https://arxiv.org/abs/2612.01682v1
+F4,2026-09-03,Fast Polynomial Transcendentals for LLMs,https://arxiv.org/abs/2610.00049v1
+F4,2026-04-07,Cross-Platform Fused MoE Dispatch in Triton: Portable Expert Routing Without CUDA,https://arxiv.org/abs/2605.23911v1
+F4,2025-12-07,Flash Multi-Head Feed-Forward Network,https://arxiv.org/abs/2512.06989v1
+F4,2026-10-23,Where Rounding Happens Matters: Rounding-Location Alignment Stabilizes LLM Reinforcement Learning,https://arxiv.org/abs/2610.32951v1
+F4,2026-09-22,GTR: Gated Token Recurrence for Efficient Dense Prediction,https://arxiv.org/abs/2609.26590v2
+F4,2026-11-27,Localizing and Fixing the Instability of Hadamard Rotations on 4-bit Vision Transformers,https://arxiv.org/abs/2611.37100v1
+F4,2026-10-16,FuTransformer: FP8 prefill and INT4 decode for Llama-style inference on Hopper,https://arxiv.org/abs/2610.23796v1
+F4,2026-12-24,Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding,https://arxiv.org/abs/2612.40254v1
+F4,2026-02-02,Dissecting Outlier Dynamics in LLM NVFP4 Pretraining,https://arxiv.org/abs/2602.02047v1
+F4,2025-04-29,"Blockbuster, Part 1: Block-level AI Operator Fusion",https://arxiv.org/abs/2505.07829v1
+F4,2025-01-30,On the Role of Transformer Feed-Forward Layers in Nonlinear In-Context Learning,https://arxiv.org/abs/2501.18187v4
+F4,2026-01-06,Chronicals: A High-Performance Framework for LLM Fine-Tuning with 3.51x Speedup over Unsloth,https://arxiv.org/abs/2601.02609v1
+F4,2026-06-17,Attention as Frustrated Synchronization,https://arxiv.org/abs/2606.18694v1
+F4,2026-10-23,SPA: Structure-Preserving Approximation of Gated Activations under FHE,https://arxiv.org/abs/2610.32065v1
+F4,2026-12-16,Multi-Head Signed-Palette Attention: O(T * K) Decayed Linear Sequence Mixing That Outperforms RoPE + FlashAttention with Zero-Shot 8x Length Extrapolation,https://arxiv.org/abs/2612.26243v1
+F4,2026-08-31,Can Video World Models Track Unobserved World States?,https://arxiv.org/abs/2608.30692v2
+F5,2022-05-31,Optimal Activation Functions for the Random Features Regression Model,https://arxiv.org/abs/2206.01332v3
+F5,2025-04-18,How Learnable Grids Recover Fine Detail in Low Dimensions: A Neural Tangent Kernel Analysis of Multigrid Parametric Encodings,https://arxiv.org/abs/2504.13412v1
+F5,2026-11-27,Widely Linear Gaussian Equivalence for Complex-Valued Random Features,https://arxiv.org/abs/2611.37636v2
+F5,2022-11-15,Characterizing the Spectrum of the NTK via a Power Series Expansion,https://arxiv.org/abs/2211.07844v4
+F5,2023-06-05,The $L^\infty$ Learnability of Reproducing Kernel Hilbert Spaces,https://arxiv.org/abs/2306.02833v1
+F5,2022-11-11,Overparameterized random feature regression with nearly orthogonal data,https://arxiv.org/abs/2211.06077v3
+F5,2025-01-22,MLPs at the EOC: Spectrum of the NTK,https://arxiv.org/abs/2501.13225v1
+F5,2022-09-09,Fast Neural Kernel Embeddings for General Activations,https://arxiv.org/abs/2209.04121v1
+F5,2025-02-02,A Unified Theory of Sinusoidal Activation Families for Implicit Neural Representations,https://arxiv.org/abs/2502.00869v3
+F5,2021-08-10,A spectral-based analysis of the separation between two-layer neural networks and linear methods,https://arxiv.org/abs/2108.04964v2
+F5,2025-06-03,"Random at First, Fast at Last: NTK-Guided Fourier Pre-Processing for Tabular DL",https://arxiv.org/abs/2506.02406v1
+F5,2026-05-09,The Global Empirical NTK: Self-Referential Bias and Dimensionality of Gradient Descent Learning,https://arxiv.org/abs/2605.08746v2
+F6,2026-05-26,Two Speeds of Learning: A Representation-Readout Decomposition of Grokking and Double Descent,https://arxiv.org/abs/2605.27078v2
+F8,2026-11-11,Sensitivity-Aware Surrogate Modeling with Random Feature Expansions,https://arxiv.org/abs/2611.15750v1
+F8,2026-11-06,Projected Neural Additive Models as Universal Approximators,https://arxiv.org/abs/2611.10186v1
+F9,2026,Revenge of Monosemanticity: Neuron Specialization as a New Form of Feature Learning in MLPs,https://doi.org/10.48550/arxiv.2608.24007
+F9,2026,Bug or Feature$^2$: Weight Drift and Activation Sparsity,https://doi.org/10.48550/arxiv.2605.17659
+H1,2022-08-21,Multiple Descent in the Multiple Random Feature Model,https://arxiv.org/abs/2208.09897v3
+H1,2022-12-13,Gradient flow in the gaussian covariate model: exact solution of learning curves and multiple descent structures,https://arxiv.org/abs/2212.06757v2
+H1,2023-05-05,Random Smoothing Regularization in Kernel Gradient Descent Learning,https://arxiv.org/abs/2305.03531v2
+H1,2022-04-06,Random Features Model with General Convex Regularization: A Fine Grained Analysis with Precise Asymptotic Learning Curves,https://arxiv.org/abs/2204.02678v2
+H1,2021-10-22,"Model, sample, and epoch-wise descents: exact solution of gradient flow in the random feature model",https://arxiv.org/abs/2110.11805v1
+H1,2021-10-06,Spectral Bias in Practice: The Role of Function Frequency in Generalization,https://arxiv.org/abs/2110.02424v4
+H1,2026-11-07,Spectral Bias Reduction in Local Gated Architectures,https://arxiv.org/abs/2611.10700v2
+H1,2025-10-16,Predicting kernel regression learning curves from only raw data statistics,https://arxiv.org/abs/2510.14878v3
+H1,2026-02-04,Theory of Optimal Learning Rate Schedules and Scaling Laws for a Random Feature Model,https://arxiv.org/abs/2602.04774v2
+H1,2026-10-27,New Multiple Descent Phenomena Induced by Heterogeneous Data,https://arxiv.org/abs/2610.38002v1
+H1,2026-08-26,Adaptive Regularization for Random Features: A Neighboring Early-Stopping Rule with Oracle-Rate Guarantees,https://arxiv.org/abs/2608.25513v1
+H1,2020-12-11,Avoiding The Double Descent Phenomenon of Random Feature Models Using Hybrid Regularization,https://arxiv.org/abs/2012.06667v1
+H1,2019-12-18,The Spectral Bias of the Deep Image Prior,https://arxiv.org/abs/1912.08905v1
+H1,2026-11-01,Sharp Generalization for Nonparametric Regression in Interpolation Space by Shallow Over-Parameterized Neural Networks with Channel Attention,https://arxiv.org/abs/2611.01642v1
+H1,2026-02-26,Dynamics of neural scaling laws in random feature regression with powerlaw-distributed kernel eigenvalues,https://arxiv.org/abs/2602.23039v2
+H1,2021-06-04,Learning Curves for SGD on Structured Features,https://arxiv.org/abs/2106.02713v5
+H1,2019-04-10,Analysis of the Gradient Descent Algorithm for a Deep Neural Network Model with Skip-connections,https://arxiv.org/abs/1904.05263v3
+H1,2026-09-22,Double Descent and Malign Overfitting in Diffusion Models,https://arxiv.org/abs/2609.26392v2
+H1,2020-06-23,Spectral Bias and Task-Model Alignment Explain Generalization in Kernel Regression and Infinitely Wide Neural Networks,https://arxiv.org/abs/2006.13198v6
+H1,2026-10-05,"A Solvable Model of Adaptive Learning Rate Rescaling: Acceleration, Stability & Scaling",https://arxiv.org/abs/2610.06701v1
+H1,2025-08-01,Separated-Variable Spectral Neural Networks: A Physics-Informed Learning Approach for High-Frequency PDEs,https://arxiv.org/abs/2508.00628v1
+H1,2025-03-04,"Weak-to-Strong Generalization Even in Random Feature Networks, Provably",https://arxiv.org/abs/2503.02877v3
+H1,2022-03-01,Contrasting random and learned features in deep Bayesian linear regression,https://arxiv.org/abs/2203.00573v2
+H1,2026-12-18,Fast INR Training by NTK Preconditioning without the NTK,https://arxiv.org/abs/2612.31098v1
+H1,2024-02-02,A Dynamical Model of Neural Scaling Laws,https://arxiv.org/abs/2402.01092v4
+H1,2026-07-27,Fourier Feature Physics-Informed Neural Networks for Elasto-Plastic Analysis of Geomaterials with a Non-Associative Mohr-Coulomb Model,https://arxiv.org/abs/2607.25150v2
+H1,2026-09-27,An Active-Bottleneck Mechanism for Weak-to-Strong Generalization,https://arxiv.org/abs/2609.33835v1
+H1,2026-09-30,From Spectra to Joint Schedules in LLM Pre-training: 3+3(+2) Scaling-Law Regimes,https://arxiv.org/abs/2609.40148v2
+H1,2024-09-23,Matérn Kernels for Tunable Implicit Surface Reconstruction,https://arxiv.org/abs/2409.15466v3
+H1,2023-12-06,Understanding the Role of Optimization in Double Descent,https://arxiv.org/abs/2312.03951v1
+H1,2025-12-19,Regularized Random Fourier Features and Finite Element Reconstruction for Operator Learning in Sobolev Space,https://arxiv.org/abs/2512.17884v1
+H1,2026-07-16,A new strategy for physics-informed neural networks based on hierarchical collocation point refinement,https://arxiv.org/abs/2607.14665v1
+H1,2026-02-03,Spectral Evolution Search: Efficient Inference-Time Scaling for Reward-Aligned Image Generation,https://arxiv.org/abs/2602.03208v1
+H1,2024-08-19,Implicit Grid Convolution for Multi-Scale Image Super-Resolution,https://arxiv.org/abs/2408.09674v2
+H1,2026-03-06,Learning Where the Physics Is: Probabilistic Adaptive Sampling for Stiff PDEs,https://arxiv.org/abs/2603.06287v1
+H1,2026-01-03,Disordered Dynamics in High Dimensions: Connections to Random Matrices and Machine Learning,https://arxiv.org/abs/2601.01010v2
+H1,2025-05-23,Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training,https://arxiv.org/abs/2505.17638v2
+H1,2024-08-15,eGAD! double descent is explained by Generalized Aliasing Decomposition,https://arxiv.org/abs/2408.08294v4
+H2,2017-12-26,Algorithmic Regularization in Over-parameterized Matrix Sensing and Neural Networks with Quadratic Activations,https://arxiv.org/abs/1712.09203v5
+H2,2023-10-04,Efficient Vectorized Backpropagation Algorithms for Training Feedforward Networks Composed of Quadratic Neurons,https://arxiv.org/abs/2310.02901v4
+H2,2020-06-27,Optimization and Generalization of Shallow Neural Networks with Quadratic Activation Functions,https://arxiv.org/abs/2006.15459v3
+H2,2026-01-15,High-Dimensional Analysis of Gradient Flow for Extensive-Width Quadratic Neural Networks,https://arxiv.org/abs/2601.10483v2
+H2,2019-12-03,Stationary Points of Shallow Neural Networks with Quadratic Activation Function,https://arxiv.org/abs/1912.01599v3
+H2,2026-04-03,Escape dynamics and implicit bias of one-pass SGD in overparameterized quadratic networks,https://arxiv.org/abs/2604.03068v1
+H2,2018-03-03,On the Power of Over-parametrization in Neural Networks with Quadratic Activation,https://arxiv.org/abs/1803.01206v2
+H2,2023-10-02,From Stability to Chaos: Analyzing Gradient Descent Dynamics in Quadratic Regression,https://arxiv.org/abs/2310.01687v1
+H2,2023-11-07,On the Impact of Overparameterization on the Training of a Shallow Neural Network in High Dimensions,https://arxiv.org/abs/2311.03794v1
+H2,2021-10-12,On Expressivity and Trainability of Quadratic Networks,https://arxiv.org/abs/2110.06081v3
+H2,2025-08-05,Learning quadratic neural networks in high dimensions: SGD dynamics and scaling laws,https://arxiv.org/abs/2508.03688v3
+H2,2025-05-23,The Nuclear Route: Sharp Asymptotics of ERM in Overparameterized Quadratic Networks,https://arxiv.org/abs/2505.17958v3
+H2,2026-08-17,SQuad: Sub-Quadratic Attention Distillation for Efficient Video Generation,https://arxiv.org/abs/2608.16585v1
+H2,2025-01-04,Linearly Separable Features in Shallow Nonlinear Networks: Width Scales Polynomially with Intrinsic Data Dimension,https://arxiv.org/abs/2501.02364v2
+H2,2017-07-16,Theoretical insights into the optimization landscape of over-parameterized shallow neural networks,https://arxiv.org/abs/1707.04926v3
+H2,2025-01-10,Geometry and Optimization of Shallow Polynomial Networks,https://arxiv.org/abs/2501.06074v2
+H2,2021-07-12,Hidden Convexity of Wasserstein GANs: Interpretable Generative Models with Closed-Form Solutions,https://arxiv.org/abs/2107.05680v2
+H2,2026-11-19,Learning Coefficients at Exceptional Singularities of Fully Connected Polynomial Neural Networks,https://arxiv.org/abs/2611.25863v2
+H2,2022-03-07,Flat minima generalize for low-rank matrix recovery,https://arxiv.org/abs/2203.03756v2
+H2,2024-03-18,PAON: A New Neuron Model using Padé Approximants,https://arxiv.org/abs/2403.11791v1
+H2,2026-07-03,Design-CP: Context Parallelism for Design of Protein Nanoparticles,https://arxiv.org/abs/2607.05439v1
+H2,2023-05-13,Cloud-RAIN: Point Cloud Analysis with Reflectional Invariance,https://arxiv.org/abs/2305.07814v1
+H2,2018-07-04,Fuzzy Logic Interpretation of Quadratic Networks,https://arxiv.org/abs/1807.03215v3
+H2,2026-12-28,On Euler Spline Networks as Implicit Neural Representations,https://arxiv.org/abs/2612.45608v1
+H2,2026-01-07,Padé Neurons for Efficient Neural Models,https://arxiv.org/abs/2601.04005v1
+H2,2025-06-20,Enhancing Expressivity of Quantum Neural Networks Based on the SWAP test,https://arxiv.org/abs/2506.16938v3
+H2,2021-11-30,Amenability of quadratic automaton groups,https://arxiv.org/abs/2111.15206v1
+H2,2026-11-26,Neural strategy of cognitive map representation informs position encoding in visual transformer,https://arxiv.org/abs/2611.35686v1
+H2,2025-08-20,QuadINR: Hardware-Efficient Implicit Neural Representations Through Quadratic Activation,https://arxiv.org/abs/2508.14374v1
+H2,2024-10-02,Composing Global Solutions to Reasoning Tasks via Algebraic Objects in Neural Nets,https://arxiv.org/abs/2410.01779v4
+H2,2026-09-28,Why Backdooring Neural Networks is so Easy?,https://arxiv.org/abs/2609.36117v2
+H2,2023-11-29,QuadraNet: Improving High-Order Neural Interaction Efficiency with Hardware-Aware Quadratic Neural Networks,https://arxiv.org/abs/2311.17956v1
+H2,2024-10-13,Sharper Guarantees for Learning Neural Network Classifiers with Gradient Methods,https://arxiv.org/abs/2410.10024v2
+H2,2026-01-30,Spectral Gradient Descent Mitigates Anisotropy-Driven Misalignment: A Case Study in Phase Retrieval,https://arxiv.org/abs/2601.22652v2
+H2,2025-12-24,On the Euclidean Distance Degree of Quadratic Two-Neuron Neural Networks,https://arxiv.org/abs/2512.21016v3
+H2,2020-10-04,Understanding How Over-Parametrization Leads to Acceleration: A case of learning a single teacher neuron,https://arxiv.org/abs/2010.01637v3
+H2,2025-03-18,"Fundamental Limits of Matrix Sensing: Exact Asymptotics, Universality, and Applications",https://arxiv.org/abs/2503.14121v2
+H3,2025-10-16,Predicting kernel regression learning curves from only raw data statistics,https://arxiv.org/abs/2510.14878v3
+H3,2020-02-07,Spectrum Dependent Learning Curves in Kernel Regression and Wide Neural Networks,https://arxiv.org/abs/2002.02561v7
+H3,2025-05-28,Learning Curves of Stochastic Gradient Descent in Kernel Regression,https://arxiv.org/abs/2505.22048v1
+H3,2019-05-26,Asymptotic learning curves of kernel methods: empirical data v.s. Teacher-Student paradigm,https://arxiv.org/abs/1905.10843v8
+H3,2020-06-23,Spectral Bias and Task-Model Alignment Explain Generalization in Kernel Regression and Infinitely Wide Neural Networks,https://arxiv.org/abs/2006.13198v6
+H3,2026-09-08,Risk Equivalence between Kernel Regression and Gaussian Sequence Models,https://arxiv.org/abs/2609.08817v2
+H3,2022-06-09,Overcoming the Spectral Bias of Neural Value Approximation,https://arxiv.org/abs/2206.04672v1
+H3,2022-05-30,Precise Learning Curves and Higher-Order Scaling Limits for Dot Product Kernel Regression,https://arxiv.org/abs/2205.14846v3
+H3,2023-09-23,On the Asymptotic Learning Curves of Kernel Ridge Regression under Power-law Decay,https://arxiv.org/abs/2309.13337v1
+H3,2021-02-16,Learning curves of generic features maps for realistic datasets with a teacher-student model,https://arxiv.org/abs/2102.08127v3
+H3,2026-10-24,When is early stopping beneficial under label noise? A phase diagram for kernel gradient flow,https://arxiv.org/abs/2610.33846v1
+H3,2022-09-16,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://arxiv.org/abs/2209.07736v2
+H3,2026-12-09,Autoencoders with Learnable Activation Achieve Optimal Reconstruction on Nonlinear Manifolds,https://arxiv.org/abs/2612.14268v1
+H3,2025-04-18,How Learnable Grids Recover Fine Detail in Low Dimensions: A Neural Tangent Kernel Analysis of Multigrid Parametric Encodings,https://arxiv.org/abs/2504.13412v1
+H3,2021-06-16,Locality defeats the curse of dimensionality in convolutional teacher-student scenarios,https://arxiv.org/abs/2106.08619v3
+H3,2021-11-06,Understanding Layer-wise Contributions in Deep Neural Networks through Spectral Analysis,https://arxiv.org/abs/2111.03972v3
+H3,2025-09-25,Scaling Laws are Redundancy Laws,https://arxiv.org/abs/2509.20721v2
+H3,2026-09-27,From Distributions to Stochastic Processes: Neural Approximation of Measure-Valued Maps,https://arxiv.org/abs/2609.33649v1
+H3,2026-11-01,Sharp Generalization for Nonparametric Regression in Interpolation Space by Shallow Over-Parameterized Neural Networks with Channel Attention,https://arxiv.org/abs/2611.01642v1
+H3,2026-05-29,Don't Fool Me Twice: Adapting to Adversity in the Wild with Experience-Driven Reasoning,https://arxiv.org/abs/2605.31119v2
+H4,2024-09-19,Scaling FP8 training to trillion-token LLMs,https://arxiv.org/abs/2409.12517v2
+H4,2026-11-28,Towards Explainability with a Multi-Branch Gated and Cross-Attention Hybrid Rating Predictor Recommender System,https://arxiv.org/abs/2611.39145v1
+H4,2025-07-08,Low-depth quantum error correction via three-qubit gates in Rydberg atom arrays,https://arxiv.org/abs/2507.06096v2
+H4,2025-09-25,Distributed Specialization: Rare-Token Neurons in Large Language Models,https://arxiv.org/abs/2509.21163v1
+H4,2026-01-30,Singular Bayesian Neural Networks,https://arxiv.org/abs/2602.00387v5
+H4,2025-10-13,Variational Mixture of Graph Neural Experts for Alzheimer's Disease Recognition across Frequency Bands in EEG Brain Networks,https://arxiv.org/abs/2510.11917v4
+H5,2021-08-19,A Framework for an Assessment of the Kernel-target Alignment in Tree Ensemble Kernel Learning,https://arxiv.org/abs/2108.08752v1
+H5,2026-07-26,A Coulomb Particle Model for Learning Kernel Attention in Transformers,https://arxiv.org/abs/2607.23869v1
+H5,2025-02-12,Quantum-Efficient Kernel Target Alignment,https://arxiv.org/abs/2502.08225v1
+H5,2019-02-27,A Distributionally Robust Optimization Method for Adversarial Multiple Kernel Learning,https://arxiv.org/abs/1902.10365v2
+H5,2012-03-15,Parameter-Free Spectral Kernel Learning,https://arxiv.org/abs/1203.3495v1
+H5,2016-10-20,Kernel Alignment for Unsupervised Transfer Learning,https://arxiv.org/abs/1610.06434v1
+H5,2018-02-05,Zero-Shot Kernel Learning,https://arxiv.org/abs/1802.01279v2
+H5,2021-05-05,Training Quantum Embedding Kernels on Near-Term Quantum Computers,https://arxiv.org/abs/2105.02276v1
+H5,2026-04-20,Benchmarking Quantum Kernel Support Vector Machines Against Classical Baselines on Tabular Data: A Rigorous Empirical Study with Hardware Validation,https://arxiv.org/abs/2604.18837v1
+H5,2012-02-14,New Probabilistic Bounds on Eigenvalues and Eigenvectors of Random Kernel Matrices,https://arxiv.org/abs/1202.3761v1
+H5,2026-07-22,Statevector-to-Hardware Reconstruction of a Four-Qubit ZZ Quantum Kernel: A Single-Backend Case Study of Three Execution Jobs,https://arxiv.org/abs/2607.20377v2
+H5,2022-05-28,Feature subset selection for kernel SVM classification via mixed-integer optimization,https://arxiv.org/abs/2205.14325v1
+H5,2026-08-19,Empirical Characterization of Learning Geometry in Hybrid Quantum Forecasting Models,https://arxiv.org/abs/2608.19497v1
+H5,2026-11-24,"Feature-map architecture, kernel concentration and benchmarking practice for quantum kernels on breast cancer data",https://arxiv.org/abs/2611.32942v3
+H5,2026-01-30,Quantum Generator Kernels,https://arxiv.org/abs/2602.00361v2
+H5,2015-02-12,Supervised LogEuclidean Metric Learning for Symmetric Positive Definite Matrices,https://arxiv.org/abs/1502.03505v1
+H5,2024-05-05,Predicting Open-Hole Laminates Failure Using Support Vector Machines With Classical and Quantum Kernels,https://arxiv.org/abs/2405.02903v2
+H5,2025-07-09,Quantum Spectral Clustering: Comparing Parameterized and Neuromorphic Quantum Kernels,https://arxiv.org/abs/2507.07018v1
+H5,2026-05-07,Quantum Kernels for Parity-Structured Classification: A Hybrid Pipeline,https://arxiv.org/abs/2605.05625v1
+H5,2025-06-26,Hardware-Aware Quantum Kernel Design Based on Graph Neural Networks,https://arxiv.org/abs/2506.21161v3
+H5,2025-09-05,Exploring an implementation of quantum learning pipeline for support vector machines,https://arxiv.org/abs/2509.04983v1
+H5,2023-02-06,Hybrid Genetic Optimisation for Quantum Feature Map Design,https://arxiv.org/abs/2302.02980v1
+H5,2013-11-22,Learning Non-Linear Feature Maps,https://arxiv.org/abs/1311.5636v1
+H5,2025-08-09,QuProFS: An Evolutionary Training-free Approach to Efficient Quantum Feature Map Search,https://arxiv.org/abs/2508.07104v1
+H5,2023-07-14,Cloud Detection in Multispectral Satellite Images Using Support Vector Machines With Quantum Kernels,https://arxiv.org/abs/2307.07281v1
+H5,2026-09-25,Quantum Encoding Agents: A Natural Language Interface for Data Embedding Strategy Selection in Quantum Machine Learning,https://arxiv.org/abs/2609.31902v2
+H5,2026-10-27,Anisotropic Trust Region Warping for Prior-Data Fitted Networks in Bayesian Optimisation,https://arxiv.org/abs/2610.37737v1
+H5,2025-06-21,Quantum-Hybrid Support Vector Machines for Anomaly Detection in Industrial Control Systems,https://arxiv.org/abs/2506.17824v1
+H5,2026-04-13,SPATE: Spiking-Phase Adaptive Temporal Encoding for Quantum Machine Learning,https://arxiv.org/abs/2604.11022v1
+H5,2013-12-20,Principled Non-Linear Feature Selection,https://arxiv.org/abs/1312.5869v2
+H5,2026-08-18,When More Foundation Models Means Less: Diagnosing and Addressing Multi-View Fusion Failure,https://arxiv.org/abs/2608.17490v1
+H5,2020-12-23,Direct Estimation of Spinal Cobb Angles by Structured Multi-Output Regression,https://arxiv.org/abs/2012.12626v1
+H5,2025-01-09,Quantum-enhanced causal discovery for a small number of samples,https://arxiv.org/abs/2501.05007v2
+H6,2026,Neural Null Spaces: From Local Jacobian Kernels to Classification,https://doi.org/10.48550/arxiv.2612.08862
