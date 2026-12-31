@@ -1,6 +1,6 @@
 # A real reversal, at the wrong time
 
-**The qualitative prediction passed. The timing prediction failed.** After matching initial average feature scale, the more aligned start (.9 vs .5 absolute cosine) had lower test MSE early and higher test MSE late in **all 60 paired comparisons** with both factors trainable. All 12 gate by dimension by tree settings passed the four-of-five rule. Crossings were **28–57% earlier** than forecast, with a median of 44% earlier. None met the 25% timing tolerance.
+**The qualitative prediction passed. The timing prediction failed.** After matching initial average feature scale, the more aligned start (.9 vs .5 absolute cosine) had lower test MSE early and higher test MSE late in **all 60 paired comparisons** with both factors trainable. All 12 combinations of gate, dimension and tree passed the four-of-five rule. Crossings were **28–57% earlier** than forecast, with a median of 44% earlier. None met the 25% timing tolerance.
 
 [Forecast frozen before the new settings](04-prediction.md) · [locked test](04-protocol.md) · [prior work](04-priority.md). All 360 fits used new seeds, dimensions, graphs, widths and data. No choices were refit after scoring. The 60 contrasts share five seeds, so they are not 60 independent replications.
 
@@ -17,7 +17,7 @@ Each entry is mean test MSE at the high start minus mean test MSE at the low sta
 | Frozen | Normalized | −.07028 [−.07329, −.06726] | +.00887 [.00429, .01345] | 8/12 | 46/60 |
 | Frozen | Common | −.18278 [−.18749, −.17807] | −.05507 [−.05925, −.05088] | 0/12 | 0/60 |
 
-The common-rate free control had one tiny positive mean late gap, +.000013 on the 12D SwiGLU path. Only two of five pairs changed sign there. The prespecified criterion required at least 9/12 normalized and at most 3/12 common-rate settings, all gates and both trees represented, and opposite pooled intervals. The free test cleared all conditions. The frozen comparison missed the 9/12 count.
+The common-rate control with trainable reads had one tiny positive mean late gap, +.000013 on the 12D SwiGLU path. Only two of five pairs changed sign there. The prespecified criterion required at least 9/12 normalized and at most 3/12 common-rate settings, all gates and both trees represented, and opposite pooled intervals. The fully trained networks cleared all conditions. The frozen comparison missed the 9/12 count.
 
 ## Timing was systematically wrong
 
@@ -32,7 +32,7 @@ The target combines node energies and edge products. The prediction used only th
 | 12 | ReGLU | 72.4 | 38.1 | 31.3 | 111.3 | 78.9 |
 | 12 | SwiGLU | 48.7 | 26.2 | 21.7 | 64.0 | 49.6 |
 
-All six path/star pairs in the free test differed by less than one quarter of the forecast time. However, the star crossed earlier in every pair. The criterion is tolerance, not evidence of equality. Zero of 12 free settings and only three of 12 frozen settings achieved both qualifying reversal and accurate timing. The population model assumes fixed features, infinitely many rows and perfect averaging. In the finite frozen comparison, the 10 observed crossings came *later* than forecast. Freeing the reads shifted the crossings earlier than forecast. No time correction was fitted.
+All six path/star pairs with trainable reads differed by less than one quarter of the forecast time. However, the star crossed earlier in every pair. The criterion is tolerance, not evidence of equality. Zero of 12 fully trained settings and only three of 12 frozen settings achieved both qualifying reversal and accurate timing. The population model assumes fixed features, infinitely many rows and perfect averaging. In the finite frozen comparison, the 10 observed crossings came *later* than forecast. Freeing the reads shifted the crossings earlier than forecast. No time correction was fitted.
 
 ## Why this cannot rescue the broader claim
 

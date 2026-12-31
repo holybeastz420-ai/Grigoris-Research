@@ -1,5 +1,15 @@
 # Spring 2027 independent study
 
+## Phase 3 decision · Kill the broad alignment direction
+
+**Stopped on 31 December 2026.** The [decision and whiteboard explanation](phase3/README.md) cover gate/value alignment in bilinear, ReGLU and SwiGLU layers. Prior work already relates alignment to outliers and tracks it through training. All 80 layers of three open small checkpoints show excess alignment over mismatched pairs. This is a replication.
+
+The main obstacle is attribution. None of four tasks retained the prespecified generalization effect across controls. On two new tree targets a scale-adjusted starting-angle advantage reversed in 12/12 settings, but the model missed crossover timing in all 12. The reversal met the same criterion in 0/12 settings at a common learning rate. No paper has been drafted.
+
+[Prior work](phase3/01-prior.md) · [Checkpoint replication](phase3/02-checkpoints.md) · [1,020 fits](phase3/03-training.md) · [Prediction](phase3/04-prediction.md) · [360 held-out fits](phase3/04-results.md) · [Reproduction](phase3/code/README.md) · [Ledger](phase3/run-log.md)
+
+## Phase 2 archive
+
 **Phase 2, choice E · Stop for the student's decision.** The requested work through the finite-width comparison is complete. The paper has not been started. Keep the focus on **how weight sharing changes what product networks can learn exactly**.
 
 [One-page whiteboard explanation](output/pdf/whiteboard.pdf) · [Training report](phase2/04-training-results.md) · [Reproduction command](code/README.md) · [Run ledger](phase2/run-log.md)

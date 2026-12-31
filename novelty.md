@@ -1,4 +1,10 @@
-# Prior work on exact learning with shared factors
+# Prior work on product networks
+
+## Phase 3 · Gate and value alignment
+
+The [anchor review and search record](phase3/01-prior.md) cover the four requested papers, checkpoint geometry, training trajectories, stationary conditions and factor symmetries. The [forecast priority review](phase3/04-priority.md) covers the two-rate prediction. The [decision](phase3/README.md) ends this line of work. Descriptive alignment is already documented, and the controlled generalization effect did not hold up.
+
+## Phase 2 · Exact learning with shared factors
 
 **Phase 2 decision, 31 December 2026.** [The circle rate follows from known results](phase2/02-rate-prior-work.md), including the fixed-target lower bound with arbitrary centers. The rectified-power parity identity also has direct precedent. [The contrast under study](phase2/01-weight-sharing.md) is the effect of repeating a projection on *exact recovery* with finitely many training directions, and how much of that prediction holds for finite trained networks. Treat the earlier priority assessment below as an archive.
 

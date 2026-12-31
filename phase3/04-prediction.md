@@ -1,4 +1,4 @@
-# One forecast before fresh networks: a reversal in which start is better
+# Forecasting when the better starting angle changes
 
 **Prediction.** At equal initial feature scale, starting nearer parallel should reduce test MSE first, then increase it on the *same target*. For a quadratic with one term per node and edge of a tree, the predicted crossover depends on dimension and gate but is identical for a path and a star. This is a theorem for a population readout model and a **conjecture for finite training of all weights**. Only the latter can pass the main test. The [earlier grid](03-training.md) motivated the comparison. Its failures still count.
 
