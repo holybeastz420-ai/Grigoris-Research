@@ -1,0 +1,21 @@
+{
+  "tasks": ["energy", "interaction", "mixed", "digits"],
+  "gates": ["bilinear", "reglu", "swiglu"],
+  "seeds": [1101, 1102, 1103, 1104, 1105],
+  "starts": ["0", "0.2", "0.4", "0.6", "0.8", "1", "iid"],
+  "contrast": ["0.2", "0.8"],
+  "d": 16,
+  "width": 96,
+  "train": 128,
+  "test": 4096,
+  "digit_train": 384,
+  "steps": 512,
+  "snapshots": [0, 1, 2, 4, 8, 16, 32, 64, 128, 256, 512],
+  "gd_lr": 0.18,
+  "adam_lr": 0.003,
+  "betas": [0.9, 0.999],
+  "epsilon": 1e-8,
+  "ordinary_readout_std": 0.5,
+  "threshold": 0.5,
+  "controls": ["calibrated", "ordinary", "adam", "frozen", "wide", "shuffle"]
+}
