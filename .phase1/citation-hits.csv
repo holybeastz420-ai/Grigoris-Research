@@ -1,0 +1,1410 @@
+seed,relation,year,title,url
+2003.03828,references,2019,PolyGAN: High-Order Polynomial Generators,https://arxiv.org/abs/1908.06571
+2003.03828,references,2019,On the Expressive Power of Deep Polynomial Neural Networks,https://arxiv.org/abs/1905.12207
+2003.03828,references,2019,Neural 3D Morphable Models: Spiral Convolutional Networks for 3D Shape Representation Learning and Generation,https://arxiv.org/abs/1905.02876
+2003.03828,references,2019,Implicit Generation and Generalization in Energy-Based Models,https://arxiv.org/abs/1903.08689
+2003.03828,references,2019,Semantic Image Synthesis With Spatially-Adaptive Normalization,https://arxiv.org/abs/1903.07291
+2003.03828,references,2019,Adversarial training of partially invertible variational autoencoders,https://www.semanticscholar.org/paper/8e15fb1191e713e5e9cc51c19352e2af710d59d9
+2003.03828,references,2019,Adaptive Density Estimation for Generative Models,https://arxiv.org/abs/1901.01091
+2003.03828,references,2018,Non-Adversarial Image Synthesis With Generative Latent Nearest Neighbors,https://arxiv.org/abs/1812.08985
+2003.03828,references,2018,A Style-Based Generator Architecture for Generative Adversarial Networks,https://arxiv.org/abs/1812.04948
+2003.03828,references,2018,Large Scale GAN Training for High Fidelity Natural Image Synthesis,https://arxiv.org/abs/1809.11096
+2003.03828,references,2018,Generating 3D faces using Convolutional Mesh Autoencoders,https://arxiv.org/abs/1807.10267
+2003.03828,references,2018,Sharing Residual Units Through Collective Tensor Factorization To Improve Deep Neural Networks,https://doi.org/10.24963/ijcai.2018/88
+2003.03828,references,2018,Speech Commands: A Dataset for Limited-Vocabulary Speech Recognition,https://arxiv.org/abs/1804.03209
+2003.03828,references,2018,"The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",https://arxiv.org/abs/1803.03635
+2003.03828,references,2018,Spectral Normalization for Generative Adversarial Networks,https://arxiv.org/abs/1802.05957
+2003.03828,references,2018,On the Convergence of Adam and Beyond,https://arxiv.org/abs/1904.09237
+2003.03828,references,2018,Mixed Link Networks,https://arxiv.org/abs/1802.01808
+2003.03828,references,2017,Graph Attention Networks,https://arxiv.org/abs/1710.10903
+2003.03828,references,2017,"Progressive Growing of GANs for Improved Quality, Stability, and Variation",https://arxiv.org/abs/1710.10196
+2003.03828,references,2017,Swish: a Self-Gated Activation Function,https://arxiv.org/abs/1710.05941
+2003.03828,references,2017,Class-Splitting Generative Adversarial Networks,https://arxiv.org/abs/1709.07359
+2003.03828,references,2017,Squeeze-and-Excitation Networks,https://arxiv.org/abs/1709.01507
+2003.03828,references,2017,CirCNN: Accelerating and Compressing Deep Neural Networks Using Block-Circulant Weight Matrices,https://arxiv.org/abs/1708.08917
+2003.03828,references,2017,Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms,https://arxiv.org/abs/1708.07747
+2003.03828,references,2017,Learning Hierarchical Features from Deep Generative Models,https://www.semanticscholar.org/paper/6b2db002cbc5312e4796de4d4b14573df2c01648
+2003.03828,references,2017,GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium,https://www.semanticscholar.org/paper/231af7dc01a166cac3b5b01ca05778238f796e41
+2003.03828,references,2017,FeaStNet: Feature-Steered Graph Convolutions for 3D Shape Analysis,https://doi.org/10.1109/CVPR.2018.00275
+2003.03828,references,2017,"Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour",https://arxiv.org/abs/1706.02677
+2003.03828,references,2017,Improved Training of Wasserstein GANs,https://arxiv.org/abs/1704.00028
+2003.03828,references,2017,Arbitrary Style Transfer in Real-Time with Adaptive Instance Normalization,https://arxiv.org/abs/1703.06868
+2003.03828,references,2017,Sharing Residual Units Through Collective Tensor Factorization in Deep Neural Networks,https://arxiv.org/abs/1703.02180
+2003.03828,references,2016,Geometric Deep Learning on Graphs and Manifolds Using Mixture Model CNNs,https://arxiv.org/abs/1611.08402
+2003.03828,references,2016,Aggregated Residual Transformations for Deep Neural Networks,https://arxiv.org/abs/1611.05431
+2003.03828,references,2016,Densely Connected Convolutional Networks,https://arxiv.org/abs/1608.06993
+2003.03828,references,2016,Residual Networks of Residual Networks: Multilevel Residual Networks,https://arxiv.org/abs/1608.02908
+2003.03828,references,2016,Instance Normalization: The Missing Ingredient for Fast Stylization,https://arxiv.org/abs/1607.08022
+2003.03828,references,2016,Tensor Decomposition for Signal Processing and Machine Learning,https://arxiv.org/abs/1607.01668
+2003.03828,references,2016,Improved Techniques for Training GANs,https://arxiv.org/abs/1606.03498
+2003.03828,references,2016,Wide Residual Networks,https://arxiv.org/abs/1605.07146
+2003.03828,references,2015,Deep Residual Learning for Image Recognition,https://arxiv.org/abs/1512.03385
+2003.03828,references,2015,Learning both Weights and Connections for Efficient Neural Network,https://arxiv.org/abs/1506.02626
+2003.03828,references,2015,Highway Networks,https://arxiv.org/abs/1505.00387
+2003.03828,references,2015,Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift,https://arxiv.org/abs/1502.03167
+2003.03828,references,2014,Adam: A Method for Stochastic Optimization,https://arxiv.org/abs/1412.6980
+2003.03828,references,2014,Deep Learning Face Attributes in the Wild,https://arxiv.org/abs/1411.7766
+2003.03828,references,2014,Going deeper with convolutions,https://arxiv.org/abs/1409.4842
+2003.03828,references,2014,Very Deep Convolutional Networks for Large-Scale Image Recognition,https://arxiv.org/abs/1409.1556
+2003.03828,references,2014,ImageNet Large Scale Visual Recognition Challenge,https://arxiv.org/abs/1409.0575
+2003.03828,references,2014,Deep learning in neural networks: An overview,https://arxiv.org/abs/1404.7828
+2003.03828,references,2013,Exact solutions to the nonlinear dynamics of learning in deep linear neural networks,https://arxiv.org/abs/1312.6120
+2003.03828,references,2013,Predicting Parameters in Deep Learning,https://arxiv.org/abs/1306.0543
+2003.03828,references,2012,ImageNet classification with deep convolutional neural networks,https://doi.org/10.1145/3065386
+2003.03828,references,2010,Rectified Linear Units Improve Restricted Boltzmann Machines,https://www.semanticscholar.org/paper/a538b05ebb01a40323997629e171c91aa28b8e2f
+2003.03828,references,2010,Understanding the difficulty of training deep feedforward neural networks,https://www.semanticscholar.org/paper/ea9d2a2b4ce11aaf85136840c65f3bc9c03ab649
+2003.03828,references,2009,Tensor Decompositions and Applications,https://doi.org/10.1137/07070111X
+2003.03828,references,2009,ImageNet: A large-scale hierarchical image database,https://doi.org/10.1109/CVPR.2009.5206848
+2003.03828,references,2007,Training Pi-Sigma Network by Online Gradient Algorithm with Penalty for Small Weight Update,https://doi.org/10.1162/neco.2007.19.12.3356
+2003.03828,references,2003,Polynomial neural networks architecture: analysis and design,https://doi.org/10.1016/S0045-7906(02)00045-9
+2003.03828,references,2003,Ridge polynomial networks in pattern recognition,https://doi.org/10.1109/VIPMC.2003.1220516
+2003.03828,references,2003,A Sigma-Pi-Sigma Neural Network (SPSNN),https://doi.org/10.1023/A:1022967523886
+2003.03828,references,2001,From Few to Many: Illumination Cone Models for Face Recognition under Variable Lighting and Pose,https://doi.org/10.1109/34.927464
+2003.03828,references,1991,The pi-sigma network: an efficient higher-order neural network for pattern classification and function approximation,https://doi.org/10.1109/IJCNN.1991.155142
+2003.03828,references,1980,Neocognitron: A self-organizing neural network model for a mechanism of pattern recognition unaffected by shift in position,https://doi.org/10.1007/BF00344251
+2003.03828,references,1948,The Generalized Weierstrass Approximation Theorem,https://doi.org/10.5948/UPO9780883859667.010
+2003.03828,references,2021,Automatic differentiation in PyTorch,https://www.semanticscholar.org/paper/aec5133ef88717e3ff35039826bc5a9d72944090
+2003.03828,references,2018,Searching for Activation Functions,https://doi.org/10.48550/arXiv.1710.05941
+2003.03828,references,2018,GENERATIVE ADVERSARIAL NETS,https://www.semanticscholar.org/paper/c68796f833a7151f0a63d1d1608dc902b4fdc9b6
+2003.03828,references,2015,Chainer : a Next-Generation Open Source Framework for Deep Learning,https://www.semanticscholar.org/paper/67156902beca9bc90b728c8d5dd4ac9d8b27d3a3
+2003.03828,references,2014,The cifar- 10 dataset,https://scholar.google.com/scholar?q=The+cifar-+10+dataset
+2003.03828,references,2013,Analysis III: Spaces of Differentiable Functions. Encyclopaedia of Mathematical Sciences,https://scholar.google.com/scholar?q=Analysis+III%3A+Spaces+of+Differentiable+Functions.+Encyclopaedia+of+Mathematical+Sciences
+2003.03828,references,1998,Gradient-based learning applied to document recognition,https://doi.org/10.1109/5.726791
+2003.03828,references,1970,Polynomial Theory of Complex Systems,https://www.semanticscholar.org/paper/b7efb6b6f7e9ffa017e970a098665f76d4dfeca2
+2003.03828,references,,Cifar-100 (canadian institute for advanced research,https://scholar.google.com/scholar?q=Cifar-100+%28canadian+institute+for+advanced+research
+2104.07916,references,2021,Mitigating Demographic Bias in Facial Datasets with Style-Based Multi-attribute Transfer,https://doi.org/10.1007/s11263-021-01448-w
+2104.07916,references,2021,Conditional Generation Using Polynomial Expansions,https://arxiv.org/abs/2104.05077
+2104.07916,references,2020,Multilinear Latent Conditioning for Generating Unseen Attribute Combinations,https://arxiv.org/abs/2009.04075
+2104.07916,references,2020,Disentangled Non-Local Neural Networks,https://arxiv.org/abs/2006.06668
+2104.07916,references,2020,Multiplicative Interactions and Where to Find Them,https://www.semanticscholar.org/paper/caa31faab39d34ecbb8100911640dfaec76f9ee9
+2104.07916,references,2020,Neural Architecture Search for Lightweight Non-Local Networks,https://arxiv.org/abs/2004.01961
+2104.07916,references,2019,Gated Channel Transformation for Visual Recognition,https://arxiv.org/abs/1909.11519
+2104.07916,references,2019,Generating Accurate Pseudo-labels in Semi-Supervised Learning and Avoiding Overconfident Predictions via Hermite Polynomial Activations,https://arxiv.org/abs/1909.05479
+2104.07916,references,2019,Linear Context Transform Block,https://arxiv.org/abs/1909.03834
+2104.07916,references,2019,Asymmetric Non-Local Neural Networks for Semantic Segmentation,https://arxiv.org/abs/1908.07678
+2104.07916,references,2019,PolyGAN: High-Order Polynomial Generators,https://arxiv.org/abs/1908.06571
+2104.07916,references,2019,A Tensorized Transformer for Language Modeling,https://arxiv.org/abs/1906.09777
+2104.07916,references,2019,Stand-Alone Self-Attention in Vision Models,https://arxiv.org/abs/1906.05909
+2104.07916,references,2019,Toward Interpretable Music Tagging with Self-Attention,https://arxiv.org/abs/1906.04972
+2104.07916,references,2019,On the Expressive Power of Deep Polynomial Neural Networks,https://arxiv.org/abs/1905.12207
+2104.07916,references,2019,GCNet: Non-Local Networks Meet Squeeze-Excitation Networks and Beyond,https://arxiv.org/abs/1904.11492
+2104.07916,references,2019,Res2Net: A New Multi-Scale Backbone Architecture,https://arxiv.org/abs/1904.01169
+2104.07916,references,2019,Selective Kernel Networks,https://arxiv.org/abs/1903.06586
+2104.07916,references,2019,"Attention, please! A Critical Review of Neural Attention Models in Natural Language Processing",https://doi.org/10.48550/arXiv.1902.02181
+2104.07916,references,2019,Class-Balanced Loss Based on Effective Number of Samples,https://arxiv.org/abs/1901.05555
+2104.07916,references,2018,Video Action Transformer Network,https://arxiv.org/abs/1812.02707
+2104.07916,references,2018,CCNet: Criss-Cross Attention for Semantic Segmentation,https://arxiv.org/abs/1811.11721
+2104.07916,references,2018,A2-Nets: Double Attention Networks,https://arxiv.org/abs/1810.11579
+2104.07916,references,2018,Gather-Excite: Exploiting Feature Context in Convolutional Neural Networks,https://arxiv.org/abs/1810.12348
+2104.07916,references,2018,Large Scale GAN Training for High Fidelity Natural Image Synthesis,https://arxiv.org/abs/1809.11096
+2104.07916,references,2018,Self-Attention Generative Adversarial Networks,https://arxiv.org/abs/1805.08318
+2104.07916,references,2018,Bilinear Attention Networks,https://arxiv.org/abs/1805.07932
+2104.07916,references,2018,Norm-Preservation: Why Residual Networks Can Become Extremely Deep?,https://arxiv.org/abs/1805.07477
+2104.07916,references,2018,Decorrelated Batch Normalization,https://arxiv.org/abs/1804.08450
+2104.07916,references,2018,Are ResNets Provably Better than Linear Predictors?,https://arxiv.org/abs/1804.06739
+2104.07916,references,2018,Speech Commands: A Dataset for Limited-Vocabulary Speech Recognition,https://arxiv.org/abs/1804.03209
+2104.07916,references,2018,Concurrent Spatial and Channel Squeeze & Excitation in Fully Convolutional Networks,https://arxiv.org/abs/1803.02579
+2104.07916,references,2018,Mixed Link Networks,https://arxiv.org/abs/1802.01808
+2104.07916,references,2017,Cascade R-CNN: Delving Into High Quality Object Detection,https://arxiv.org/abs/1712.00726
+2104.07916,references,2017,Non-local Neural Networks,https://arxiv.org/abs/1711.07971
+2104.07916,references,2017,Squeeze-and-Excitation Networks,https://arxiv.org/abs/1709.01507
+2104.07916,references,2017,Universal Function Approximation by Deep Neural Nets with Bounded Width and ReLU Activations,https://arxiv.org/abs/1708.02691
+2104.07916,references,2017,Multi-modal Factorized Bilinear Pooling with Co-attention Learning for Visual Question Answering,https://arxiv.org/abs/1708.01471
+2104.07916,references,2017,Dual Path Networks,https://arxiv.org/abs/1707.01629
+2104.07916,references,2017,Attention is All you Need,https://arxiv.org/abs/1706.03762
+2104.07916,references,2017,The power of deeper networks for expressing natural functions,https://arxiv.org/abs/1705.05502
+2104.07916,references,2017,SORT: Second-Order Response Transform for Visual Recognition,https://arxiv.org/abs/1703.06993
+2104.07916,references,2017,Mask R-CNN,https://arxiv.org/abs/1703.06870
+2104.07916,references,2017,"The Shattered Gradients Problem: If resnets are the answer, then what is the question?",https://arxiv.org/abs/1702.08591
+2104.07916,references,2016,Factorized Bilinear Models for Image Recognition,https://arxiv.org/abs/1611.05709
+2104.07916,references,2016,Aggregated Residual Transformations for Deep Neural Networks,https://arxiv.org/abs/1611.05431
+2104.07916,references,2016,Identity Matters in Deep Learning,https://arxiv.org/abs/1611.04231
+2104.07916,references,2016,Densely Connected Convolutional Networks,https://arxiv.org/abs/1608.06993
+2104.07916,references,2016,Tensor Decomposition for Signal Processing and Machine Learning,https://arxiv.org/abs/1607.01668
+2104.07916,references,2016,Wide Residual Networks,https://arxiv.org/abs/1605.07146
+2104.07916,references,2016,Convolutional Rectifier Networks as Generalized Tensor Decompositions,https://arxiv.org/abs/1603.00162
+2104.07916,references,2016,"Inception-v4, Inception-ResNet and the Impact of Residual Connections on Learning",https://arxiv.org/abs/1602.07261
+2104.07916,references,2015,Deep Residual Learning for Image Recognition,https://arxiv.org/abs/1512.03385
+2104.07916,references,2014,Convolutional neural networks at constrained time cost,https://arxiv.org/abs/1412.1710
+2104.07916,references,2014,On the Computational Efficiency of Training Neural Networks,https://arxiv.org/abs/1410.1141
+2104.07916,references,2014,Very Deep Convolutional Networks for Large-Scale Image Recognition,https://arxiv.org/abs/1409.1556
+2104.07916,references,2014,ImageNet Large Scale Visual Recognition Challenge,https://arxiv.org/abs/1409.0575
+2104.07916,references,2014,Learning to Disentangle Factors of Variation with Manifold Interaction,https://www.semanticscholar.org/paper/82b8cf061d53c32ab5a403543d1c440bc502416a
+2104.07916,references,2014,Microsoft COCO: Common Objects in Context,https://arxiv.org/abs/1405.0312
+2104.07916,references,2013,Intriguing properties of neural networks,https://arxiv.org/abs/1312.6199
+2104.07916,references,2012,ImageNet classification with deep convolutional neural networks,https://doi.org/10.1145/3065386
+2104.07916,references,2012,Tensor decompositions for learning latent variable models,https://arxiv.org/abs/1210.7559
+2104.07916,references,2009,Tensor Decompositions and Applications,https://doi.org/10.1137/07070111X
+2104.07916,references,2009,ImageNet: A large-scale hierarchical image database,https://doi.org/10.1109/CVPR.2009.5206848
+2104.07916,references,1989,Multilayer feedforward networks are universal approximators,https://doi.org/10.1016/0893-6080(89)90020-8
+2104.07916,references,1948,The Generalized Weierstrass Approximation Theorem,https://doi.org/10.5948/UPO9780883859667.010
+2104.07916,references,2018,Searching for Activation Functions,https://doi.org/10.48550/arXiv.1710.05941
+2104.07916,references,2014,The cifar-10 dataset,https://scholar.google.com/scholar?q=The+cifar-10+dataset
+2104.07916,references,2013,Analysis III: Spaces of Differentiable Functions,https://scholar.google.com/scholar?q=Analysis+III%3A+Spaces+of+Differentiable+Functions
+2104.07916,references,1973,Hadamard products and multivariate statistical analysis,https://doi.org/10.1016/0024-3795(73)90023-2
+2104.07916,references,,Augmenting,https://scholar.google.com/scholar?q=Augmenting
+2104.07916,references,,Cifar-100,https://scholar.google.com/scholar?q=Cifar-100
+2107.02859,references,2020,Rethinking Attention with Performers,https://arxiv.org/abs/2009.14794
+2107.02859,references,2020,Efficient Transformers: A Survey,https://arxiv.org/abs/2009.06732
+2107.02859,references,2020,Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention,https://arxiv.org/abs/2006.16236
+2107.02859,references,2020,Linformer: Self-Attention with Linear Complexity,https://arxiv.org/abs/2006.04768
+2107.02859,references,2020,TESA: Tensor Element Self-Attention via Matricization,https://doi.org/10.1109/cvpr42600.2020.01396
+2107.02859,references,2020,End-to-End Object Detection with Transformers,https://arxiv.org/abs/2005.12872
+2107.02859,references,2020,Multiplicative Interactions and Where to Find Them,https://www.semanticscholar.org/paper/caa31faab39d34ecbb8100911640dfaec76f9ee9
+2107.02859,references,2020,Pyramid Attention Networks for Image Restoration,https://arxiv.org/abs/2004.13824
+2107.02859,references,2020,Axial-DeepLab: Stand-Alone Axial-Attention for Panoptic Segmentation,https://arxiv.org/abs/2003.07853
+2107.02859,references,2020,P–nets: Deep Polynomial Neural Networks,https://arxiv.org/abs/2003.03828
+2107.02859,references,2020,Focal Loss for Dense Object Detection,https://doi.org/10.1109/TPAMI.2018.2858826
+2107.02859,references,2019,Distance-IoU Loss: Faster and Better Learning for Bounding Box Regression,https://arxiv.org/abs/1911.08287
+2107.02859,references,2019,Dynamic Graph Message Passing Networks,https://arxiv.org/abs/1908.06955
+2107.02859,references,2019,Spatially and Temporally Efficient Non-local Attention Network for Video-based Person Re-Identification,https://arxiv.org/abs/1908.01683
+2107.02859,references,2019,MMDetection: Open MMLab Detection Toolbox and Benchmark,https://arxiv.org/abs/1906.07155
+2107.02859,references,2019,Stand-Alone Self-Attention in Vision Models,https://arxiv.org/abs/1906.05909
+2107.02859,references,2019,Second-Order Attention Network for Single Image Super-Resolution,https://doi.org/10.1109/CVPR.2019.01132
+2107.02859,references,2019,LatentGNN: Learning Efficient Non-local Relations for Visual Recognition,https://arxiv.org/abs/1905.11634
+2107.02859,references,2019,Spatial Group-wise Enhance: Improving Semantic Feature Learning in Convolutional Networks,https://arxiv.org/abs/1905.09646
+2107.02859,references,2019,EDVR: Video Restoration With Enhanced Deformable Convolutional Networks,https://arxiv.org/abs/1905.02716
+2107.02859,references,2019,Transformers with convolutional context for ASR,https://arxiv.org/abs/1904.11660
+2107.02859,references,2019,GCNet: Non-Local Networks Meet Squeeze-Excitation Networks and Beyond,https://arxiv.org/abs/1904.11492
+2107.02859,references,2019,Generating Long Sequences with Sparse Transformers,https://arxiv.org/abs/1904.10509
+2107.02859,references,2019,Attention Augmented Convolutional Networks,https://arxiv.org/abs/1904.09925
+2107.02859,references,2018,Efficient Attention: Attention with Linear Complexities,https://arxiv.org/abs/1812.01243
+2107.02859,references,2018,Graph-Based Global Reasoning Networks,https://arxiv.org/abs/1811.12814
+2107.02859,references,2018,Compact Generalized Non-local Network,https://arxiv.org/abs/1810.13125
+2107.02859,references,2018,Dual Attention Network for Scene Segmentation,https://arxiv.org/abs/1809.02983
+2107.02859,references,2018,Hierarchical Bilinear Pooling for Fine-Grained Visual Recognition,https://arxiv.org/abs/1807.09915
+2107.02859,references,2018,CBAM: Convolutional Block Attention Module,https://arxiv.org/abs/1807.06521
+2107.02859,references,2018,Scaling Neural Machine Translation,https://arxiv.org/abs/1806.00187
+2107.02859,references,2017,Non-local Neural Networks,https://arxiv.org/abs/1711.07971
+2107.02859,references,2017,Squeeze-and-Excitation Networks,https://arxiv.org/abs/1709.01507
+2107.02859,references,2017,Focal Loss for Dense Object Detection,https://arxiv.org/abs/1708.02002
+2107.02859,references,2017,Attention is All you Need,https://arxiv.org/abs/1706.03762
+2107.02859,references,2017,"Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour",https://arxiv.org/abs/1706.02677
+2107.02859,references,2017,Residual Attention Network for Image Classification,https://arxiv.org/abs/1704.06904
+2107.02859,references,2017,Mask R-CNN,https://arxiv.org/abs/1703.06870
+2107.02859,references,2016,Feature Pyramid Networks for Object Detection,https://arxiv.org/abs/1612.03144
+2107.02859,references,2016,Understanding the Effective Receptive Field in Deep Convolutional Neural Networks,https://arxiv.org/abs/1701.04128
+2107.02859,references,2016,Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization,https://arxiv.org/abs/1610.02391
+2107.02859,references,2016,Grad-CAM: Why did you say that? Visual Explanations from Deep Networks via Gradient-based Localization,https://doi.org/10.48550/arXiv.1610.02391
+2107.02859,references,2016,Multiplicative LSTM for sequence modelling,https://arxiv.org/abs/1609.07959
+2107.02859,references,2015,Deep Residual Learning for Image Recognition,https://arxiv.org/abs/1512.03385
+2107.02859,references,2015,WIDER FACE: A Face Detection Benchmark,https://arxiv.org/abs/1511.06523
+2107.02859,references,2015,Bilinear CNN Models for Fine-Grained Visual Recognition,https://arxiv.org/abs/1504.07889
+2107.02859,references,2014,Edge Boxes: Locating Object Proposals from Edges,https://doi.org/10.1007/978-3-319-10602-1_26
+2107.02859,references,2014,ImageNet Large Scale Visual Recognition Challenge,https://arxiv.org/abs/1409.0575
+2107.02859,references,2014,Microsoft COCO: Common Objects in Context,https://arxiv.org/abs/1405.0312
+2107.02859,references,2012,Semantic Segmentation with Second-Order Pooling,https://doi.org/10.1007/978-3-642-33786-4_32
+2107.02859,references,2011,"On Tensors, Sparsity, and Nonnegative Factorizations",https://arxiv.org/abs/1112.2414
+2107.02859,references,2010,Learning to Represent Spatial Transformations with Factored Higher-Order Boltzmann Machines,https://doi.org/10.1162/neco.2010.01-09-953
+2107.02859,references,2009,Tensor Decompositions and Applications,https://doi.org/10.1137/07070111X
+2107.02859,references,2007,Image Denoising by Sparse 3-D Transform-Domain Collaborative Filtering,https://doi.org/10.1109/TIP.2007.901238
+2107.02859,references,2007,Unsupervised Learning of Image Transformations,https://doi.org/10.1109/CVPR.2007.383036
+2107.02859,references,2005,A non-local algorithm for image denoising,https://doi.org/10.1109/CVPR.2005.38
+2107.02859,references,2001,Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data,https://www.semanticscholar.org/paper/f4ba954b0412773d047dc41231c733de0c1f4926
+2107.02859,references,2000,Separating Style and Content with Bilinear Models,https://doi.org/10.1162/089976600300015349
+2107.02859,references,1997,Long Short-Term Memory,https://doi.org/10.1162/neco.1997.9.8.1735
+2107.02859,references,1986,Higher-Order Boltzmann Machines,https://www.semanticscholar.org/paper/01fbe65823f0cea82a001a5a4504a66ab73e68f8
+2202.05068,references,2021,Foundations of Machine Learning,https://doi.org/10.2139/ssrn.3399990
+2202.05068,references,2020,NAPS: Non-adversarial polynomial synthesis,https://doi.org/10.1016/j.patrec.2020.11.006
+2202.05068,references,2020,Multiplicative Interactions and Where to Find Them,https://www.semanticscholar.org/paper/caa31faab39d34ecbb8100911640dfaec76f9ee9
+2202.05068,references,2020,Lipschitz constant estimation of Neural Networks via sparse polynomial optimization,https://arxiv.org/abs/2004.08688
+2202.05068,references,2020,Reliable evaluation of adversarial robustness with an ensemble of diverse parameter-free attacks,https://arxiv.org/abs/2003.01690
+2202.05068,references,2020,Numerical Linear Algebra and Matrix Factorizations,https://doi.org/10.1007/978-3-030-36468-7
+2202.05068,references,2020,Convolutional Tensor-Train LSTM for Spatio-temporal Learning,https://arxiv.org/abs/2002.09131
+2202.05068,references,2019,Robust Learning with Jacobian Regularization,https://arxiv.org/abs/1908.02729
+2202.05068,references,2019,Efficient and Accurate Estimation of Lipschitz Constants for Deep Neural Networks,https://arxiv.org/abs/1906.04893
+2202.05068,references,2019,Theoretically Principled Trade-off between Robustness and Accuracy,https://arxiv.org/abs/1901.08573
+2202.05068,references,2018,A Style-Based Generator Architecture for Generative Adversarial Networks,https://arxiv.org/abs/1812.04948
+2202.05068,references,2018,Feature Denoising for Improving Adversarial Robustness,https://arxiv.org/abs/1812.03411
+2202.05068,references,2018,Deep Learning for Classical Japanese Literature,https://arxiv.org/abs/1812.01718
+2202.05068,references,2018,Privacy-preserving Machine Learning as a Service,https://doi.org/10.1515/popets-2018-0024
+2202.05068,references,2018,Lipschitz regularity of deep neural networks: analysis and efficient estimation,https://arxiv.org/abs/1805.10965
+2202.05068,references,2018,Spectral Normalization for Generative Adversarial Networks,https://arxiv.org/abs/1802.05957
+2202.05068,references,2018,Lipschitz-Margin Training: Scalable Certification of Perturbation Invariance for Deep Neural Networks,https://arxiv.org/abs/1802.04034
+2202.05068,references,2017,Size-Independent Sample Complexity of Neural Networks,https://arxiv.org/abs/1712.06541
+2202.05068,references,2017,Defense Against Adversarial Attacks Using High-Level Representation Guided Denoiser,https://arxiv.org/abs/1712.02976
+2202.05068,references,2017,Non-local Neural Networks,https://arxiv.org/abs/1711.07971
+2202.05068,references,2017,Implicit Regularization in Deep Learning,https://arxiv.org/abs/1709.01953
+2202.05068,references,2017,Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms,https://arxiv.org/abs/1708.07747
+2202.05068,references,2017,A PAC-Bayesian Approach to Spectrally-Normalized Margin Bounds for Neural Networks,https://arxiv.org/abs/1707.09564
+2202.05068,references,2017,Spectrally-normalized margin bounds for neural networks,https://arxiv.org/abs/1706.08498
+2202.05068,references,2017,Spectral Norm Regularization for Improving the Generalizability of Deep Learning,https://arxiv.org/abs/1705.10941
+2202.05068,references,2017,Parseval Networks: Improving Robustness to Adversarial Examples,https://arxiv.org/abs/1704.08847
+2202.05068,references,2017,Neural Audio Synthesis of Musical Notes with WaveNet Autoencoders,https://arxiv.org/abs/1704.01279
+2202.05068,references,2017,EMNIST: an extension of MNIST to handwritten letters,https://arxiv.org/abs/1702.05373
+2202.05068,references,2016,CryptoNets: Applying Neural Networks to Encrypted Data with High Throughput and Accuracy,https://www.semanticscholar.org/paper/c80d112ce59c72f943dc7b3e56e4c77dc3af1146
+2202.05068,references,2015,The MegaFace Benchmark: 1 Million Faces for Recognition at Scale,https://arxiv.org/abs/1512.00596
+2202.05068,references,2015,Norm-Based Capacity Control in Neural Networks,https://arxiv.org/abs/1503.00036
+2202.05068,references,2014,Explaining and Harnessing Adversarial Examples,https://arxiv.org/abs/1412.6572
+2202.05068,references,2014,(Leveled) Fully Homomorphic Encryption without Bootstrapping,https://doi.org/10.1145/2633600
+2202.05068,references,2013,Intriguing properties of neural networks,https://arxiv.org/abs/1312.6199
+2202.05068,references,2009,Tensor Decompositions and Applications,https://doi.org/10.1137/07070111X
+2202.05068,references,2008,Efficient projections onto the l1-ball for learning in high dimensions,https://doi.org/10.1145/1390156.1390191
+2202.05068,references,2003,Rademacher and Gaussian Complexities: Risk Bounds and Structural Results,https://doi.org/10.1007/3-540-44581-1_15
+2202.05068,references,1999,A family of face products of matrices and its properties,https://doi.org/10.1007/BF02733426
+2202.05068,references,1970,Estimation of Heteroscedastic Variances in Linear Models,https://doi.org/10.1080/01621459.1970.10481070
+2202.05068,references,1966,On Hölder's inequality☆,https://doi.org/10.1016/0022-247X(66)90133-8
+2202.05068,references,2020,"Targeted Auto-Projected Gradient Descent (APGDT) (Croce and Hein, 2020)",https://scholar.google.com/scholar?q=Targeted+Auto-Projected+Gradient+Descent+%28APGDT%29+%28Croce+and+Hein%2C+2020%29
+2202.05068,references,2019,"We experiment on PN-4 in Fashion-MNIST. We chose three different methods: gaussian denoising, median denoising and guided denoising (Liao et al., 2018)",https://scholar.google.com/scholar?q=We+experiment+on+PN-4+in+Fashion-MNIST.+We+chose+three+different+methods%3A+gaussian+denoising%2C+median+denoising+and+guided+denoising+%28Liao+et+al.%2C+2018%29
+2202.05068,references,2014,The cifar-10 dataset,https://scholar.google.com/scholar?q=The+cifar-10+dataset
+2202.05068,references,2014,Understanding Machine Learning - From Theory to Algorithms,https://www.semanticscholar.org/paper/20f63033e8775cbab0692aed92d38da7e725d64e
+2202.05068,references,2012,"Hölder’s Inequality, Minkowski’s Inequality and Their Variants",https://doi.org/10.1007/978-3-642-23792-8_9
+2202.05068,references,2002,Geometric Measure Theory,https://www.semanticscholar.org/paper/45ae22d4c317d8d8623f76bb3f0d3bace4913414
+2202.05068,references,2002,Stability and Generalization,https://www.semanticscholar.org/paper/53f2bf254c530c4412a8892896422511bc2cee45
+2202.05068,references,1998,Gradient-based learning applied to document recognition,https://doi.org/10.1109/5.726791
+2202.05068,references,1998,MNIST,https://scholar.google.com/scholar?q=MNIST
+2202.05068,references,,Our projection method exhibits the best performance in all three attacks,https://scholar.google.com/scholar?q=Our+projection+method+exhibits+the+best+performance+in+all+three+attacks
+2202.05068,references,,"2017) is an audio dataset containing 305, 979 musical notes",https://scholar.google.com/scholar?q=2017%29+is+an+audio+dataset+containing+305%2C+979+musical+notes
+2202.05068,references,,We conduct an experiment using the NCP model in Appendix H.7,https://scholar.google.com/scholar?q=We+conduct+an+experiment+using+the+NCP+model+in+Appendix+H.7
+2202.05068,references,,"We provide a visualization 3 of indicative samples from MNIST, Fashion-MNIST, K-MNIST and E-MNIST in Fig",https://scholar.google.com/scholar?q=We+provide+a+visualization+3+of+indicative+samples+from+MNIST%2C+Fashion-MNIST%2C+K-MNIST+and+E-MNIST+in+Fig
+2202.05068,references,,Evaluation of the robustness of PN models on NSYNTH. Each line refers to a different adversarial attack. The projection offers an improvement in the accuracy in each case,https://scholar.google.com/scholar?q=Evaluation+of+the+robustness+of+PN+models+on+NSYNTH.+Each+line+refers+to+a+different+adversarial+attack.+The+projection+offers+an+improvement+in+the+accuracy+in+each+case
+2202.05068,references,,"We conduct experiments on four new datasets, i.e., MNIST, K-MNIST, E-MNIST-BY, NSYNTH in Appendix H.5. These experiments are conducted in addition to the datasets already presented in the main paper",https://scholar.google.com/scholar?q=We+conduct+experiments+on+four+new+datasets%2C+i.e.%2C+MNIST%2C+K-MNIST%2C+E-MNIST-BY%2C+NSYNTH+in+Appendix+H.5.+These+experiments+are+conducted+in+addition+to+the+datasets+already+presented+in+the+main+paper
+2202.05068,references,,"2018) depicts grayscale images of Hiragana characters with a training set of 60, 000examples, and a test set of 10, 000 examples. The resolution of each image is 28 × 28. K-MNIST has 10 classes",https://scholar.google.com/scholar?q=2018%29+depicts+grayscale+images+of+Hiragana+characters+with+a+training+set+of+60%2C+000examples%2C+and+a+test+set+of+10%2C+000+examples.+The+resolution+of+each+image+is+28+%C3%97+28.+K-MNIST+has+10+classes
+2202.13473,references,2021,Poly-NL: Linear Complexity Non-local Layers with Polynomials,https://arxiv.org/abs/2107.02859
+2202.13473,references,2021,Early-stopped neural networks are consistent,https://arxiv.org/abs/2106.05932
+2202.13473,references,2020,Optimal Rates for Averaged Stochastic Gradient Descent under Neural Tangent Kernel Regime,https://arxiv.org/abs/2006.12297
+2202.13473,references,2020,Fourier Features Let Networks Learn High Frequency Functions in Low Dimensional Domains,https://arxiv.org/abs/2006.10739
+2202.13473,references,2020,Optimization and Generalization of Shallow Neural Networks with Quadratic Activation Functions,https://arxiv.org/abs/2006.15459
+2202.13473,references,2020,Language Models are Few-Shot Learners,https://arxiv.org/abs/2005.14165
+2202.13473,references,2020,Multiplicative Interactions and Where to Find Them,https://www.semanticscholar.org/paper/caa31faab39d34ecbb8100911640dfaec76f9ee9
+2202.13473,references,2020,Frequency Bias in Neural Networks for Input of Non-Uniform Density,https://arxiv.org/abs/2003.04560
+2202.13473,references,2020,P–nets: Deep Polynomial Neural Networks,https://arxiv.org/abs/2003.03828
+2202.13473,references,2019,Towards Understanding the Spectral Bias of Deep Learning,https://arxiv.org/abs/1912.01198
+2202.13473,references,2019,A Fine-Grained Spectral Perspective on Neural Networks,https://arxiv.org/abs/1907.10599
+2202.13473,references,2019,The implicit bias of gradient descent on nonseparable data,https://www.semanticscholar.org/paper/76c2679deb0b7689c658c199254963889d4d2b69
+2202.13473,references,2019,The Convergence Rate of Neural Networks for Learned Functions of Different Frequencies,https://arxiv.org/abs/1906.00425
+2202.13473,references,2019,On the Inductive Bias of Neural Tangent Kernels,https://arxiv.org/abs/1905.12173
+2202.13473,references,2019,On the Expressive Power of Deep Polynomial Neural Networks,https://arxiv.org/abs/1905.12207
+2202.13473,references,2019,Wide neural networks of any depth evolve as linear models under gradient descent,https://arxiv.org/abs/1902.06720
+2202.13473,references,2019,Fine-Grained Analysis of Optimization and Generalization for Overparameterized Two-Layer Neural Networks,https://arxiv.org/abs/1901.08584
+2202.13473,references,2019,Frequency Principle: Fourier Analysis Sheds Light on Deep Neural Networks,https://arxiv.org/abs/1901.06523
+2202.13473,references,2018,On Lazy Training in Differentiable Programming,https://arxiv.org/abs/1812.07956
+2202.13473,references,2018,A Style-Based Generator Architecture for Generative Adversarial Networks,https://arxiv.org/abs/1812.04948
+2202.13473,references,2018,GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism,https://www.semanticscholar.org/paper/d79a26226393f687ddbc375e32055b40b8ad8d38
+2202.13473,references,2018,Gradient Descent Provably Optimizes Over-parameterized Neural Networks,https://arxiv.org/abs/1810.02054
+2202.13473,references,2018,A Convergence Theory for Deep Learning via Over-Parameterization,https://arxiv.org/abs/1811.03962
+2202.13473,references,2018,On the Spectral Bias of Neural Networks,https://arxiv.org/abs/1806.08734
+2202.13473,references,2018,Neural Tangent Kernel: Convergence and Generalization in Neural Networks,https://arxiv.org/abs/1806.07572
+2202.13473,references,2018,Implicit Bias of Gradient Descent on Linear Convolutional Networks,https://arxiv.org/abs/1806.00468
+2202.13473,references,2018,Deep learning generalizes because the parameter-function map is biased towards simple functions,https://arxiv.org/abs/1805.08522
+2202.13473,references,2018,On the Power of Over-parametrization in Neural Networks with Quadratic Activation,https://arxiv.org/abs/1803.01206
+2202.13473,references,2017,Deep Image Prior,https://arxiv.org/abs/1711.10925
+2202.13473,references,2017,The Implicit Bias of Gradient Descent on Separable Data,https://arxiv.org/abs/1710.10345
+2202.13473,references,2017,A Closer Look at Memorization in Deep Networks,https://arxiv.org/abs/1706.05394
+2202.13473,references,2017,SORT: Second-Order Response Transform for Visual Recognition,https://arxiv.org/abs/1703.06993
+2202.13473,references,2016,Understanding deep learning requires rethinking generalization,https://arxiv.org/abs/1611.03530
+2202.13473,references,2015,Highway Networks,https://arxiv.org/abs/1505.00387
+2202.13473,references,2014,Breaking the Curse of Dimensionality with Convex Neural Networks,https://arxiv.org/abs/1412.8690
+2202.13473,references,2014,Neural Machine Translation by Jointly Learning to Align and Translate,https://arxiv.org/abs/1409.0473
+2202.13473,references,2012,Sharp analysis of low-rank kernel matrix approximations,https://arxiv.org/abs/1208.2015
+2202.13473,references,2012,Spherical Harmonics in p Dimensions,https://arxiv.org/abs/1205.3548
+2202.13473,references,2009,Kernel Methods for Deep Learning,https://www.semanticscholar.org/paper/77e379fd57ea44638fc628623e383eccada82689
+2202.13473,references,2007,Continuous Neural Networks,https://www.semanticscholar.org/paper/3f0860fdf1bd7017756cf29753033841a94aafa5
+2202.13473,references,2003,A Sigma-Pi-Sigma Neural Network (SPSNN),https://doi.org/10.1023/A:1022967523886
+2202.13473,references,1998,"Convolutional networks for images, speech, and time series",https://www.semanticscholar.org/paper/563e821bb5ea825efb56b77484f5287f08cf3753
+2202.13473,references,1991,The pi-sigma network: an efficient higher-order neural network for pattern classification and function approximation,https://doi.org/10.1109/IJCNN.1991.155142
+2202.13473,references,1961,The product of two ultraspherical polynomials,https://doi.org/10.1017/S204061850003433X
+2202.13473,references,2021,A Spectral Analysis of Dot-product Kernels,https://www.semanticscholar.org/paper/4c076d832c4c70f7e34147d6660aaff1c6613fd1
+2202.13473,references,2004,Mathematics by experiment: plausible reasoning in the,https://www.semanticscholar.org/paper/8ff61b8e097ccdb784a35b466ba9e130c2502513
+2202.13473,references,2000,Regularization with Dot-Product Kernels,https://www.semanticscholar.org/paper/0ddfcf57b6ea30ec00df91c7b0912c1113f24b13
+2202.13473,references,1970,Polynomial Theory of Complex Systems,https://www.semanticscholar.org/paper/b7efb6b6f7e9ffa017e970a098665f76d4dfeca2
+2209.07736,references,2023,Board,https://doi.org/10.1016/s1957-2557(23)00287-0
+2209.07736,references,2022,The Spectral Bias of Polynomial Neural Networks,https://arxiv.org/abs/2202.13473
+2209.07736,references,2022,Controlling the Complexity and Lipschitz Constant improves polynomial nets,https://arxiv.org/abs/2202.05068
+2209.07736,references,2021,Learning in High Dimension Always Amounts to Extrapolation,https://arxiv.org/abs/2110.09485
+2209.07736,references,2021,Poly-NL: Linear Complexity Non-local Layers With 3rd Order Polynomials,https://doi.org/10.1109/ICCV48922.2021.01035
+2209.07736,references,2021,Towards Out-Of-Distribution Generalization: A Survey,https://arxiv.org/abs/2108.13624
+2209.07736,references,2021,Augmenting Deep Classifiers with Polynomial Neural Networks,https://arxiv.org/abs/2104.07916
+2209.07736,references,2021,Conditional Generation Using Polynomial Expansions,https://arxiv.org/abs/2104.05077
+2209.07736,references,2021,Spectral Analysis of the Neural Tangent Kernel for Deep Residual Networks,https://arxiv.org/abs/2104.03093
+2209.07736,references,2020,Tight Bounds on the Smallest Eigenvalue of the Neural Tangent Kernel for Deep ReLU Networks,https://arxiv.org/abs/2012.11654
+2209.07736,references,2020,Concentration Inequalities for Statistical Inference,https://arxiv.org/abs/2011.02258
+2209.07736,references,2020,The Risks of Invariant Risk Minimization,https://arxiv.org/abs/2010.05761
+2209.07736,references,2020,How Neural Networks Extrapolate: From Feedforward to Graph Neural Networks,https://arxiv.org/abs/2009.11848
+2209.07736,references,2020,Kernel-Based Smoothness Analysis of Residual Networks,https://arxiv.org/abs/2009.10008
+2209.07736,references,2020,Learning Representations that Support Extrapolation,https://arxiv.org/abs/2007.05059
+2209.07736,references,2020,Deep Polynomial Neural Networks,https://arxiv.org/abs/2006.13026
+2209.07736,references,2020,The Recurrent Neural Tangent Kernel,https://arxiv.org/abs/2006.10246
+2209.07736,references,2020,Multiplicative Interactions and Where to Find Them,https://www.semanticscholar.org/paper/caa31faab39d34ecbb8100911640dfaec76f9ee9
+2209.07736,references,2020,P–nets: Deep Polynomial Neural Networks,https://arxiv.org/abs/2003.03828
+2209.07736,references,2020,Convolutional Tensor-Train LSTM for Spatio-temporal Learning,https://arxiv.org/abs/2002.09131
+2209.07736,references,2020,Why Do Deep Residual Networks Generalize Better than Deep Feedforward Networks? - A Neural Tangent Kernel Perspective,https://arxiv.org/abs/2002.06262
+2209.07736,references,2019,Performing Arithmetic Using a Neural Network Trained on Digit Permutation Pairs,https://arxiv.org/abs/1912.03035
+2209.07736,references,2019,Gradient descent optimizes over-parameterized deep ReLU networks,https://doi.org/10.1007/s10994-019-05839-6
+2209.07736,references,2019,Towards Understanding the Spectral Bias of Deep Learning,https://arxiv.org/abs/1912.01198
+2209.07736,references,2019,PolyGAN: High-Order Polynomial Generators,https://arxiv.org/abs/1908.06571
+2209.07736,references,2019,Invariant Risk Minimization,https://arxiv.org/abs/1907.02893
+2209.07736,references,2019,Kernel and Rich Regimes in Overparametrized Models,https://arxiv.org/abs/2002.09277
+2209.07736,references,2019,Graph Neural Tangent Kernel: Fusing Graph Neural Networks with Graph Kernels,https://arxiv.org/abs/1905.13192
+2209.07736,references,2019,On the Inductive Bias of Neural Tangent Kernels,https://arxiv.org/abs/1905.12173
+2209.07736,references,2019,On Exact Computation with an Infinitely Wide Neural Net,https://arxiv.org/abs/1904.11955
+2209.07736,references,2019,Analysing Mathematical Reasoning Abilities of Neural Models,https://arxiv.org/abs/1904.01557
+2209.07736,references,2019,Wide neural networks of any depth evolve as linear models under gradient descent,https://arxiv.org/abs/1902.06720
+2209.07736,references,2019,A Review of Domain Adaptation without Target Labels,https://arxiv.org/abs/1901.05335
+2209.07736,references,2018,On Lazy Training in Differentiable Programming,https://arxiv.org/abs/1812.07956
+2209.07736,references,2018,A Style-Based Generator Architecture for Generative Adversarial Networks,https://arxiv.org/abs/1812.04948
+2209.07736,references,2018,Gradient Descent Finds Global Minima of Deep Neural Networks,https://arxiv.org/abs/1811.03804
+2209.07736,references,2018,Gradient Descent Provably Optimizes Over-parameterized Neural Networks,https://arxiv.org/abs/1810.02054
+2209.07736,references,2018,A Convergence Theory for Deep Learning via Over-Parameterization,https://arxiv.org/abs/1811.03962
+2209.07736,references,2018,On the Spectral Bias of Neural Networks,https://arxiv.org/abs/1806.08734
+2209.07736,references,2018,Neural Tangent Kernel: Convergence and Generalization in Neural Networks,https://arxiv.org/abs/1806.07572
+2209.07736,references,2018,Learning Equations for Extrapolation and Control,https://arxiv.org/abs/1806.07259
+2209.07736,references,2018,Gaussian Process Behaviour in Wide Deep Neural Networks,https://arxiv.org/abs/1804.11271
+2209.07736,references,2017,Non-local Neural Networks,https://arxiv.org/abs/1711.07971
+2209.07736,references,2017,Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms,https://arxiv.org/abs/1708.07747
+2209.07736,references,2016,Extrapolation and learning equations,https://arxiv.org/abs/1610.02995
+2209.07736,references,2016,Toward Deeper Understanding of Neural Networks: The Power of Initialization and a Dual View on Expressivity,https://arxiv.org/abs/1602.05897
+2209.07736,references,2014,Breaking the Curse of Dimensionality with Convex Neural Networks,https://arxiv.org/abs/1412.8690
+2209.07736,references,2014,Adam: A Method for Stochastic Optimization,https://arxiv.org/abs/1412.6980
+2209.07736,references,2012,Spherical Harmonics in p Dimensions,https://arxiv.org/abs/1205.3548
+2209.07736,references,2010,Introduction to the non-asymptotic analysis of random matrices,https://arxiv.org/abs/1011.3027
+2209.07736,references,2009,Tensor Decompositions and Applications,https://doi.org/10.1137/07070111X
+2209.07736,references,2002,Representation and Extrapolation in Multilayer Perceptrons,https://doi.org/10.1162/08997660260028692
+2209.07736,references,2000,Using polynomial networks for speech recognition,https://doi.org/10.1109/NNSP.2000.890159
+2209.07736,references,1992,Extrapolation and interpolation in neural network classifiers,https://doi.org/10.1109/37.158898
+2209.07736,references,1992,Extrapolation limitations of multilayer feedforward neural networks,https://doi.org/10.1109/IJCNN.1992.227294
+2209.07736,references,1991,The pi-sigma network: an efficient higher-order neural network for pattern classification and function approximation,https://doi.org/10.1109/IJCNN.1991.155142
+2209.07736,references,1990,Diagnosis using backpropagation neural networks—analysis and criticism,https://doi.org/10.1016/0098-1354(90)80015-4
+2209.07736,references,1961,The product of two ultraspherical polynomials,https://doi.org/10.1017/S204061850003433X
+2209.07736,references,2021,Polynomial Networks in Deep Classifiers,https://doi.org/10.48550/arXiv.2104.07916
+2209.07736,references,2021,Control and System Theory of Discrete-Time Stochastic Systems,https://doi.org/10.1007/978-3-030-66952-2
+2209.07736,references,2021,Multiplicative Filter Networks,https://www.semanticscholar.org/paper/4a1c3bf359b9b654a23f340f28c9b73c8050371c
+2209.07736,references,2019,"Our proof framework is based on NTK for understanding theoretical properties of neural networks. However, NTK still works in ""linear"" regime",https://scholar.google.com/scholar?q=Our+proof+framework+is+based+on+NTK+for+understanding+theoretical+properties+of+neural+networks.+However%2C+NTK+still+works+in+%22linear%22+regime
+2209.07736,references,2009,Dimensionality reduction: a comparative,https://scholar.google.com/scholar?q=Dimensionality+reduction%3A+a+comparative
+2209.07736,references,1998,Gradient-based learning applied to document recognition,https://doi.org/10.1109/5.726791
+2209.07736,references,1970,Polynomial Theory of Complex Systems,https://www.semanticscholar.org/paper/b7efb6b6f7e9ffa017e970a098665f76d4dfeca2
+2209.07736,references,,"b) Did you describe any potential participant risks, with links to Institutional Review",https://scholar.google.com/scholar?q=b%29+Did+you+describe+any+potential+participant+risks%2C+with+links+to+Institutional+Review
+2209.07736,references,,If you used crowdsourcing or conducted research with human subjects.,https://scholar.google.com/scholar?q=If+you+used+crowdsourcing+or+conducted+research+with+human+subjects.
+2209.07736,references,,"(c) Did you report error bars (e.g., with respect to the random seed after running experiments multiple times)? [Yes] We conduct three runs in our quantitative experiments e.g., Table",https://scholar.google.com/scholar?q=%28c%29+Did+you+report+error+bars+%28e.g.%2C+with+respect+to+the+random+seed+after+running+experiments+multiple+times%29%3F+%5BYes%5D+We+conduct+three+runs+in+our+quantitative+experiments+e.g.%2C+Table
+2310.00873,references,2023,How Reliable is Your Regression Model's Uncertainty Under Real-World Distribution Shifts?,https://arxiv.org/abs/2302.03679
+2310.00873,references,2022,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://arxiv.org/abs/2209.07736
+2310.00873,references,2022,Augmenting Softmax Information for Selective Classification with Out-of-Distribution Data,https://arxiv.org/abs/2207.07506
+2310.00873,references,2022,Agreement-on-the-Line: Predicting the Performance of Neural Networks under Distribution Shift,https://arxiv.org/abs/2206.13089
+2310.00873,references,2022,Towards Better Selective Classification,https://arxiv.org/abs/2206.09034
+2310.00873,references,2022,Out-of-distribution Detection with Deep Nearest Neighbors,https://arxiv.org/abs/2204.06507
+2310.00873,references,2022,The Familiarity Hypothesis: Explaining the Behavior of Deep Open Set Methods,https://arxiv.org/abs/2203.02486
+2310.00873,references,2022,On the Implicit Bias of Gradient Descent for Temporal Extrapolation,https://arxiv.org/abs/2202.04302
+2310.00873,references,2022,Implicit Regularization Towards Rank Minimization in ReLU Networks,https://arxiv.org/abs/2201.12760
+2310.00873,references,2021,Learning in High Dimension Always Amounts to Extrapolation,https://arxiv.org/abs/2110.09485
+2310.00873,references,2021,Accuracy on the Line: on the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization,https://arxiv.org/abs/2107.04649
+2310.00873,references,2021,Understanding Softmax Confidence and Uncertainty,https://arxiv.org/abs/2106.04972
+2310.00873,references,2021,The Low-Rank Simplicity Bias in Deep Networks,https://arxiv.org/abs/2103.10427
+2310.00873,references,2020,WILDS: A Benchmark of in-the-Wild Distribution Shifts,https://arxiv.org/abs/2012.07421
+2310.00873,references,2020,Feature Space Singularity for Out-of-Distribution Detection,https://arxiv.org/abs/2011.14654
+2310.00873,references,2020,Classification with Rejection Based on Cost-sensitive Classification,https://arxiv.org/abs/2010.11748
+2310.00873,references,2020,From Local Structures to Size Generalization in Graph Neural Networks,https://arxiv.org/abs/2010.08853
+2310.00873,references,2020,How Neural Networks Extrapolate: From Feedforward to Graph Neural Networks,https://arxiv.org/abs/2009.11848
+2310.00873,references,2020,BREEDS: Benchmarks for Subpopulation Shift,https://arxiv.org/abs/2008.04859
+2310.00873,references,2020,CSI: Novelty Detection via Contrastive Learning on Distributionally Shifted Instances,https://arxiv.org/abs/2007.08176
+2310.00873,references,2020,Learning Representations that Support Extrapolation,https://arxiv.org/abs/2007.05059
+2310.00873,references,2020,In Search of Lost Domain Generalization,https://arxiv.org/abs/2007.01434
+2310.00873,references,2020,The Many Faces of Robustness: A Critical Analysis of Out-of-Distribution Generalization,https://arxiv.org/abs/2006.16241
+2310.00873,references,2020,Directional convergence and alignment in deep learning,https://arxiv.org/abs/2006.06657
+2310.00873,references,2020,5分で分かる!? 有名論文ナナメ読み：Jacob Devlin et al. : BERT : Pre-training of Deep Bidirectional Transformers for Language Understanding,https://www.semanticscholar.org/paper/43f2ad297941db230c089ba353efc3f281ab678c
+2310.00873,references,2019,"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",https://arxiv.org/abs/1910.01108
+2310.00873,references,2019,Gradient Descent Maximizes the Margin of Homogeneous Neural Networks,https://arxiv.org/abs/1906.05890
+2310.00873,references,2019,Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift,https://arxiv.org/abs/1906.02530
+2310.00873,references,2019,Implicit Regularization in Deep Matrix Factorization,https://arxiv.org/abs/1905.13655
+2310.00873,references,2019,Learning Robust Global Representations by Penalizing Local Predictive Power,https://arxiv.org/abs/1905.13549
+2310.00873,references,2019,Benchmarking Neural Network Robustness to Common Corruptions and Perturbations,https://arxiv.org/abs/1903.12261
+2310.00873,references,2019,Do ImageNet Classifiers Generalize to ImageNet?,https://arxiv.org/abs/1902.10811
+2310.00873,references,2019,On the Calibration of Multiclass Classification with Rejection,https://arxiv.org/abs/1901.10655
+2310.00873,references,2018,Why ReLU Networks Yield High-Confidence Predictions Far Away From the Training Data and How to Mitigate the Problem,https://arxiv.org/abs/1812.05720
+2310.00873,references,2018,Deep Anomaly Detection with Outlier Exposure,https://arxiv.org/abs/1812.04606
+2310.00873,references,2018,Do Deep Generative Models Know What They Don't Know?,https://arxiv.org/abs/1810.09136
+2310.00873,references,2018,Algorithmic Regularization in Learning Deep Homogeneous Models: Layers are Automatically Balanced,https://arxiv.org/abs/1806.00900
+2310.00873,references,2017,The Implicit Bias of Gradient Descent on Separable Data,https://arxiv.org/abs/1710.10345
+2310.00873,references,2017,Spectrally-normalized margin bounds for neural networks,https://arxiv.org/abs/1706.08498
+2310.00873,references,2017,On Calibration of Modern Neural Networks,https://arxiv.org/abs/1706.04599
+2310.00873,references,2017,Selective Classification for Deep Neural Networks,https://arxiv.org/abs/1705.08500
+2310.00873,references,2017,Age Progression/Regression by Conditional Adversarial Autoencoder,https://arxiv.org/abs/1702.08423
+2310.00873,references,2016,Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles,https://arxiv.org/abs/1612.01474
+2310.00873,references,2016,Learning with Rejection,https://doi.org/10.1007/978-3-319-46379-7_5
+2310.00873,references,2016,A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks,https://arxiv.org/abs/1610.02136
+2310.00873,references,2015,Deep Residual Learning for Image Recognition,https://arxiv.org/abs/1512.03385
+2310.00873,references,2015,The Limitations of Deep Learning in Adversarial Settings,https://arxiv.org/abs/1511.07528
+2310.00873,references,2015,Path-SGD: Path-Normalized Optimization in Deep Neural Networks,https://arxiv.org/abs/1506.02617
+2310.00873,references,2015,Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning,https://arxiv.org/abs/1506.02142
+2310.00873,references,2014,Explaining and Harnessing Adversarial Examples,https://arxiv.org/abs/1412.6572
+2310.00873,references,2014,Deep neural networks are easily fooled: High confidence predictions for unrecognizable images,https://arxiv.org/abs/1412.1897
+2310.00873,references,2014,Very Deep Convolutional Networks for Large-Scale Image Recognition,https://arxiv.org/abs/1409.1556
+2310.00873,references,2013,Intriguing properties of neural networks,https://arxiv.org/abs/1312.6199
+2310.00873,references,2011,Unbiased look at dataset bias,https://doi.org/10.1109/CVPR.2011.5995347
+2310.00873,references,2009,ImageNet: A large-scale hierarchical image database,https://doi.org/10.1109/CVPR.2009.5206848
+2310.00873,references,2009,Covariate Shift by Kernel Mean Matching,https://doi.org/10.7551/MITPRESS/9780262170055.003.0008
+2310.00873,references,2007,Covariate Shift Adaptation by Importance Weighted Cross Validation,https://doi.org/10.5555/1314498.1390324
+2310.00873,references,2006,Analysis of Representations for Domain Adaptation,https://doi.org/10.7551/mitpress/7503.003.0022
+2310.00873,references,2023,Don't forget the nullspace! Nullspace occupancy as a mechanism for out of distribution failure,https://www.semanticscholar.org/paper/713a9d2fe1ce824a841df2ed5d0b090b5def27e9
+2310.00873,references,2023,SGD and Weight Decay Provably Induce a Low-Rank Bias in Deep Neural Networks,https://www.semanticscholar.org/paper/bc26c15fe0da231d9e0774c0e75a5be7276be985
+2310.00873,references,2019,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,https://arxiv.org/abs/1810.04805
+2310.00873,references,2009,Learning Multiple Layers of Features from Tiny Images,https://www.semanticscholar.org/paper/5d90f06bb70a0a3dced62413346235c02b1aa086
+2310.00873,references,,converged,https://scholar.google.com/scholar?q=converged
+2401.17992,references,2023,Regularization of polynomial networks for image recognition,https://arxiv.org/abs/2303.13896
+2401.17992,references,2023,Polynomial Neural Fields for Subband Decomposition and Manipulation,https://arxiv.org/abs/2302.04862
+2401.17992,references,2022,BiMLP: Compact Binary Architectures for Vision Multi-Layer Perceptrons,https://arxiv.org/abs/2212.14158
+2401.17992,references,2022,Interpretable Polynomial Neural Ordinary Differential Equations,https://arxiv.org/abs/2208.05072
+2401.17992,references,2022,Scalable Interpretability via Polynomials,https://arxiv.org/abs/2205.14108
+2401.17992,references,2022,Patches Are All You Need?,https://arxiv.org/abs/2201.09792
+2401.17992,references,2022,A Survey: Image Classification Models Based on Convolutional Neural Networks,https://doi.org/10.1109/ICCRD54409.2022.9730565
+2401.17992,references,2021,DyTox: Transformers for Continual Learning with DYnamic TOken eXpansion,https://arxiv.org/abs/2111.11326
+2401.17992,references,2021,Hire-MLP: Vision MLP via Hierarchical Rearrangement,https://arxiv.org/abs/2108.13341
+2401.17992,references,2021,S2-MLPv2: Improved Spatial-Shift MLP Architecture for Vision,https://arxiv.org/abs/2108.01072
+2401.17992,references,2021,CycleMLP: A MLP-like Architecture for Dense Prediction,https://arxiv.org/abs/2107.10224
+2401.17992,references,2021,Poly-NL: Linear Complexity Non-local Layers with Polynomials,https://arxiv.org/abs/2107.02859
+2401.17992,references,2021,Vision Permutator: A Permutable MLP-Like Architecture for Visual Recognition,https://arxiv.org/abs/2106.12368
+2401.17992,references,2021,S2-MLP: Spatial-Shift MLP Architecture for Vision,https://arxiv.org/abs/2106.07477
+2401.17992,references,2021,SegFormer: Simple and Efficient Design for Semantic Segmentation with Transformers,https://arxiv.org/abs/2105.15203
+2401.17992,references,2021,Pay Attention to MLPs,https://arxiv.org/abs/2105.08050
+2401.17992,references,2021,Mitigating Demographic Bias in Facial Datasets with Style-Based Multi-attribute Transfer,https://doi.org/10.1007/s11263-021-01448-w
+2401.17992,references,2021,ResMLP: Feedforward Networks for Image Classification With Data-Efficient Training,https://arxiv.org/abs/2105.03404
+2401.17992,references,2021,Do You Even Need Attention? A Stack of Feed-Forward Layers Does Surprisingly Well on ImageNet,https://arxiv.org/abs/2105.02723
+2401.17992,references,2021,MLP-Mixer: An all-MLP Architecture for Vision,https://arxiv.org/abs/2105.01601
+2401.17992,references,2021,Augmenting Deep Classifiers with Polynomial Neural Networks,https://arxiv.org/abs/2104.07916
+2401.17992,references,2021,Conditional Generation Using Polynomial Expansions,https://arxiv.org/abs/2104.05077
+2401.17992,references,2021,Pyramid Vision Transformer: A Versatile Backbone for Dense Prediction without Convolutions,https://arxiv.org/abs/2102.12122
+2401.17992,references,2020,Training data-efficient image transformers & distillation through attention,https://arxiv.org/abs/2012.12877
+2401.17992,references,2020,MedMNIST Classification Decathlon: A Lightweight AutoML Benchmark for Medical Image Analysis,https://arxiv.org/abs/2010.14925
+2401.17992,references,2020,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,https://arxiv.org/abs/2010.11929
+2401.17992,references,2020,Multilinear Latent Conditioning for Generating Unseen Attribute Combinations,https://arxiv.org/abs/2009.04075
+2401.17992,references,2020,Disentangled Non-Local Neural Networks,https://arxiv.org/abs/2006.06668
+2401.17992,references,2020,P–nets: Deep Polynomial Neural Networks,https://arxiv.org/abs/2003.03828
+2401.17992,references,2019,CutMix: Regularization Strategy to Train Strong Classifiers With Localizable Features,https://arxiv.org/abs/1905.04899
+2401.17992,references,2019,Attention Augmented Convolutional Networks,https://arxiv.org/abs/1904.09925
+2401.17992,references,2019,Augmented Neural ODEs,https://arxiv.org/abs/1904.01681
+2401.17992,references,2019,Selective Kernel Networks,https://arxiv.org/abs/1903.06586
+2401.17992,references,2018,A2-Nets: Double Attention Networks,https://arxiv.org/abs/1810.11579
+2401.17992,references,2018,Benchmarking Neural Network Robustness to Common Corruptions and Surface Variations,https://arxiv.org/abs/1807.01697
+2401.17992,references,2018,Neural Ordinary Differential Equations,https://arxiv.org/abs/1806.07366
+2401.17992,references,2018,AutoAugment: Learning Augmentation Policies from Data,https://arxiv.org/abs/1805.09501
+2401.17992,references,2017,Non-local Neural Networks,https://arxiv.org/abs/1711.07971
+2401.17992,references,2017,Decoupled Weight Decay Regularization,https://www.semanticscholar.org/paper/d07284a6811f1b2745d91bdb06b040b57f226882
+2401.17992,references,2017,mixup: Beyond Empirical Risk Minimization,https://arxiv.org/abs/1710.09412
+2401.17992,references,2017,Squeeze-and-Excitation Networks,https://arxiv.org/abs/1709.01507
+2401.17992,references,2017,Attention is All you Need,https://arxiv.org/abs/1706.03762
+2401.17992,references,2016,Feature Pyramid Networks for Object Detection,https://arxiv.org/abs/1612.03144
+2401.17992,references,2016,Layer Normalization,https://arxiv.org/abs/1607.06450
+2401.17992,references,2015,Deep Residual Learning for Image Recognition,https://arxiv.org/abs/1512.03385
+2401.17992,references,2015,Rethinking the Inception Architecture for Computer Vision,https://arxiv.org/abs/1512.00567
+2401.17992,references,2015,Intelligible Models for HealthCare: Predicting Pneumonia Risk and Hospital 30-day Readmission,https://doi.org/10.1145/2783258.2788613
+2401.17992,references,2015,U-Net: Convolutional Networks for Biomedical Image Segmentation,https://arxiv.org/abs/1505.04597
+2401.17992,references,2015,Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification,https://arxiv.org/abs/1502.01852
+2401.17992,references,2014,Fully convolutional networks for semantic segmentation,https://arxiv.org/abs/1605.06211
+2401.17992,references,2014,Very Deep Convolutional Networks for Large-Scale Image Recognition,https://arxiv.org/abs/1409.1556
+2401.17992,references,2014,A survey of image classification methods and techniques,https://doi.org/10.1109/ICCICCT.2014.6993023
+2401.17992,references,2014,(Leveled) Fully Homomorphic Encryption without Bootstrapping,https://doi.org/10.1145/2633600
+2401.17992,references,2010,Deep learning via Hessian-free optimization,https://www.semanticscholar.org/paper/4c46347fbc272b21468efe3d9af34b4b2bad6684
+2401.17992,references,2010,Understanding the difficulty of training deep feedforward neural networks,https://www.semanticscholar.org/paper/ea9d2a2b4ce11aaf85136840c65f3bc9c03ab649
+2401.17992,references,2009,Tensor Decompositions and Applications,https://doi.org/10.1137/07070111X
+2401.17992,references,2008,Automated Flower Classification over a Large Number of Classes,https://doi.org/10.1109/ICVGIP.2008.47
+2401.17992,references,2003,A Sigma-Pi-Sigma Neural Network (SPSNN),https://doi.org/10.1023/A:1022967523886
+2401.17992,references,1991,The pi-sigma network: an efficient higher-order neural network for pattern classification and function approximation,https://doi.org/10.1109/IJCNN.1991.155142
+2401.17992,references,2021,Dynamically expandable representation for class incremental learning,https://scholar.google.com/scholar?q=Dynamically+expandable+representation+for+class+incremental+learning
+2401.17992,references,2015,Tiny ImageNet Visual Recognition Challenge,https://www.semanticscholar.org/paper/384ce792cf2b2afbe001f2168bfe7d5e7804c736
+2401.17992,references,2012,Efficient BackProp,https://doi.org/10.1007/978-3-642-35289-8_3
+2401.17992,references,2011,Reading Digits in Natural Images with Unsupervised Feature Learning,https://www.semanticscholar.org/paper/02227c94dd41fe0b439e050d377b0beb5d427cda
+2401.17992,references,2009,Learning Multiple Layers of Features from Tiny Images,https://www.semanticscholar.org/paper/5d90f06bb70a0a3dced62413346235c02b1aa086
+2401.17992,references,1970,Polynomial Theory of Complex Systems,https://www.semanticscholar.org/paper/b7efb6b6f7e9ffa017e970a098665f76d4dfeca2
+2405.19201,references,2024,Exploring Diffusion Time-steps for Unsupervised Representation Learning,https://arxiv.org/abs/2401.11430
+2405.19201,references,2023,Generalization in diffusion models arises from geometry-adaptive harmonic representation,https://arxiv.org/abs/2310.02557
+2405.19201,references,2023,Interpolating between Images with Diffusion Models,https://arxiv.org/abs/2307.12560
+2405.19201,references,2023,A Call to Reflect on Evaluation Practices for Age Estimation: Comparative Analysis of the State-of-the-Art and a Unified Benchmark,https://arxiv.org/abs/2307.04570
+2405.19201,references,2023,Unsupervised 3D out-of-distribution detection with latent diffusion models,https://arxiv.org/abs/2307.03777
+2405.19201,references,2023,Scaling up GANs for Text-to-Image Synthesis,https://arxiv.org/abs/2303.05511
+2405.19201,references,2022,Denoising diffusion models for out-of-distribution detection,https://arxiv.org/abs/2211.07740
+2405.19201,references,2022,Leveraging Off-the-shelf Diffusion Model for Multi-attribute Fashion Image Manipulation,https://arxiv.org/abs/2210.05872
+2405.19201,references,2022,Understanding Diffusion Models: A Unified Perspective,https://arxiv.org/abs/2208.11970
+2405.19201,references,2022,Adaptive Diffusion Priors for Accelerated MRI Reconstruction,https://arxiv.org/abs/2207.05876
+2405.19201,references,2022,Compositional Visual Generation with Composable Diffusion Models,https://arxiv.org/abs/2206.01714
+2405.19201,references,2022,Agree to Disagree: Diversity through Disagreement for Better Transferability,https://arxiv.org/abs/2202.04414
+2405.19201,references,2021,Learning to Compose Visual Relations,https://arxiv.org/abs/2111.09297
+2405.19201,references,2021,Unsupervised Learning of Compositional Energy Concepts,https://arxiv.org/abs/2111.03042
+2405.19201,references,2021,Outlier.,https://doi.org/10.1093/ije/dyab215
+2405.19201,references,2021,Diffusion Models Beat GANs on Image Synthesis,https://arxiv.org/abs/2105.05233
+2405.19201,references,2021,EfficientNetV2: Smaller Models and Faster Training,https://arxiv.org/abs/2104.00298
+2405.19201,references,2021,Learning Transferable Visual Models From Natural Language Supervision,https://arxiv.org/abs/2103.00020
+2405.19201,references,2021,Improved Denoising Diffusion Probabilistic Models,https://arxiv.org/abs/2102.09672
+2405.19201,references,2021,GAN-Control: Explicitly Controllable GANs,https://arxiv.org/abs/2101.02477
+2405.19201,references,2020,Improving the Fairness of Deep Generative Models without Retraining,https://arxiv.org/abs/2012.04842
+2405.19201,references,2020,Improved Contrastive Divergence Training of Energy Based Models,https://arxiv.org/abs/2012.01316
+2405.19201,references,2020,Score-Based Generative Modeling through Stochastic Differential Equations,https://arxiv.org/abs/2011.13456
+2405.19201,references,2020,Multilinear Latent Conditioning for Generating Unseen Attribute Combinations,https://arxiv.org/abs/2009.04075
+2405.19201,references,2020,Denoising Diffusion Probabilistic Models,https://arxiv.org/abs/2006.11239
+2405.19201,references,2020,Improved Techniques for Training Score-Based Generative Models,https://arxiv.org/abs/2006.09011
+2405.19201,references,2020,Deep Structural Causal Models for Tractable Counterfactual Inference,https://arxiv.org/abs/2006.06485
+2405.19201,references,2020,The Pitfalls of Simplicity Bias in Neural Networks,https://arxiv.org/abs/2006.07710
+2405.19201,references,2020,Compositional Visual Generation and Inference with Energy Based Models,https://arxiv.org/abs/2004.06030
+2405.19201,references,2020,GANSpace: Discovering Interpretable GAN Controls,https://arxiv.org/abs/2004.02546
+2405.19201,references,2020,A theory of independent mechanisms for extrapolation in generative models,https://arxiv.org/abs/2004.00184
+2405.19201,references,2019,Generative Modeling by Estimating Gradients of the Data Distribution,https://arxiv.org/abs/1907.05600
+2405.19201,references,2019,Do ImageNet Classifiers Generalize to ImageNet?,https://arxiv.org/abs/1902.10811
+2405.19201,references,2018,A Style-Based Generator Architecture for Generative Adversarial Networks,https://arxiv.org/abs/1812.04948
+2405.19201,references,2018,Bias and Generalization in Deep Generative Models: An Empirical Study,https://arxiv.org/abs/1811.03259
+2405.19201,references,2018,Excessive Invariance Causes Adversarial Vulnerability,https://arxiv.org/abs/1811.00401
+2405.19201,references,2018,Understanding and Improving Interpolation in Autoencoders via an Adversarial Regularizer,https://arxiv.org/abs/1807.07543
+2405.19201,references,2018,Glow: Generative Flow with Invertible 1x1 Convolutions,https://arxiv.org/abs/1807.03039
+2405.19201,references,2018,Assessing Generative Models via Precision and Recall,https://arxiv.org/abs/1806.00035
+2405.19201,references,2018,Spectral Normalization for Generative Adversarial Networks,https://arxiv.org/abs/1802.05957
+2405.19201,references,2017,GANs Trained by a Two Time-Scale Update Rule Converge to a Nash Equilibrium,https://arxiv.org/abs/1706.08500
+2405.19201,references,2017,On Calibration of Modern Neural Networks,https://arxiv.org/abs/1706.04599
+2405.19201,references,2016,CLEVR: A Diagnostic Dataset for Compositional Language and Elementary Visual Reasoning,https://arxiv.org/abs/1612.06890
+2405.19201,references,2016,Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles,https://arxiv.org/abs/1612.01474
+2405.19201,references,2016,Deep Feature Interpolation for Image Content Changes,https://arxiv.org/abs/1611.05507
+2405.19201,references,2016,beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework,https://www.semanticscholar.org/paper/a90226c41b79f8b06007609f39f82757073641e2
+2405.19201,references,2016,Conditional Image Generation with PixelCNN Decoders,https://arxiv.org/abs/1606.05328
+2405.19201,references,2016,A Theory of Generative ConvNet,https://arxiv.org/abs/1602.03264
+2405.19201,references,2015,Rethinking the Inception Architecture for Computer Vision,https://arxiv.org/abs/1512.00567
+2405.19201,references,2015,Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks,https://arxiv.org/abs/1511.06434
+2405.19201,references,2015,Deep Unsupervised Learning using Nonequilibrium Thermodynamics,https://arxiv.org/abs/1503.03585
+2405.19201,references,2014,Deep Learning Face Attributes in the Wild,https://arxiv.org/abs/1411.7766
+2405.19201,references,2011,A Connection Between Score Matching and Denoising Autoencoders,https://doi.org/10.1162/NECO_a_00142
+2405.19201,references,2011,Bayesian Learning via Stochastic Gradient Langevin Dynamics,https://www.semanticscholar.org/paper/aeed631d6a84100b5e9a021ec1914095c66de415
+2405.19201,references,2011,Learning Deep Energy Models,https://www.semanticscholar.org/paper/b68c34c55925a75804f97491b745de66b1ffc4be
+2405.19201,references,2005,Estimation of Non-Normalized Statistical Models by Score Matching,https://www.semanticscholar.org/paper/9966e890f2eedb4577e11b9d5a66380a4d9341fe
+2405.19201,references,1994,The Principle of Semantic Compositionality,https://doi.org/10.1007/BF00763644
+2405.19201,references,1956,Semiorders and a Theory of Utility Discrimination,https://doi.org/10.2307/1905751
+2405.19201,references,2021,Towards Fairness in AI: Addressing Bias in Data Using GANs,https://doi.org/10.1007/978-3-030-90963-5_39
+2405.19201,references,2019,Implicit Generation and Modeling with Energy Based Models,https://www.semanticscholar.org/paper/9d2714b20d3bca952403be13b1c69b86004f91dc
+2405.19201,references,2018,Implicit Generation and Generalization with Energy Based Models,https://www.semanticscholar.org/paper/a0d540e15e4377e20e8490758eace078e92a6a1b
+2405.19201,references,2017,A method for stochastic optimization,https://scholar.google.com/scholar?q=A+method+for+stochastic+optimization
+2405.19201,references,2016,Infogan,https://scholar.google.com/scholar?q=Infogan
+2405.19201,references,2015,Going beyond Compositions,https://scholar.google.com/scholar?q=Going+beyond+Compositions
+2405.19201,references,1983,Semantic vs. syntactic categories,https://doi.org/10.1007/BF00627484
+2405.19201,references,1980,Philosophical and mathematical correspondence. (No Title),https://scholar.google.com/scholar?q=Philosophical+and+mathematical+correspondence.+%28No+Title%29
+2405.19201,references,,The Chernoff,https://scholar.google.com/scholar?q=The+Chernoff
+2405.19201,references,,Generative AI Has a Visual Plagiarism Problem,https://scholar.google.com/scholar?q=Generative+AI+Has+a+Visual+Plagiarism+Problem
+2405.19201,references,,"Multivariate normal distribution: Kullback-leibler divergence, 05 2020",https://scholar.google.com/scholar?q=Multivariate+normal+distribution%3A+Kullback-leibler+divergence%2C+05+2020
+2407.14430,references,2023,Test like you Train in Implicit Deep Learning,https://arxiv.org/abs/2305.15042
+2407.14430,references,2022,Path Independent Equilibrium Models Can Better Exploit Test-Time Computation,https://arxiv.org/abs/2211.09961
+2407.14430,references,2022,State-driven Implicit Modeling for Sparsity and Robustness in Neural Networks,https://arxiv.org/abs/2209.09389
+2407.14430,references,2022,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://arxiv.org/abs/2209.07736
+2407.14430,references,2022,On the principles of Parsimony and Self-consistency for the emergence of intelligence,https://arxiv.org/abs/2207.04630
+2407.14430,references,2022,Emergent Abilities of Large Language Models,https://arxiv.org/abs/2206.07682
+2407.14430,references,2021,On Training Implicit Models,https://arxiv.org/abs/2111.05177
+2407.14430,references,2021,Exploring Generalization Ability of Pretrained Language Models on Arithmetic and Logical Reasoning,https://arxiv.org/abs/2108.06743
+2407.14430,references,2021,Deep Learning Approach for Earthquake Parameters Classification in Earthquake Early Warning System,https://doi.org/10.1109/LGRS.2020.2998580
+2407.14430,references,2021,Can You Learn an Algorithm? Generalizing from Easy to Hard Problems with Recurrent Networks,https://arxiv.org/abs/2106.04537
+2407.14430,references,2021,JFB: Jacobian-Free Backpropagation for Implicit Networks,https://arxiv.org/abs/2103.12803
+2407.14430,references,2021,Investigating the Limitations of Transformers with Simple Arithmetic Tasks,https://arxiv.org/abs/2102.13019
+2407.14430,references,2020,How Neural Networks Extrapolate: From Feedforward to Graph Neural Networks,https://arxiv.org/abs/2009.11848
+2407.14430,references,2020,Implicit Graph Neural Networks,https://arxiv.org/abs/2009.06211
+2407.14430,references,2020,Learning Differential Equations that are Easy to Solve,https://arxiv.org/abs/2007.04504
+2407.14430,references,2020,Learning Representations that Support Extrapolation,https://arxiv.org/abs/2007.05059
+2407.14430,references,2020,Multiscale Deep Equilibrium Models,https://arxiv.org/abs/2006.08656
+2407.14430,references,2020,EikoNet: Solving the Eikonal Equation With Deep Neural Networks,https://arxiv.org/abs/2004.00361
+2407.14430,references,2020,iNALU: Improved Neural Arithmetic Logic Unit,https://arxiv.org/abs/2003.07629
+2407.14430,references,2020,Universal Differential Equations for Scientific Machine Learning,https://arxiv.org/abs/2001.04385
+2407.14430,references,2019,Deep Equilibrium Models,https://arxiv.org/abs/1909.01377
+2407.14430,references,2019,Implicit Deep Learning,https://arxiv.org/abs/1908.06315
+2407.14430,references,2018,Cybernetics,https://doi.org/10.1201/9781482277180-1
+2407.14430,references,2018,Neural Arithmetic Logic Units,https://arxiv.org/abs/1808.00508
+2407.14430,references,2018,Neural Ordinary Differential Equations,https://arxiv.org/abs/1806.07366
+2407.14430,references,2017,Attention is All you Need,https://arxiv.org/abs/1706.03762
+2407.14430,references,2016,Hybrid computing using a neural network with dynamic external memory,https://doi.org/10.1038/nature20101
+2407.14430,references,2016,Identity Mappings in Deep Residual Networks,https://arxiv.org/abs/1603.05027
+2407.14430,references,2015,Neural GPUs Learn Algorithms,https://arxiv.org/abs/1511.08228
+2407.14430,references,2014,Neural Turing Machines,https://arxiv.org/abs/1410.5401
+2407.14430,references,1996,LSTM can Solve Hard Long Time Lag Problems,https://www.semanticscholar.org/paper/b158a006bebb619e2ea7bf0a22c27d45c5d19004
+2407.14430,references,1995,Constraints on seismic velocities in the Earth from traveltimes,https://doi.org/10.1111/J.1365-246X.1995.TB03540.X
+2407.14430,references,2023,Deep learning and masksembles for sparse network earth-quake location and uncertainty estimation,https://scholar.google.com/scholar?q=Deep+learning+and+masksembles+for+sparse+network+earth-quake+location+and+uncertainty+estimation
+2407.14430,references,2022,What is my math trans-former doing? –,https://scholar.google.com/scholar?q=What+is+my+math+trans-former+doing%3F+%E2%80%93
+2407.14430,references,2021,Out-of-Distribution Generalization with Deep Equilibrium Models,https://www.semanticscholar.org/paper/d97d198470e7438a61e3e2bc5fc9b9cb0bfaa65d
+2407.14430,references,,Hypoinverse earthquake location,https://scholar.google.com/scholar?q=Hypoinverse+earthquake+location
+2504.13112,references,2026,MLAE: Masked LoRA Experts for Parameter-Efficient Fine-Tuning,https://doi.org/10.1109/TIP.2026.3712351
+2504.13112,references,2024,Gated Delta Networks: Improving Mamba2 with Delta Rule,https://arxiv.org/abs/2412.06464
+2504.13112,references,2024,Gated Slot Attention for Efficient Linear-Time Sequence Modeling,https://arxiv.org/abs/2409.07146
+2504.13112,references,2024,Parallelizing Linear Transformers with the Delta Rule over Sequence Length,https://arxiv.org/abs/2406.06484
+2504.13112,references,2024,Finding Lottery Tickets in Vision Models via Data-Driven Spectral Foresight Pruning,https://arxiv.org/abs/2406.01820
+2504.13112,references,2024,Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality,https://arxiv.org/abs/2405.21060
+2504.13112,references,2024,HGRN2: Gated Linear RNNs with State Expansion,https://arxiv.org/abs/2404.07904
+2504.13112,references,2024,Language-aware Visual Semantic Distillation for Video Question Answering,https://arxiv.org/abs/2404.00973
+2504.13112,references,2024,Rewrite the Stars,https://arxiv.org/abs/2403.19967
+2504.13112,references,2024,LayoutFlow: Flow Matching for Layout Generation,https://arxiv.org/abs/2403.18187
+2504.13112,references,2024,Vision-RWKV: Efficient and Scalable Visual Perception with RWKV-Like Architectures,https://arxiv.org/abs/2403.02308
+2504.13112,references,2023,Gated Linear Attention Transformers with Hardware-Efficient Training,https://arxiv.org/abs/2312.06635
+2504.13112,references,2023,Mamba: Linear-Time Sequence Modeling with Selective State Spaces,https://arxiv.org/abs/2312.00752
+2504.13112,references,2023,Monarch Mixer: A Simple Sub-Quadratic GEMM-Based Architecture,https://arxiv.org/abs/2310.12109
+2504.13112,references,2023,RMT: Retentive Networks Meet Vision Transformers,https://arxiv.org/abs/2309.11523
+2504.13112,references,2023,Dense Text-to-Image Generation with Attention Modulation,https://arxiv.org/abs/2308.12964
+2504.13112,references,2023,Llama 2: Open Foundation and Fine-Tuned Chat Models,https://arxiv.org/abs/2307.09288
+2504.13112,references,2023,Retentive Network: A Successor to Transformer for Large Language Models,https://arxiv.org/abs/2307.08621
+2504.13112,references,2023,Video-FocalNets: Spatio-Temporal Focal Modulation for Video Action Recognition,https://arxiv.org/abs/2307.06947
+2504.13112,references,2023,Regularization of polynomial networks for image recognition,https://arxiv.org/abs/2303.13896
+2504.13112,references,2023,MultiDiffusion: Fusing Diffusion Paths for Controlled Image Generation,https://arxiv.org/abs/2302.08113
+2504.13112,references,2022,DASFNet: Dense-Attention-Similarity-Fusion Network for scene classification of dual-modal remote-sensing images,https://doi.org/10.1016/j.jag.2022.103087
+2504.13112,references,2022,Point Transformer V2: Grouped Vector Attention and Partition-based Pooling,https://arxiv.org/abs/2210.05666
+2504.13112,references,2022,TFUN: Trilinear Fusion Network for Ternary Image-Text Retrieval,https://doi.org/10.1016/j.inffus.2022.10.013
+2504.13112,references,2022,Knowledge graph embedding by relational rotation and complex convolution for link prediction,https://doi.org/10.1016/j.eswa.2022.119122
+2504.13112,references,2022,Mega: Moving Average Equipped Gated Attention,https://arxiv.org/abs/2209.10655
+2504.13112,references,2022,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://arxiv.org/abs/2209.07736
+2504.13112,references,2022,Generalization Properties of NAS under Activation and Skip Connection Search,https://arxiv.org/abs/2209.07238
+2504.13112,references,2022,Sound and Complete Verification of Polynomial Networks,https://arxiv.org/abs/2209.07235
+2504.13112,references,2022,On The Computational Complexity of Self-Attention,https://arxiv.org/abs/2209.04881
+2504.13112,references,2022,Path-Wise Attention Memory Network for Visual Question Answering,https://doi.org/10.3390/math10183244
+2504.13112,references,2022,ONavi: Data-driven based Multi-sensor Fusion Positioning System in Indoor Environments,https://doi.org/10.1109/IPIN54987.2022.9918137
+2504.13112,references,2022,SBDF-Net: A versatile dual-branch fusion network for medical image segmentation,https://doi.org/10.1016/j.bspc.2022.103928
+2504.13112,references,2022,GSWIN: Gated MLP Vision Model with Hierarchical Structure of Shifted Window,https://arxiv.org/abs/2208.11718
+2504.13112,references,2022,FurryGAN: High Quality Foreground-aware Image Synthesis,https://arxiv.org/abs/2208.10422
+2504.13112,references,2022,A Bi-level representation learning model for medical visual question answering,https://doi.org/10.1016/j.jbi.2022.104183
+2504.13112,references,2022,AMAM: An Attention-based Multimodal Alignment Model for Medical Visual Question Answering,https://doi.org/10.1016/j.knosys.2022.109763
+2504.13112,references,2022,Hadamard Product Perceptron Attention for Image Captioning,https://doi.org/10.1007/s11063-022-10980-w
+2504.13112,references,2022,Dynamic Depth-Aware Network for Endoscopy Super-Resolution,https://doi.org/10.1109/JBHI.2022.3188878
+2504.13112,references,2022,Branchformer: Parallel MLP-Attention Architectures to Capture Local and Global Context for Speech Recognition and Understanding,https://arxiv.org/abs/2207.02971
+2504.13112,references,2022,Anomaly Matters: An Anomaly-Oriented Model for Medical Visual Question Answering,https://doi.org/10.1109/TMI.2022.3185113
+2504.13112,references,2022,Adversarial Audio Synthesis with Complex-valued Polynomial Networks,https://arxiv.org/abs/2206.06811
+2504.13112,references,2022,CEFusion: Multi-Modal medical image fusion via cross encoder,https://doi.org/10.1049/ipr2.12549
+2504.13112,references,2022,DisPFL: Towards Communication-Efficient Personalized Federated Learning via Decentralized Sparse Training,https://arxiv.org/abs/2206.00187
+2504.13112,references,2022,Medical visual question answering based on question-type reasoning and semantic space constraint,https://doi.org/10.1016/j.artmed.2022.102346
+2504.13112,references,2022,Text-to-Image Synthesis based on Object-Guided Joint-Decoding Transformer,https://doi.org/10.1109/CVPR52688.2022.01758
+2504.13112,references,2022,Residual Multiplicative Filter Networks for Multiscale Reconstruction,https://arxiv.org/abs/2206.00746
+2504.13112,references,2022,SwinBTS: A Method for 3D Multimodal Brain Tumor Segmentation Using Swin Transformer,https://doi.org/10.3390/brainsci12060797
+2504.13112,references,2022,Maintaining Reasoning Consistency in Compositional Visual Question Answering,https://doi.org/10.1109/CVPR52688.2022.00504
+2504.13112,references,2022,Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning,https://arxiv.org/abs/2205.05638
+2504.13112,references,2022,Multimodal high-order relational network for vision-and-language tasks,https://doi.org/10.1016/j.neucom.2022.03.071
+2504.13112,references,2022,Semantic-shape Adaptive Feature Modulation for Semantic Image Synthesis,https://arxiv.org/abs/2203.16898
+2504.13112,references,2022,Focal Modulation Networks,https://arxiv.org/abs/2203.11926
+2504.13112,references,2022,Space Squeeze Reasoning and Low-Rank Bilinear Feature Fusion for Surgical Image Segmentation,https://doi.org/10.1109/JBHI.2022.3154925
+2504.13112,references,2022,The Spectral Bias of Polynomial Neural Networks,https://arxiv.org/abs/2202.13473
+2504.13112,references,2022,Transformer Quality in Linear Time,https://arxiv.org/abs/2202.10447
+2504.13112,references,2022,Controlling the Complexity and Lipschitz Constant improves polynomial nets,https://arxiv.org/abs/2202.05068
+2504.13112,references,2022,FEAT: Face Editing with Attention,https://arxiv.org/abs/2202.02713
+2504.13112,references,2022,A Multi-modal Fusion Framework Based on Multi-task Correlation Learning for Cancer Prognosis Prediction,https://arxiv.org/abs/2201.10353
+2504.13112,references,2022,FLUID: Few-Shot Self-Supervised Image Deraining,https://doi.org/10.1109/WACV51458.2022.00049
+2504.13112,references,2021,Bacon: Band-limited Coordinate Networks for Multiscale Scene Representation,https://arxiv.org/abs/2112.04645
+2504.13112,references,2021,PRRL: Path Rotation based Knowledge Graph Representation Learning method,https://doi.org/10.1145/3492324.3494162
+2504.13112,references,2021,SurgiNet: Pyramid Attention Aggregation and Class-wise Self-Distillation for Surgical Instrument Segmentation,https://doi.org/10.1016/j.media.2021.102310
+2504.13112,references,2021,Layered Controllable Video Generation,https://arxiv.org/abs/2111.12747
+2504.13112,references,2021,Hyperspectral Anomaly Detection via Deep Plug-and-Play Denoising CNN Regularization,https://doi.org/10.1109/TGRS.2021.3049224
+2504.13112,references,2021,Visual Question Answering Based on Position Alignment,https://doi.org/10.1109/CISP-BMEI53629.2021.9624447
+2504.13112,references,2021,Poly-NL: Linear Complexity Non-local Layers With 3rd Order Polynomials,https://doi.org/10.1109/ICCV48922.2021.01035
+2504.13112,references,2021,Neural Image Compression via Attentional Multi-scale Back Projection and Frequency Decomposition,https://doi.org/10.1109/ICCV48922.2021.01441
+2504.13112,references,2021,Fast Video Moment Retrieval,https://doi.org/10.1109/iccv48922.2021.00155
+2504.13112,references,2021,Env-QA: A Video Question Answering Benchmark for Comprehensive Understanding of Dynamic Environments,https://doi.org/10.1109/iccv48922.2021.00170
+2504.13112,references,2021,Multimodal Medical Image Fusion Based on Multiple Latent Low-Rank Representation,https://doi.org/10.1155/2021/1544955
+2504.13112,references,2021,Primer: Searching for Efficient Transformers for Language Modeling,https://arxiv.org/abs/2109.08668
+2504.13112,references,2021,AFNet: Adaptive Fusion Network for Remote Sensing Image Semantic Segmentation,https://doi.org/10.1109/TGRS.2020.3034123
+2504.13112,references,2021,Region-Aware Image Captioning via Interaction Learning,https://doi.org/10.1109/tcsvt.2021.3107035
+2504.13112,references,2021,Auto-Parsing Network for Image Captioning and Visual Question Answering,https://arxiv.org/abs/2108.10568
+2504.13112,references,2021,A Gather-to-Guide Network for Remote Sensing Semantic Segmentation of RGB and Auxiliary Image,https://doi.org/10.1109/TGRS.2021.3103517
+2504.13112,references,2021,On the Opportunities and Risks of Foundation Models,https://arxiv.org/abs/2108.07258
+2504.13112,references,2021,FedPara: Low-rank Hadamard Product for Communication-Efficient Federated Learning,https://arxiv.org/abs/2108.06098
+2504.13112,references,2021,Bi-level Feature Alignment for Versatile Image Translation and Manipulation,https://arxiv.org/abs/2107.03021
+2504.13112,references,2021,R-Drop: Regularized Dropout for Neural Networks,https://arxiv.org/abs/2106.14448
+2504.13112,references,2021,3D human tongue reconstruction from single “in-the-wild” images,https://arxiv.org/abs/2106.12302
+2504.13112,references,2021,An Attention Free Transformer,https://arxiv.org/abs/2105.14103
+2504.13112,references,2021,BackEISNN: A Deep Spiking Neural Network with Adaptive Self-Feedback and Balanced Excitatory-Inhibitory Neurons,https://arxiv.org/abs/2105.13004
+2504.13112,references,2021,Pay Attention to MLPs,https://arxiv.org/abs/2105.08050
+2504.13112,references,2021,Effective Sparsification of Neural Networks with Global Sparsity Constraint,https://arxiv.org/abs/2105.01571
+2504.13112,references,2021,Tensor Methods in Computer Vision and Deep Learning,https://arxiv.org/abs/2107.03436
+2504.13112,references,2021,RelTransformer: A Transformer-Based Long-Tail Visual Relationship Recognition,https://arxiv.org/abs/2104.11934
+2504.13112,references,2021,Variational Relational Point Completion Network,https://arxiv.org/abs/2104.10154
+2504.13112,references,2021,Augmenting Deep Classifiers with Polynomial Neural Networks,https://arxiv.org/abs/2104.07916
+2504.13112,references,2021,Conditional Generation Using Polynomial Expansions,https://arxiv.org/abs/2104.05077
+2504.13112,references,2021,Text to Image Generation with Semantic-Spatial Aware GAN,https://arxiv.org/abs/2104.00567
+2504.13112,references,2021,One-Class Learned Encoder-Decoder Network with Adversarial Context Masking for Novelty Detection,https://arxiv.org/abs/2103.14953
+2504.13112,references,2021,Beta-CROWN: Efficient Bound Propagation with Per-neuron Split Constraints for Neural Network Robustness Verification,https://arxiv.org/abs/2103.06624
+2504.13112,references,2021,Class-Guided Feature Decoupling Network for Airborne Image Segmentation,https://doi.org/10.1109/TGRS.2020.3006872
+2504.13112,references,2021,Saliency-Guided Nonsubsampled Shearlet Transform for Multisource Remote Sensing Image Fusion,https://doi.org/10.3390/s21051756
+2504.13112,references,2021,LADMM-Net: An Unrolled Deep Network For Spectral Image Fusion From Compressive Data,https://arxiv.org/abs/2103.00940
+2504.13112,references,2021,MaskNet: Introducing Feature-Wise Multiplication to CTR Ranking Models by Instance-Guided Mask,https://arxiv.org/abs/2102.07619
+2504.13112,references,2021,Cross-Modal Contrastive Learning for Text-to-Image Generation,https://arxiv.org/abs/2101.04702
+2504.13112,references,2021,DORi: Discovering Object Relationships for Moment Localization of a Natural Language Query in a Video,https://doi.org/10.1109/WACV48630.2021.00112
+2504.13112,references,2020,A Survey on Vision Transformer,https://arxiv.org/abs/2012.12556
+2504.13112,references,2020,FcaNet: Frequency Channel Attention Networks,https://arxiv.org/abs/2012.11879
+2504.13112,references,2020,Tight Bounds on the Smallest Eigenvalue of the Neural Tangent Kernel for Deep ReLU Networks,https://arxiv.org/abs/2012.11654
+2504.13112,references,2020,Three Ways to Improve Semantic Segmentation with Self-Supervised Depth Estimation,https://arxiv.org/abs/2012.10782
+2504.13112,references,2020,Interpretable Visual Reasoning via Induced Symbolic Space,https://arxiv.org/abs/2011.11603
+2504.13112,references,2020,Detecting Human-Object Interaction with Mixed Supervision,https://arxiv.org/abs/2011.04971
+2504.13112,references,2020,Learning the Best Pooling Strategy for Visual Semantic Embedding,https://arxiv.org/abs/2011.04305
+2504.13112,references,2020,Hyperrealistic Image Inpainting with Hypergraphs,https://arxiv.org/abs/2011.02904
+2504.13112,references,2020,COOT: Cooperative Hierarchical Transformer for Video-Text Representation Learning,https://arxiv.org/abs/2011.00597
+2504.13112,references,2020,Language and Visual Entity Relationship Graph for Agent Navigation,https://arxiv.org/abs/2010.09304
+2504.13112,references,2020,Medical Visual Question Answering via Conditional Reasoning,https://doi.org/10.1145/3394171.3413761
+2504.13112,references,2020,Ultrasound And Magnetic Resonance Image Fusion Using A Patch-Wise Polynomial Model,https://doi.org/10.1109/ICIP40778.2020.9191013
+2504.13112,references,2020,Linguistic Structure Guided Context Modeling for Referring Image Segmentation,https://arxiv.org/abs/2010.00515
+2504.13112,references,2020,How Neural Networks Extrapolate: From Feedforward to Graph Neural Networks,https://arxiv.org/abs/2009.11848
+2504.13112,references,2020,Visual Grounding Via Accumulated Attention,https://doi.org/10.1109/TPAMI.2020.3023438
+2504.13112,references,2020,R-MNet: A Perceptual Adversarial Network for Image Inpainting,https://arxiv.org/abs/2008.04621
+2504.13112,references,2020,Text as Neural Operator:Image Manipulation by Text Instruction,https://arxiv.org/abs/2008.04556
+2504.13112,references,2020,Unsupervised Controllable Generation with Self-Training,https://arxiv.org/abs/2007.09250
+2504.13112,references,2020,Multilinear Latent Conditioning for Generating Unseen Attribute Combinations,https://arxiv.org/abs/2009.04075
+2504.13112,references,2020,Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention,https://arxiv.org/abs/2006.16236
+2504.13112,references,2020,Deep Polynomial Neural Networks,https://arxiv.org/abs/2006.13026
+2504.13112,references,2020,Convolutional Generation of Textured 3D Meshes,https://arxiv.org/abs/2006.07660
+2504.13112,references,2020,Fully convolutional attention network for biomedical image segmentation,https://doi.org/10.1016/j.artmed.2020.101899
+2504.13112,references,2020,Learning User Representations for Open Vocabulary Image Hashtag Prediction,https://doi.org/10.1109/cvpr42600.2020.00979
+2504.13112,references,2020,Hypergraph Attention Networks for Multimodal Learning,https://doi.org/10.1109/cvpr42600.2020.01459
+2504.13112,references,2020,Image Search With Text Feedback by Visiolinguistic Attention Learning,https://doi.org/10.1109/CVPR42600.2020.00307
+2504.13112,references,2020,Contextual Residual Aggregation for Ultra High-Resolution Image Inpainting,https://arxiv.org/abs/2005.09704
+2504.13112,references,2020,Multiplicative Interactions and Where to Find Them,https://www.semanticscholar.org/paper/caa31faab39d34ecbb8100911640dfaec76f9ee9
+2504.13112,references,2020,Rank of a Hadamard product,https://doi.org/10.1016/j.laa.2020.01.005
+2504.13112,references,2020,Pyramid Attention Aggregation Network for Semantic Segmentation of Surgical Instruments,https://doi.org/10.1609/AAAI.V34I07.6850
+2504.13112,references,2020,Multi-Modal Graph Neural Network for Joint Reasoning on Vision and Scene Text,https://arxiv.org/abs/2003.13962
+2504.13112,references,2020,Edge Guided GANs with Semantic Preserving for Semantic Image Synthesis,https://doi.org/10.48550/arXiv.2003.13898
+2504.13112,references,2020,Deep Spatial Gradient and Temporal Depth Learning for Face Anti-Spoofing,https://arxiv.org/abs/2003.08061
+2504.13112,references,2020,Dropout: Explicit Forms and Capacity Control,https://arxiv.org/abs/2003.03397
+2504.13112,references,2020,Semi-Supervised StyleGAN for Disentanglement Learning,https://arxiv.org/abs/2003.03461
+2504.13112,references,2020,Fine-Grained Video-Text Retrieval With Hierarchical Graph Reasoning,https://arxiv.org/abs/2003.00392
+2504.13112,references,2020,Cross-Domain Few-Shot Classification via Learned Feature-Wise Transformation,https://arxiv.org/abs/2001.08735
+2504.13112,references,2020,In Defense of Grid Features for Visual Question Answering,https://arxiv.org/abs/2001.03615
+2504.13112,references,2020,Spectral Image Classification From Multi-Sensor Compressive Measurements,https://doi.org/10.1109/TGRS.2019.2938724
+2504.13112,references,2019,FaceShifter: Towards High Fidelity And Occlusion Aware Face Swapping,https://arxiv.org/abs/1912.13457
+2504.13112,references,2019,Local Class-Specific and Global Image-Level Generative Adversarial Networks for Semantic-Guided Scene Generation,https://arxiv.org/abs/1912.12215
+2504.13112,references,2019,Pathomic Fusion: An Integrated Framework for Fusing Histopathology and Genomic Features for Cancer Diagnosis and Prognosis,https://arxiv.org/abs/1912.08937
+2504.13112,references,2019,ManiGAN: Text-Guided Image Manipulation,https://arxiv.org/abs/1912.06203
+2504.13112,references,2019,12-in-1: Multi-Task Vision and Language Representation Learning,https://arxiv.org/abs/1912.02315
+2504.13112,references,2019,Triple attention network for sentimental visual question answering,https://doi.org/10.1016/j.cviu.2019.102829
+2504.13112,references,2019,Bilateral filter based total variation regularization for sparse hyperspectral image unmixing,https://doi.org/10.1016/J.INS.2019.07.063
+2504.13112,references,2019,SEAN: Image Synthesis With Semantic Region-Adaptive Normalization,https://arxiv.org/abs/1911.12861
+2504.13112,references,2019,Image2StyleGAN++: How to Edit the Embedded Images?,https://arxiv.org/abs/1911.11544
+2504.13112,references,2019,Learning Hierarchy-Aware Knowledge Graph Embeddings for Link Prediction,https://arxiv.org/abs/1911.09419
+2504.13112,references,2019,Learning to Predict Layout-to-image Conditional Convolutions for Semantic Image Synthesis,https://arxiv.org/abs/1910.06809
+2504.13112,references,2019,Towards Understanding the Spectral Bias of Deep Learning,https://arxiv.org/abs/1912.01198
+2504.13112,references,2019,Unified Vision-Language Pre-Training for Image Captioning and VQA,https://arxiv.org/abs/1909.11059
+2504.13112,references,2019,Generating Accurate Pseudo-labels in Semi-Supervised Learning and Avoiding Overconfident Predictions via Hermite Polynomial Activations,https://arxiv.org/abs/1909.05479
+2504.13112,references,2019,Image Inpainting With Learnable Bidirectional Attention Maps,https://arxiv.org/abs/1909.00968
+2504.13112,references,2019,Controllable Text-to-Image Generation,https://arxiv.org/abs/1909.07083
+2504.13112,references,2019,Onion-Peel Networks for Deep Video Completion,https://arxiv.org/abs/1908.08718
+2504.13112,references,2019,Mish: A Self Regularized Non-Monotonic Neural Activation Function,https://arxiv.org/abs/1908.08681
+2504.13112,references,2019,Image Synthesis From Reconfigurable Layout and Style,https://arxiv.org/abs/1908.07500
+2504.13112,references,2019,PolyGAN: High-Order Polynomial Generators,https://arxiv.org/abs/1908.06571
+2504.13112,references,2019,StructureFlow: Image Inpainting via Structure-Aware Appearance Flow,https://arxiv.org/abs/1908.03852
+2504.13112,references,2019,Multi-Modality Latent Interaction Network for Visual Question Answering,https://arxiv.org/abs/1908.04289
+2504.13112,references,2019,ViLBERT: Pretraining Task-Agnostic Visiolinguistic Representations for Vision-and-Language Tasks,https://arxiv.org/abs/1908.02265
+2504.13112,references,2019,MaskGAN: Towards Diverse and Interactive Facial Image Manipulation,https://arxiv.org/abs/1907.11922
+2504.13112,references,2019,Attention Based Spatial-Temporal Graph Convolutional Networks for Traffic Flow Forecasting,https://doi.org/10.1609/AAAI.V33I01.3301922
+2504.13112,references,2019,Hierarchical Gating Networks for Sequential Recommendation,https://arxiv.org/abs/1906.09217
+2504.13112,references,2019,A Review of Recurrent Neural Networks: LSTM Cells and Network Architectures,https://doi.org/10.1162/neco_a_01199
+2504.13112,references,2019,RUBi: Reducing Unimodal Biases in Visual Question Answering,https://arxiv.org/abs/1906.10169
+2504.13112,references,2019,Some Results on the Hadamard Product of Tensors,https://doi.org/10.1007/S41980-018-00193-0
+2504.13112,references,2019,Language-Conditioned Graph Networks for Relational Reasoning,https://arxiv.org/abs/1905.04405
+2504.13112,references,2019,Encrypted Speech Recognition Using Deep Polynomial Networks,https://arxiv.org/abs/1905.05605
+2504.13112,references,2019,Survey of Dropout Methods for Deep Neural Networks,https://arxiv.org/abs/1904.13310
+2504.13112,references,2019,Real Image Denoising With Feature Attention,https://arxiv.org/abs/1904.07396
+2504.13112,references,2019,DM-GAN: Dynamic Memory Generative Adversarial Networks for Text-To-Image Synthesis,https://arxiv.org/abs/1904.01310
+2504.13112,references,2019,Analysing Mathematical Reasoning Abilities of Neural Models,https://arxiv.org/abs/1904.01557
+2504.13112,references,2019,Quaternion Knowledge Graph Embeddings,https://arxiv.org/abs/1904.10281
+2504.13112,references,2019,Veritatem Dies Aperit - Temporally Consistent Depth Prediction Enabled by a Multi-Task Geometric and Semantic Scene Understanding Approach,https://arxiv.org/abs/1903.10764
+2504.13112,references,2019,Semantic Image Synthesis With Spatially-Adaptive Normalization,https://arxiv.org/abs/1903.07291
+2504.13112,references,2019,Selective Kernel Networks,https://arxiv.org/abs/1903.06586
+2504.13112,references,2019,MirrorGAN: Learning Text-To-Image Generation by Redescription,https://arxiv.org/abs/1903.05854
+2504.13112,references,2019,Self-Tuning Networks: Bilevel Optimization of Hyperparameters using Structured Best-Response Functions,https://arxiv.org/abs/1903.03088
+2504.13112,references,2019,Superposition of many models into one,https://arxiv.org/abs/1902.05522
+2504.13112,references,2019,Interaction Embeddings for Prediction and Explanation in Knowledge Graphs,https://arxiv.org/abs/1903.04750
+2504.13112,references,2018,Dynamic Fusion With Intra- and Inter-Modality Attention Flow for Visual Question Answering,https://arxiv.org/abs/1812.05252
+2504.13112,references,2018,A Style-Based Generator Architecture for Generative Adversarial Networks,https://arxiv.org/abs/1812.04948
+2504.13112,references,2018,FineGAN: Unsupervised Hierarchical Disentanglement for Fine-Grained Object Generation and Discovery,https://arxiv.org/abs/1811.11155
+2504.13112,references,2018,Gather-Excite: Exploiting Feature Context in Convolutional Neural Networks,https://arxiv.org/abs/1810.12348
+2504.13112,references,2018,RotatE: Knowledge Graph Embedding by Relational Rotation in Complex Space,https://arxiv.org/abs/1902.10197
+2504.13112,references,2018,On Self Modulation for Generative Adversarial Networks,https://arxiv.org/abs/1810.01365
+2504.13112,references,2018,"Focus, Segment and Erase: An Efficient Network for Multi-label Brain Tumor Segmentation",https://doi.org/10.1007/978-3-030-01261-8_40
+2504.13112,references,2018,Super-Resolution for Hyperspectral and Multispectral Image Fusion Accounting for Seasonal Spectral Variability,https://arxiv.org/abs/1808.10072
+2504.13112,references,2018,Universal Approximation with Quadratic Deep Networks,https://arxiv.org/abs/1808.00098
+2504.13112,references,2018,CBAM: Convolutional Block Attention Module,https://arxiv.org/abs/1807.06521
+2504.13112,references,2018,Image Super-Resolution Using Very Deep Residual Channel Attention Networks,https://arxiv.org/abs/1807.02758
+2504.13112,references,2018,- Finite-Dimensional Vector Spaces,https://doi.org/10.1142/9789813270886_0005
+2504.13112,references,2018,On the Spectral Bias of Neural Networks,https://arxiv.org/abs/1806.08734
+2504.13112,references,2018,Neural Tangent Kernel: Convergence and Generalization in Neural Networks,https://arxiv.org/abs/1806.07572
+2504.13112,references,2018,Learning Equations for Extrapolation and Control,https://arxiv.org/abs/1806.07259
+2504.13112,references,2018,Free-Form Image Inpainting With Gated Convolution,https://arxiv.org/abs/1806.03589
+2504.13112,references,2018,Some inequalities for the Hadamard product of tensors,https://doi.org/10.1080/03081087.2017.1346060
+2504.13112,references,2018,Lipschitz regularity of deep neural networks: analysis and efficient estimation,https://arxiv.org/abs/1805.10965
+2504.13112,references,2018,Image Inpainting for Irregular Holes Using Partial Convolutions,https://arxiv.org/abs/1804.07723
+2504.13112,references,2018,End-to-End Dense Video Captioning with Masked Transformer,https://arxiv.org/abs/1804.00819
+2504.13112,references,2018,Generalized Hadamard-Product Fusion Operators for Visual Question Answering,https://arxiv.org/abs/1803.09374
+2504.13112,references,2018,Light Gated Recurrent Units for Speech Recognition,https://arxiv.org/abs/1803.10225
+2504.13112,references,2018,Context Encoding for Semantic Segmentation,https://arxiv.org/abs/1803.08904
+2504.13112,references,2018,Independently Recurrent Neural Network (IndRNN): Building A Longer and Deeper RNN,https://arxiv.org/abs/1803.04831
+2504.13112,references,2018,"The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",https://arxiv.org/abs/1803.03635
+2504.13112,references,2018,On the Power of Over-parametrization in Neural Networks with Quadratic Activation,https://arxiv.org/abs/1803.01206
+2504.13112,references,2018,SimplE Embedding for Link Prediction in Knowledge Graphs,https://arxiv.org/abs/1802.04868
+2504.13112,references,2018,Lipschitz-Margin Training: Scalable Certification of Perturbation Invariance for Deep Neural Networks,https://arxiv.org/abs/1802.04034
+2504.13112,references,2018,Generative Image Inpainting with Contextual Attention,https://arxiv.org/abs/1801.07892
+2504.13112,references,2018,Spatial Temporal Graph Convolutional Networks for Skeleton-Based Action Recognition,https://arxiv.org/abs/1801.07455
+2504.13112,references,2018,Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights,https://doi.org/10.1007/978-3-030-01225-0_5
+2504.13112,references,2018,A graph‐embedded deep feedforward network for disease outcome classification and feature selection using gene expression data,https://arxiv.org/abs/1801.06202
+2504.13112,references,2017,Large-Scale Weakly Supervised Audio Classification Using Gated Convolutional Neural Network,https://arxiv.org/abs/1710.00343
+2504.13112,references,2017,Recompression of Hadamard Products of Tensors in Tucker Format,https://doi.org/10.1137/16M1093896
+2504.13112,references,2017,Squeeze-and-Excitation Networks,https://arxiv.org/abs/1709.01507
+2504.13112,references,2017,Beyond Bilinear: Generalized Multimodal Factorized High-Order Pooling for Visual Question Answering,https://arxiv.org/abs/1708.03619
+2504.13112,references,2017,Tips and Tricks for Visual Question Answering: Learnings from the 2017 Challenge,https://arxiv.org/abs/1708.02711
+2504.13112,references,2017,PPR-FCN: Weakly Supervised Visual Relation Detection via Parallel Pairwise R-FCN,https://arxiv.org/abs/1708.01956
+2504.13112,references,2017,Bottom-Up and Top-Down Attention for Image Captioning and Visual Question Answering,https://arxiv.org/abs/1707.07998
+2504.13112,references,2017,Visual Question Answering with Memory-Augmented Networks,https://arxiv.org/abs/1707.04968
+2504.13112,references,2017,Modulating early visual processing by language,https://arxiv.org/abs/1707.00683
+2504.13112,references,2017,Attention is All you Need,https://arxiv.org/abs/1706.03762
+2504.13112,references,2017,MUTAN: Multimodal Tucker Fusion for Visual Question Answering,https://arxiv.org/abs/1705.06676
+2504.13112,references,2017,Parseval Networks: Improving Robustness to Adversarial Examples,https://arxiv.org/abs/1704.08847
+2504.13112,references,2017,More is Less: A More Complicated Network with Less Inference Complexity,https://arxiv.org/abs/1703.08651
+2504.13112,references,2017,Arbitrary Style Transfer in Real-Time with Adaptive Instance Normalization,https://arxiv.org/abs/1703.06868
+2504.13112,references,2017,SORT: Second-Order Response Transform for Visual Recognition,https://arxiv.org/abs/1703.06993
+2504.13112,references,2017,Multi-context Attention for Human Pose Estimation,https://arxiv.org/abs/1702.07432
+2504.13112,references,2016,Language Modeling with Gated Convolutional Networks,https://arxiv.org/abs/1612.08083
+2504.13112,references,2016,Understanding deep learning requires rethinking generalization,https://arxiv.org/abs/1611.03530
+2504.13112,references,2016,LR-GAN: Layered Recursive Generative Adversarial Networks for Image Generation,https://arxiv.org/abs/1703.01560
+2504.13112,references,2016,Dual Attention Networks for Multimodal Reasoning and Matching,https://arxiv.org/abs/1611.00471
+2504.13112,references,2016,Recurrent Highway Networks,https://arxiv.org/abs/1607.03474
+2504.13112,references,2016,Tensor Decomposition for Signal Processing and Machine Learning,https://arxiv.org/abs/1607.01668
+2504.13112,references,2016,Gaussian Error Linear Units (GELUs),https://arxiv.org/abs/1606.08415
+2504.13112,references,2016,On the Expressive Power of Deep Neural Networks,https://arxiv.org/abs/1606.05336
+2504.13112,references,2016,Blind Hyperspectral Unmixing Using an Extended Linear Mixing Model to Address Spectral Variability,https://doi.org/10.1109/TIP.2016.2579259
+2504.13112,references,2016,Multimodal Compact Bilinear Pooling for Visual Question Answering and Visual Grounding,https://arxiv.org/abs/1606.01847
+2504.13112,references,2016,Multimodal Residual Learning for Visual QA,https://arxiv.org/abs/1606.01455
+2504.13112,references,2016,Context Encoders: Feature Learning by Inpainting,https://arxiv.org/abs/1604.07379
+2504.13112,references,2016,Dynamic Memory Networks for Visual and Textual Question Answering,https://arxiv.org/abs/1603.01417
+2504.13112,references,2015,Blockout: Dynamic Model Selection for Hierarchical Deep Networks,https://arxiv.org/abs/1512.05246
+2504.13112,references,2015,Deep Residual Learning for Image Recognition,https://arxiv.org/abs/1512.03385
+2504.13112,references,2015,Weakly-Supervised Structured Output Learning with Flexible and Latent Graphs Using High-Order Loss Functions,https://doi.org/10.1109/ICCV.2015.81
+2504.13112,references,2015,"Multimodal Data Fusion: An Overview of Methods, Challenges, and Prospects",https://doi.org/10.1109/JPROC.2015.2460697
+2504.13112,references,2015,Challenges and Opportunities of Multimodality and Data Fusion in Remote Sensing,https://doi.org/10.1109/JPROC.2015.2462751
+2504.13112,references,2015,Training Very Deep Networks,https://arxiv.org/abs/1507.06228
+2504.13112,references,2015,Leçons sur la propagation des ondes et les equations de l'hydrodynamique,https://doi.org/10.1007/BF01693861
+2504.13112,references,2015,VQA: Visual Question Answering,https://arxiv.org/abs/1505.00468
+2504.13112,references,2015,Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift,https://arxiv.org/abs/1502.03167
+2504.13112,references,2014,Explaining and Harnessing Adversarial Examples,https://arxiv.org/abs/1412.6572
+2504.13112,references,2014,Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling,https://arxiv.org/abs/1412.3555
+2504.13112,references,2014,On the Computational Efficiency of Training Neural Networks,https://arxiv.org/abs/1410.1141
+2504.13112,references,2014,On the Properties of Neural Machine Translation: Encoder–Decoder Approaches,https://arxiv.org/abs/1409.1259
+2504.13112,references,2013,Intriguing properties of neural networks,https://arxiv.org/abs/1312.6199
+2504.13112,references,2013,Adaptive dropout for training deep neural networks,https://www.semanticscholar.org/paper/f9f19bee621faf46f90b023f8de8248b57becbc4
+2504.13112,references,2013,Regularization of Neural Networks using DropConnect,https://www.semanticscholar.org/paper/38f35dd624cd1cf827416e31ac5e0e0454028eca
+2504.13112,references,2012,Improving neural networks by preventing co-adaptation of feature detectors,https://arxiv.org/abs/1207.0580
+2504.13112,references,2012,Connection between the Hadamard and matrix products with an application to matrix-variate Birnbaum-Saunders distributions,https://doi.org/10.1016/j.jmva.2011.07.004
+2504.13112,references,2011,Fusing in vivo and ex vivo NMR sources of information for brain tumor classification,https://doi.org/10.1088/0957-0233/22/11/114012
+2504.13112,references,2009,Tensor Decompositions and Applications,https://doi.org/10.1137/07070111X
+2504.13112,references,2007,Award,https://doi.org/10.1080/10790268.2007.11754576
+2504.13112,references,2003,Polynomial neural networks architecture: analysis and design,https://doi.org/10.1016/S0045-7906(02)00045-9
+2504.13112,references,1997,Long Short-Term Memory,https://doi.org/10.1162/neco.1997.9.8.1735
+2504.13112,references,1995,Majorization relations for Hadamard products,https://doi.org/10.1016/0024-3795(94)00014-5
+2504.13112,references,1991,The pi-sigma network: an efficient higher-order neural network for pattern classification and function approximation,https://doi.org/10.1109/IJCNN.1991.155142
+2504.13112,references,1990,Matrix theory and applications,https://doi.org/10.1090/psapm/040
+2504.13112,references,1989,Integration of acoustic and visual speech signals using neural networks,https://doi.org/10.1109/35.41402
+2504.13112,references,1987,"Learning, invariance, and generalization in high-order neural networks.",https://doi.org/10.1364/AO.26.004972
+2504.13112,references,1987,Nonlinear discriminant functions and associative memories,https://doi.org/10.1063/1.36241
+2504.13112,references,1976,Hearing lips and seeing voices,https://doi.org/10.1038/264746A0
+2504.13112,references,1970,Analysis of individual differences in multidimensional scaling via an n-way generalization of “Eckart-Young” decomposition,https://doi.org/10.1007/BF02310791
+2504.13112,references,1969,The theory of splines and their applications,https://doi.org/10.2307/2004442
+2504.13112,references,1960,An Automatic Method of Solving Discrete Programming Problems,https://doi.org/10.2307/1910129
+2504.13112,references,1954,Visual contribution to speech intelligibility in noise,https://doi.org/10.1121/1.1907309
+2504.13112,references,1950,Canonical positive definite matrices under internal linear transformations,https://doi.org/10.1090/S0002-9939-1950-0034746-2
+2504.13112,references,1948,The Generalized Weierstrass Approximation Theorem,https://doi.org/10.5948/UPO9780883859667.010
+2504.13112,references,1944,“Parallel proportional profiles” and other principles for determining the choice of factors by rotation,https://doi.org/10.1007/BF02288739
+2504.13112,references,1936,Relations Between Two Sets of Variates,https://doi.org/10.1007/978-1-4612-4380-9_14
+2504.13112,references,1927,The Expression of a Tensor or a Polyadic as a Sum of Products,https://doi.org/10.1002/SAPM192761164
+2504.13112,references,2025,HiRA: Parameter-Efficient Hadamard High-Rank Adaptation for Large Language Models,https://www.semanticscholar.org/paper/0100fee55fa671b1f51bcdd9cd0192aae54209b0
+2504.13112,references,2023,Language-Based Image Manipulation Built on Language-Guided Ranking,https://doi.org/10.1109/TMM.2022.3207000
+2504.13112,references,2023,pruning with unlabeled data,https://scholar.google.com/scholar?q=pruning+with+unlabeled+data
+2504.13112,references,2023,"“Texfusion: Syn-thesizing 3d textures with text-guided image diffusion models,”",https://scholar.google.com/scholar?q=%E2%80%9CTexfusion%3A+Syn-thesizing+3d+textures+with+text-guided+image+diffusion+models%2C%E2%80%9D
+2504.13112,references,2022,A unified framework of cloud detection and removal based on low-rank and group sparse regularizations for multitemporal multispectral images,https://doi.org/10.1109/TGRS.2022.3152630
+2504.13112,references,2022,ICIF-Net: Intra-Scale Cross-Interaction and Inter-Scale Feature Fusion Network for Bitemporal Remote Sensing Images Change Detection,https://doi.org/10.1109/TGRS.2022.3168331
+2504.13112,references,2022,PMACNet: Parallel Multiscale Attention Constraint Network for Pan-Sharpening,https://doi.org/10.1109/LGRS.2022.3170904
+2504.13112,references,2021,Logish: A new nonlinear nonmonotonic activation function for convolutional neural network,https://doi.org/10.1016/j.neucom.2021.06.067
+2504.13112,references,2021,Robust Visual Reasoning via Language Guided Neural Module Networks,https://www.semanticscholar.org/paper/b156ddf444b997cbbc3168ee96ff76a85f0a5d62
+2504.13112,references,2021,Expressivity and Trainability of Quadratic Networks,https://doi.org/10.48550/arXiv.2110.06081
+2504.13112,references,2021,Fastformer: Additive Attention Can Be All You Need,https://arxiv.org/abs/2108.09084
+2504.13112,references,2019,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,https://arxiv.org/abs/1810.04805
+2504.13112,references,2019,Connective Cognition Network for Directional Visual Commonsense Reasoning,https://www.semanticscholar.org/paper/a7501eb6d58b1f347140402171df7b3291496ab2
+2504.13112,references,2019,"“Deep video in-painting,”",https://scholar.google.com/scholar?q=%E2%80%9CDeep+video+in-painting%2C%E2%80%9D
+2504.13112,references,2018,Overview of ImageCLEF 2018 Medical Domain Visual Question Answering Task,https://www.semanticscholar.org/paper/589951bd421e2b701225fe6626fe980d94ad2770
+2504.13112,references,2018,Multimodal Neuroimaging Feature Learning With Multimodal Stacked Deep Polynomial Networks for Diagnosis of Alzheimer's Disease,https://doi.org/10.1109/JBHI.2017.2655720
+2504.13112,references,2018,Improving Language Understanding by Generative Pre-Training,https://www.semanticscholar.org/paper/cd18800a0fe0b668a1cc19f2ec95b5003d0a5035
+2504.13112,references,2018,GENERATIVE ADVERSARIAL NETS,https://www.semanticscholar.org/paper/c68796f833a7151f0a63d1d1608dc902b4fdc9b6
+2504.13112,references,2018,Searching for Activation Functions,https://doi.org/10.48550/arXiv.1710.05941
+2504.13112,references,2016,Visual Question Answering with Question Representation Update (QRU),https://www.semanticscholar.org/paper/269546925f0fd457b31c13c2870343b0aed761dc
+2504.13112,references,2016,SOLUTIONS TO SOME FUNCTIONAL EQUATIONS AND THEIR APPLICATIONS TO CHARACTERIZATION OF PROBABILITY DISTRIBUTIONS,https://www.semanticscholar.org/paper/c44db1ff943a9af939fee6f425283ad797267ccb
+2504.13112,references,2014,Understanding Machine Learning - From Theory to Algorithms,https://www.semanticscholar.org/paper/20f63033e8775cbab0692aed92d38da7e725d64e
+2504.13112,references,2014,Dropout: a simple way to prevent neural networks from overfitting,https://doi.org/10.5555/2627435.2670313
+2504.13112,references,2013,Analysis III: Spaces of Differentiable Functions,https://scholar.google.com/scholar?q=Analysis+III%3A+Spaces+of+Differentiable+Functions
+2504.13112,references,2007,Lower bounds for the minimum eigenvalue of Hadamard product of an M-matrix and its inverse,https://doi.org/10.1016/J.LAA.2006.07.008
+2504.13112,references,1986,Higher-Order Boltzmann Machines,https://www.semanticscholar.org/paper/01fbe65823f0cea82a001a5a4504a66ab73e68f8
+2504.13112,references,1984,Automatic Lipreading to Enhance Speech Recognition (Speech Reading),https://www.semanticscholar.org/paper/ffe618d38e8ee1735aecf2f3c57a4cdef8118157
+2504.13112,references,1983,OPTIMAL PERCEPTUAL INFERENCE,https://www.semanticscholar.org/paper/1718965f492d4e9fe1d98a3fb83efe671a4aed2c
+2504.13112,references,1973,Canonical Analysis of Several Sets of Variables,https://www.semanticscholar.org/paper/fa0a109d55ee405adea1d6b2e0d186b0b6b84273
+2504.13112,references,1973,Hadamard products and multivariate statistical analysis,https://doi.org/10.1016/0024-3795(73)90023-2
+2504.13112,references,1970,Polynomial Theory of Complex Systems,https://www.semanticscholar.org/paper/b7efb6b6f7e9ffa017e970a098665f76d4dfeca2
+2504.13112,references,,Bemerkungen zur Theorie der beschränkten Bilinearformen mit unendlich vielen Veränderlichen.,https://doi.org/10.1515/crll.1911.140.1
+2504.13112,references,1893,"“Resolution d’une question relative aux determinants,”",https://scholar.google.com/scholar?q=%E2%80%9CResolution+d%E2%80%99une+question+relative+aux+determinants%2C%E2%80%9D
+2504.13112,references,,The Hadamard Product,https://doi.org/10.1090/psapm/040/1059485
+2504.13112,references,,Volkan Cevher is an Associate Professor,https://scholar.google.com/scholar?q=Volkan+Cevher+is+an+Associate+Professor
+2504.13112,references,,"TMLR and an Area Chair for ML conferences (NeurIPS, ICLR, ICML)",https://scholar.google.com/scholar?q=TMLR+and+an+Area+Chair+for+ML+conferences+%28NeurIPS%2C+ICLR%2C+ICML%29
+2504.13112,references,,“Gradient-free structured,https://scholar.google.com/scholar?q=%E2%80%9CGradient-free+structured
+2504.13112,references,,"Philip H.S. Torr received the PhD degree from Oxford University, U.K. After working for another three years at Oxford as a research fellow, he worked for six years in Microsoft Research, first",https://scholar.google.com/scholar?q=Philip+H.S.+Torr+received+the+PhD+degree+from+Oxford+University%2C+U.K.+After+working+for+another+three+years+at+Oxford+as+a+research+fellow%2C+he+worked+for+six+years+in+Microsoft+Research%2C+first
+2504.13112,references,,ML conferences,https://scholar.google.com/scholar?q=ML+conferences
+2504.13112,references,,"Razvan Pascanu is a research scientist at DeepMind, UK. He finished his Master Students in 2009 at Jacobs University Bremen, and obtained his PhD in 2014 from University of Montreal, Canada",https://scholar.google.com/scholar?q=Razvan+Pascanu+is+a+research+scientist+at+DeepMind%2C+UK.+He+finished+his+Master+Students+in+2009+at+Jacobs+University+Bremen%2C+and+obtained+his+PhD+in+2014+from+University+of+Montreal%2C+Canada
+2505.21364,references,2026,Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet,https://arxiv.org/abs/2605.29358
+2505.21364,references,2026,MoE Lens - An Expert Is All You Need,https://arxiv.org/abs/2603.05806
+2505.21364,references,2025,Stochastic Parameter Decomposition,https://arxiv.org/abs/2506.20790
+2505.21364,references,2025,"Hadamard Product in Deep Learning: Introduction, Advances and Challenges",https://arxiv.org/abs/2504.13112
+2505.21364,references,2025,Towards Combinatorial Interpretability of Neural Computation,https://arxiv.org/abs/2504.08842
+2505.21364,references,2025,Compositionality Unlocks Deep Interpretable Models,https://arxiv.org/abs/2504.02667
+2505.21364,references,2025,SAEBench: A Comprehensive Benchmark for Sparse Autoencoders in Language Model Interpretability,https://arxiv.org/abs/2503.09532
+2505.21364,references,2025,"Jacobian Sparse Autoencoders: Sparsify Computations, Not Just Activations",https://arxiv.org/abs/2502.18147
+2505.21364,references,2025,Are Sparse Autoencoders Useful? A Case Study in Sparse Probing,https://arxiv.org/abs/2502.16681
+2505.21364,references,2025,Tight Clusters Make Specialized Experts,https://arxiv.org/abs/2502.15315
+2505.21364,references,2025,Sparse Autoencoders Do Not Find Canonical Units of Analysis,https://arxiv.org/abs/2502.04878
+2505.21364,references,2025,Transcoders Beat Sparse Autoencoders for Interpretability,https://arxiv.org/abs/2501.18823
+2505.21364,references,2025,AxBench: Steering LLMs? Even Simple Baselines Outperform Sparse Autoencoders,https://arxiv.org/abs/2501.17148
+2505.21364,references,2025,Sparse Autoencoders Trained on the Same Data Learn Different Features,https://arxiv.org/abs/2501.16615
+2505.21364,references,2025,Open Problems in Mechanistic Interpretability,https://arxiv.org/abs/2501.16496
+2505.21364,references,2025,Interpretability in Parameter Space: Minimizing Mechanistic Description Length with Attribution-based Parameter Decomposition,https://arxiv.org/abs/2501.14926
+2505.21364,references,2024,BatchTopK Sparse Autoencoders,https://arxiv.org/abs/2412.06410
+2505.21364,references,2024,Monet: Mixture of Monosemantic Experts for Transformers,https://arxiv.org/abs/2412.04139
+2505.21364,references,2024,Applying sparse autoencoders to unlearn knowledge in language models,https://arxiv.org/abs/2410.19278
+2505.21364,references,2024,Decomposing The Dark Matter of Sparse Autoencoders,https://arxiv.org/abs/2410.14670
+2505.21364,references,2024,Bilinear MLPs enable weight-based mechanistic interpretability,https://arxiv.org/abs/2410.08417
+2505.21364,references,2024,Unsupervised Representation Learning From Sparse Transformation Analysis,https://arxiv.org/abs/2410.05564
+2505.21364,references,2024,On Expert Estimation in Hierarchical Mixture of Experts: Beyond Softmax Gating Functions,https://arxiv.org/abs/2410.02935
+2505.21364,references,2024,A is for Absorption: Studying Feature Splitting and Absorption in Sparse Autoencoders,https://arxiv.org/abs/2409.14507
+2505.21364,references,2024,Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts,https://arxiv.org/abs/2408.15664
+2505.21364,references,2024,The Llama 3 Herd of Models,https://arxiv.org/abs/2407.21783
+2505.21364,references,2024,Gemma 2: Improving Open Language Models at a Practical Size,https://arxiv.org/abs/2408.00118
+2505.21364,references,2024,Jumping Ahead: Improving Reconstruction Fidelity with JumpReLU Sparse Autoencoders,https://arxiv.org/abs/2407.14435
+2505.21364,references,2024,Mixture of A Million Experts,https://arxiv.org/abs/2407.04153
+2505.21364,references,2024,LLMs instead of Human Judges? A Large Scale Empirical Study across 20 NLP Evaluation Tasks,https://arxiv.org/abs/2406.18403
+2505.21364,references,2024,Transcoders Find Interpretable LLM Feature Circuits,https://arxiv.org/abs/2406.11944
+2505.21364,references,2024,Refusal in Language Models Is Mediated by a Single Direction,https://arxiv.org/abs/2406.11717
+2505.21364,references,2024,Scaling and evaluating sparse autoencoders,https://arxiv.org/abs/2406.04093
+2505.21364,references,2024,Bridging Language and Items for Retrieval and Recommendation: Benchmarking LLMs as Semantic Encoders,https://arxiv.org/abs/2403.03952
+2505.21364,references,2024,Multilinear Mixture of Experts: Scalable Expert Specialization through Factorization,https://arxiv.org/abs/2402.12550
+2505.21364,references,2023,Diversifying the Mixture-of-Experts Representation for Language Models with Orthogonal Optimizer,https://arxiv.org/abs/2310.09762
+2505.21364,references,2023,Sparse Autoencoders Find Highly Interpretable Features in Language Models,https://arxiv.org/abs/2309.08600
+2505.21364,references,2023,Pushing Mixture of Experts to the Limit: Extremely Parameter Efficient MoE for Instruction Tuning,https://arxiv.org/abs/2309.05444
+2505.21364,references,2023,From Sparse to Soft Mixtures of Experts,https://arxiv.org/abs/2308.00951
+2505.21364,references,2023,Judging LLM-as-a-judge with MT-Bench and Chatbot Arena,https://arxiv.org/abs/2306.05685
+2505.21364,references,2023,Interpretability at Scale: Identifying Causal Mechanisms in Alpaca,https://arxiv.org/abs/2305.08809
+2505.21364,references,2023,Finding Neurons in a Haystack: Case Studies with Sparse Probing,https://arxiv.org/abs/2305.01610
+2505.21364,references,2023,Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling,https://arxiv.org/abs/2304.01373
+2505.21364,references,2023,Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations,https://arxiv.org/abs/2303.02536
+2505.21364,references,2022,Discovering Latent Knowledge in Language Models Without Supervision,https://arxiv.org/abs/2212.03827
+2505.21364,references,2022,"Overlooked Factors in Concept-Based Explanations: Dataset Choice, Concept Learnability, and Human Capability",https://arxiv.org/abs/2207.09615
+2505.21364,references,2022,Multimodal Contrastive Learning with LIMoE: the Language-Image Mixture of Experts,https://arxiv.org/abs/2206.02770
+2505.21364,references,2022,Interpretable Mixture of Experts,https://arxiv.org/abs/2206.02107
+2505.21364,references,2022,PandA: Unsupervised Learning of Parts and Appearances in the Feature Maps of GANs,https://arxiv.org/abs/2206.00048
+2505.21364,references,2022,Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning,https://arxiv.org/abs/2205.05638
+2505.21364,references,2022,On the Representation Collapse of Sparse Mixture of Experts,https://arxiv.org/abs/2204.09179
+2505.21364,references,2022,ST-MoE: Designing Stable and Transferable Sparse Expert Models,https://arxiv.org/abs/2202.08906
+2505.21364,references,2021,GLaM: Efficient Scaling of Language Models with Mixture-of-Experts,https://arxiv.org/abs/2112.06905
+2505.21364,references,2021,Scaling Vision with Sparse Mixture of Experts,https://arxiv.org/abs/2106.05974
+2505.21364,references,2021,Dynamic Neural Networks: A Survey,https://arxiv.org/abs/2102.04906
+2505.21364,references,2021,Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity,https://arxiv.org/abs/2101.03961
+2505.21364,references,2020,GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding,https://arxiv.org/abs/2006.16668
+2505.21364,references,2020,Zoom In: An Introduction to Circuits,https://doi.org/10.23915/distill.00024.001
+2505.21364,references,2020,GLU Variants Improve Transformer,https://arxiv.org/abs/2002.05202
+2505.21364,references,2019,CondConv: Conditionally Parameterized Convolutions for Efficient Inference,https://arxiv.org/abs/1904.04971
+2505.21364,references,2019,Bias in Bios: A Case Study of Semantic Representation Bias in a High-Stakes Setting,https://arxiv.org/abs/1901.09451
+2505.21364,references,2018,Manipulating and Measuring Model Interpretability,https://arxiv.org/abs/1802.07810
+2505.21364,references,2018,ArcFace: Additive Angular Margin Loss for Deep Face Recognition,https://doi.org/10.1109/CVPR.2019.00482
+2505.21364,references,2017,Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer,https://arxiv.org/abs/1701.06538
+2505.21364,references,2016,Gaussian Error Linear Units (GELUs),https://arxiv.org/abs/1606.08415
+2505.21364,references,2016,The mythos of model interpretability,https://arxiv.org/abs/1606.03490
+2505.21364,references,2016,"Linear Algebraic Structure of Word Senses, with Applications to Polysemy",https://arxiv.org/abs/1601.03764
+2505.21364,references,2015,Conditional Computation in Neural Networks for faster models,https://arxiv.org/abs/1511.06297
+2505.21364,references,2013,k-Sparse Autoencoders,https://arxiv.org/abs/1312.5663
+2505.21364,references,2009,Robust principal component analysis?,https://arxiv.org/abs/0912.3599
+2505.21364,references,2009,Structured Sparse Principal Component Analysis,https://arxiv.org/abs/0909.1440
+2505.21364,references,2009,Tensor Decompositions and Applications,https://doi.org/10.1137/07070111X
+2505.21364,references,2007,"Matrix Algebra: Theory, Computations, and Applications in Statistics",https://doi.org/10.1007/978-0-387-70873-7
+2505.21364,references,2004,Non-negative Matrix Factorization with Sparseness Constraints,https://arxiv.org/abs/cs/0408058
+2505.21364,references,2003,Document clustering based on non-negative matrix factorization,https://doi.org/10.1145/860435.860485
+2505.21364,references,2000,On the uniqueness of multilinear decomposition of N‐way arrays,https://doi.org/10.1002/1099-128X(200005/06)14:3<229::AID-CEM587>3.0.CO;2-N
+2505.21364,references,1999,Learning the parts of objects by non-negative matrix factorization,https://doi.org/10.1038/44565
+2505.21364,references,1997,Sparse coding with an overcomplete basis set: a strategy employed by V1?,https://doi.org/10.1016/S0042-6989(97)00169-7
+2505.21364,references,1996,Emergence of simple-cell receptive field properties by learning a sparse code for natural images,https://doi.org/10.1038/381607A0
+2505.21364,references,1991,Adaptive Mixtures of Local Experts,https://doi.org/10.1162/neco.1991.3.1.79
+2505.21364,references,1990,Task Decomposition Through Competition in a Modular Connectionist Architecture: The What and Where Vision Tasks,https://doi.org/10.1207/s15516709cog1502_2
+2505.21364,references,1986,Distributed Representations,https://doi.org/10.1007/978-3-030-14596-5_5
+2505.21364,references,1984,Review Board,https://doi.org/10.1177/000841748405100103
+2505.21364,references,1970,Analysis of individual differences in multidimensional scaling via an n-way generalization of “Eckart-Young” decomposition,https://doi.org/10.1007/BF02310791
+2505.21364,references,1927,The Expression of a Tensor or a Polyadic as a Sum of Products,https://doi.org/10.1002/SAPM192761164
+2505.21364,references,2024,CATS: Context-Aware Thresholding for Sparsity in Large Language Models,https://doi.org/10.52202/087200-0191
+2505.21364,references,2024,Open source automated inter-pretability for sparse autoencoder features,https://scholar.google.com/scholar?q=Open+source+automated+inter-pretability+for+sparse+autoencoder+features
+2505.21364,references,2019,Language Models are Unsupervised Multitask Learners,https://www.semanticscholar.org/paper/9405cc0d6169988371b2755e573cc28650d14dfe
+2505.21364,references,2014,Nonnegative Matrix Factorization for Interactive Topic Modeling and Document Clustering,https://doi.org/10.1007/978-3-319-09259-1_7
+2505.21364,references,2007,A Robust Method of Facial Feature Tracking for Moving Images,https://www.semanticscholar.org/paper/6101adcfbc26fd44c6e0140ddcb836a5d3d7f210
+2505.21364,references,2005,Europarl: A Parallel Corpus for Statistical Machine Translation,https://www.semanticscholar.org/paper/694b3c58712deefb59502847ba1b52b192c413e5
+2505.21364,references,2005,K-SVD : An Algorithm for Designing of Overcomplete Dictionaries for Sparse Representation,https://www.semanticscholar.org/paper/f6e0fb4c77906bc23fe59a8f848ce62ba9687181
+2505.21364,references,2005,Ag corpus of news articles,https://scholar.google.com/scholar?q=Ag+corpus+of+news+articles
+2505.21364,references,,Qwen1.5-MoE: Matching 7b model performance with 1/3 activated parameters,https://scholar.google.com/scholar?q=Qwen1.5-MoE%3A+Matching+7b+model+performance+with+1%2F3+activated+parameters
+2505.21364,references,,"We recognize that reproducibility may be tricky in some cases,",https://scholar.google.com/scholar?q=We+recognize+that+reproducibility+may+be+tricky+in+some+cases%2C
+2505.21364,references,,The Llama 4 herd: The beginning of a new era of natively multimodal,https://scholar.google.com/scholar?q=The+Llama+4+herd%3A+The+beginning+of+a+new+era+of+natively+multimodal
+2505.21364,references,,Flop counter for PyTorch models,https://scholar.google.com/scholar?q=Flop+counter+for+PyTorch+models
+2505.21364,references,,Towards monosemanticity: Decomposing language models with dictionary learning,https://scholar.google.com/scholar?q=Towards+monosemanticity%3A+Decomposing+language+models+with+dictionary+learning
+2505.21364,references,,CodeParrot,https://scholar.google.com/scholar?q=CodeParrot
+2505.21364,references,,My best guess at the important tricks for training 1l saes,https://scholar.google.com/scholar?q=My+best+guess+at+the+important+tricks+for+training+1l+saes
+2505.21364,references,,The answer NA,https://scholar.google.com/scholar?q=The+answer+NA
+2505.21364,references,,"If the contribution is primarily a new model architecture, the paper should describe the architecture clearly and fully",https://scholar.google.com/scholar?q=If+the+contribution+is+primarily+a+new+model+architecture%2C+the+paper+should+describe+the+architecture+clearly+and+fully
+2505.21364,references,,Mixture of experts made intrinsically,https://scholar.google.com/scholar?q=Mixture+of+experts+made+intrinsically
+2505.21364,references,,"Samuel Marks, Adam Karvonen, and Aaron Mueller",https://scholar.google.com/scholar?q=Samuel+Marks%2C+Adam+Karvonen%2C+and+Aaron+Mueller
+2510.05356,references,2025,Towards Better Alignment: Training Diffusion Models with Reinforcement Learning Against Sparse Rewards,https://arxiv.org/abs/2503.11240
+2510.05356,references,2025,Generative Uncertainty in Diffusion Models,https://arxiv.org/abs/2502.20946
+2510.05356,references,2025,Hummingbird: High Fidelity Image Generation via Multimodal Context Alignment,https://arxiv.org/abs/2502.05153
+2510.05356,references,2024,Fast Prompt Alignment for Text-to-Image Generation,https://arxiv.org/abs/2412.08639
+2510.05356,references,2024,Evaluating Hallucination in Text-to-Image Diffusion Models with Scene-Graph based Question-Answering Agent,https://arxiv.org/abs/2412.05722
+2510.05356,references,2024,Enhancing Compositional Text-to-Image Generation with Reliable Random Seeds,https://arxiv.org/abs/2411.18810
+2510.05356,references,2024,Rare-to-Frequent: Unlocking Compositional Generation Power of Diffusion Models on Rare Concepts with LLM Guidance,https://arxiv.org/abs/2410.22376
+2510.05356,references,2024,Fast constrained sampling in pre-trained diffusion models,https://arxiv.org/abs/2410.18804
+2510.05356,references,2024,Evaluating Image Hallucination in Text-to-Image Generation with Question-Answering,https://arxiv.org/abs/2409.12784
+2510.05356,references,2024,Qwen2-VL: Enhancing Vision-Language Model's Perception of the World at Any Resolution,https://arxiv.org/abs/2409.12191
+2510.05356,references,2024,Understanding Hallucinations in Diffusion Models through Mode Interpolation,https://arxiv.org/abs/2406.09358
+2510.05356,references,2024,Guiding a Diffusion Model with a Bad Version of Itself,https://arxiv.org/abs/2406.02507
+2510.05356,references,2024,"Going beyond Compositions, DDPMs Can Produce Zero-Shot Interpolations",https://arxiv.org/abs/2405.19201
+2510.05356,references,2024,Automatic Data Curation for Self-Supervised Learning: A Clustering-Based Approach,https://arxiv.org/abs/2405.15613
+2510.05356,references,2024,Analysis of Classifier-Free Guidance Weight Schedulers,https://arxiv.org/abs/2404.13040
+2510.05356,references,2024,Applying Guidance in a Limited Interval Improves Sample and Distribution Quality in Diffusion Models,https://arxiv.org/abs/2404.07724
+2510.05356,references,2024,PixArt-Σ: Weak-to-Strong Training of Diffusion Transformer for 4K Text-to-Image Generation,https://arxiv.org/abs/2403.04692
+2510.05356,references,2024,Mitigating Object Hallucination in Large Vision-Language Models via Image-Grounded Guidance,https://arxiv.org/abs/2402.08680
+2510.05356,references,2023,A Review of Change of Variable Formulas for Generative Modeling,https://arxiv.org/abs/2308.02652
+2510.05356,references,2023,DPM-OT: A New Diffusion Probabilistic Model Based on Optimal Transport,https://arxiv.org/abs/2307.11308
+2510.05356,references,2023,Discovering Failure Modes of Text-guided Diffusion Models via Adversarial Search,https://arxiv.org/abs/2306.00974
+2510.05356,references,2023,DINOv2: Learning Robust Visual Features without Supervision,https://arxiv.org/abs/2304.07193
+2510.05356,references,2023,Qualitative Failures of Image Generation Models and Their Application in Detecting Deepfakes,https://arxiv.org/abs/2304.06470
+2510.05356,references,2023,FreeDoM: Training-Free Energy-Guided Conditional Diffusion Model,https://arxiv.org/abs/2303.09833
+2510.05356,references,2022,Score Jacobian Chaining: Lifting Pretrained 2D Diffusion Models for 3D Generation,https://arxiv.org/abs/2212.00774
+2510.05356,references,2022,Diffusion Posterior Sampling for General Noisy Inverse Problems,https://arxiv.org/abs/2209.14687
+2510.05356,references,2022,Classifier-Free Diffusion Guidance,https://arxiv.org/abs/2207.12598
+2510.05356,references,2022,Diffusion models as plug-and-play priors,https://arxiv.org/abs/2206.09012
+2510.05356,references,2021,High-Resolution Image Synthesis with Latent Diffusion Models,https://arxiv.org/abs/2112.10752
+2510.05356,references,2021,Diffusion Models Beat GANs on Image Synthesis,https://arxiv.org/abs/2105.05233
+2510.05356,references,2021,Learning Transferable Visual Models From Natural Language Supervision,https://arxiv.org/abs/2103.00020
+2510.05356,references,2021,Improved Denoising Diffusion Probabilistic Models,https://arxiv.org/abs/2102.09672
+2510.05356,references,2021,Maximum Likelihood Training of Score-Based Diffusion Models,https://arxiv.org/abs/2101.09258
+2510.05356,references,2020,Score-Based Generative Modeling through Stochastic Differential Equations,https://arxiv.org/abs/2011.13456
+2510.05356,references,2020,Denoising Diffusion Implicit Models,https://arxiv.org/abs/2010.02502
+2510.05356,references,2020,Denoising Diffusion Probabilistic Models,https://arxiv.org/abs/2006.11239
+2510.05356,references,2020,Ae-OT: a New Generative Model based on Extended Semi-discrete Optimal transport,https://www.semanticscholar.org/paper/f13cd90fad03be74cb538ff1f3ea094fa07a4bda
+2510.05356,references,2020,Reliable Fidelity and Diversity Metrics for Generative Models,https://arxiv.org/abs/2002.09797
+2510.05356,references,2019,Generative Modeling by Estimating Gradients of the Data Distribution,https://arxiv.org/abs/1907.05600
+2510.05356,references,2019,Improved Precision and Recall Metric for Assessing Generative Models,https://arxiv.org/abs/1904.06991
+2510.05356,references,2018,Understanding disentangling in β-VAE,https://arxiv.org/abs/1804.03599
+2510.05356,references,2017,11K Hands: Gender recognition and biometric identification using a large dataset of hand images,https://arxiv.org/abs/1711.04322
+2510.05356,references,2016,beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework,https://www.semanticscholar.org/paper/a90226c41b79f8b06007609f39f82757073641e2
+2510.05356,references,2016,Improved Techniques for Training GANs,https://arxiv.org/abs/1606.03498
+2510.05356,references,2015,Rethinking the Inception Architecture for Computer Vision,https://arxiv.org/abs/1512.00567
+2510.05356,references,2015,Deep Unsupervised Learning using Nonequilibrium Thermodynamics,https://arxiv.org/abs/1503.03585
+2510.05356,references,2011,A Connection Between Score Matching and Denoising Autoencoders,https://doi.org/10.1162/NECO_a_00142
+2510.05356,references,2005,Estimation of Non-Normalized Statistical Models by Score Matching,https://www.semanticscholar.org/paper/9966e890f2eedb4577e11b9d5a66380a4d9341fe
+2510.05356,references,,"The Claude 3 Model Family: Opus, Sonnet, Haiku",https://www.semanticscholar.org/paper/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627
+2605.20839,references,2025,UniConvNet: Expanding Effective Receptive Field While Maintaining Asymptotically Gaussian Distribution for ConvNets of Any Scale,https://arxiv.org/abs/2508.09000
+2605.20839,references,2025,"Hadamard Product in Deep Learning: Introduction, Advances and Challenges",https://arxiv.org/abs/2504.13112
+2605.20839,references,2025,Deep Tree Tensor Networks,https://arxiv.org/abs/2502.09928
+2605.20839,references,2024,Rewrite the Stars,https://arxiv.org/abs/2403.19967
+2605.20839,references,2024,Simple linear attention language models balance the recall-throughput tradeoff,https://arxiv.org/abs/2402.18668
+2605.20839,references,2024,Multilinear Operator Networks,https://arxiv.org/abs/2401.17992
+2605.20839,references,2023,TransNeXt: Robust Foveal Visual Perception for Vision Transformers,https://arxiv.org/abs/2311.17132
+2605.20839,references,2023,RMT: Retentive Networks Meet Vision Transformers,https://arxiv.org/abs/2309.11523
+2605.20839,references,2023,Regularization of polynomial networks for image recognition,https://arxiv.org/abs/2303.13896
+2605.20839,references,2023,BiFormer: Vision Transformer with Bi-Level Routing Attention,https://arxiv.org/abs/2303.08810
+2605.20839,references,2022,InternImage: Exploring Large-Scale Vision Foundation Models with Deformable Convolutions,https://arxiv.org/abs/2211.05778
+2605.20839,references,2022,MetaFormer Baselines for Vision,https://arxiv.org/abs/2210.13452
+2605.20839,references,2022,Understanding The Robustness in Vision Transformers,https://arxiv.org/abs/2204.12451
+2605.20839,references,2022,cosFormer: Rethinking Softmax in Attention,https://arxiv.org/abs/2202.08791
+2605.20839,references,2022,UniFormer: Unifying Convolution and Self-Attention for Visual Recognition,https://arxiv.org/abs/2201.09450
+2605.20839,references,2022,A ConvNet for the 2020s,https://arxiv.org/abs/2201.03545
+2605.20839,references,2021,MetaFormer is Actually What You Need for Vision,https://arxiv.org/abs/2111.11418
+2605.20839,references,2021,CSWin Transformer: A General Vision Transformer Backbone with Cross-Shaped Windows,https://arxiv.org/abs/2107.00652
+2605.20839,references,2021,CoAtNet: Marrying Convolution and Attention for All Data Sizes,https://arxiv.org/abs/2106.04803
+2605.20839,references,2021,ResMLP: Feedforward Networks for Image Classification With Data-Efficient Training,https://arxiv.org/abs/2105.03404
+2605.20839,references,2021,MLP-Mixer: An all-MLP Architecture for Vision,https://arxiv.org/abs/2105.01601
+2605.20839,references,2021,Going deeper with Image Transformers,https://arxiv.org/abs/2103.17239
+2605.20839,references,2020,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,https://arxiv.org/abs/2010.11929
+2605.20839,references,2020,The Many Faces of Robustness: A Critical Analysis of Out-of-Distribution Generalization,https://arxiv.org/abs/2006.16241
+2605.20839,references,2020,Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention,https://arxiv.org/abs/2006.16236
+2605.20839,references,2020,GLU Variants Improve Transformer,https://arxiv.org/abs/2002.05202
+2605.20839,references,2019,Natural Adversarial Examples,https://arxiv.org/abs/1907.07174
+2605.20839,references,2019,Learning Robust Global Representations by Penalizing Local Predictive Power,https://arxiv.org/abs/1905.13549
+2605.20839,references,2019,Generating Long Sequences with Sparse Transformers,https://arxiv.org/abs/1904.10509
+2605.20839,references,2019,Benchmarking Neural Network Robustness to Common Corruptions and Perturbations,https://arxiv.org/abs/1903.12261
+2605.20839,references,2018,A Style-Based Generator Architecture for Generative Adversarial Networks,https://arxiv.org/abs/1812.04948
+2605.20839,references,2018,Transformers,https://doi.org/10.1201/9781351190435-21
+2605.20839,references,2018,Unified Perceptual Parsing for Scene Understanding,https://arxiv.org/abs/1807.10221
+2605.20839,references,2017,Squeeze-and-Excitation Networks,https://arxiv.org/abs/1709.01507
+2605.20839,references,2017,Learning Transferable Architectures for Scalable Image Recognition,https://arxiv.org/abs/1707.07012
+2605.20839,references,2017,Attention is All you Need,https://arxiv.org/abs/1706.03762
+2605.20839,references,2016,Language Modeling with Gated Convolutional Networks,https://arxiv.org/abs/1612.08083
+2605.20839,references,2016,Densely Connected Convolutional Networks,https://arxiv.org/abs/1608.06993
+2605.20839,references,2016,Semantic Understanding of Scenes Through the ADE20K Dataset,https://arxiv.org/abs/1608.05442
+2605.20839,references,2015,Deep Residual Learning for Image Recognition,https://arxiv.org/abs/1512.03385
+2605.20839,references,2014,(Leveled) Fully Homomorphic Encryption without Bootstrapping,https://doi.org/10.1145/2633600
+2605.20839,references,2011,Shallow vs. Deep Sum-Product Networks,https://www.semanticscholar.org/paper/4b4d7ff8192c3862379f6ee58ad1fa0ec3de3937
+2605.20839,references,2009,ImageNet: A large-scale hierarchical image database,https://doi.org/10.1109/CVPR.2009.5206848
+2605.20839,references,1991,The pi-sigma network: an efficient higher-order neural network for pattern classification and function approximation,https://doi.org/10.1109/IJCNN.1991.155142
+2605.20839,references,2021,Swin Transformer: Hierarchical Vision Transformer using Shifted Windows,https://arxiv.org/abs/2103.14030
+2605.20839,references,2020,π -nets: Deep polynomial neural networks,https://scholar.google.com/scholar?q=%CF%80+-nets%3A+Deep+polynomial+neural+networks
+2605.20839,references,2006,Center for High Throughput Computing,https://scholar.google.com/scholar?q=Center+for+High+Throughput+Computing
+2605.20839,references,1970,Polynomial Theory of Complex Systems,https://www.semanticscholar.org/paper/b7efb6b6f7e9ffa017e970a098665f76d4dfeca2
+2605.20839,references,,Maxvit,https://scholar.google.com/scholar?q=Maxvit
+2605.20839,references,,Moganet,https://scholar.google.com/scholar?q=Moganet
+2609.33276,references,2025,A Diffusion Model for Regular Time Series Generation from Irregular Data with Completion and Masking,https://arxiv.org/abs/2510.06699
+2609.33276,references,2024,FlowTS: Time Series Generation via Rectified Flow,https://arxiv.org/abs/2411.07506
+2609.33276,references,2024,Discrete Flow Matching,https://arxiv.org/abs/2407.15595
+2609.33276,references,2024,Diffusion-TS: Interpretable Diffusion for General Time Series Generation,https://arxiv.org/abs/2403.01742
+2609.33276,references,2024,TimEHR: Image-Based Time Series Generation for Electronic Health Records,https://arxiv.org/abs/2402.06318
+2609.33276,references,2023,Photorealistic Video Generation with Diffusion Models,https://arxiv.org/abs/2312.06662
+2609.33276,references,2023,Equivariant flow matching,https://arxiv.org/abs/2306.15030
+2609.33276,references,2023,Diffusion policy: Visuomotor policy learning via action diffusion,https://arxiv.org/abs/2303.04137
+2609.33276,references,2023,"MIMIC-IV, a freely accessible electronic health record dataset",https://doi.org/10.1038/s41597-022-01899-x
+2609.33276,references,2022,Flow Matching for Generative Modeling,https://arxiv.org/abs/2210.02747
+2609.33276,references,2022,Diffusion-LM Improves Controllable Text Generation,https://arxiv.org/abs/2205.14217
+2609.33276,references,2021,High-Resolution Image Synthesis with Latent Diffusion Models,https://arxiv.org/abs/2112.10752
+2609.33276,references,2020,Score-Based Generative Modeling through Stochastic Differential Equations,https://arxiv.org/abs/2011.13456
+2609.33276,references,2020,Denoising Diffusion Probabilistic Models,https://arxiv.org/abs/2006.11239
+2609.33276,references,2020,Multi-Time Attention Networks for Irregularly Sampled Time Series,https://arxiv.org/abs/2101.10318
+2609.33276,references,2019,Intensity-Free Learning of Temporal Point Processes,https://arxiv.org/abs/1909.12127
+2609.33276,references,2019,Set Functions for Time Series,https://arxiv.org/abs/1909.12064
+2609.33276,references,2018,"The eICU Collaborative Research Database, a freely available multi-center database for critical care research",https://doi.org/10.1038/sdata.2018.178
+2609.33276,references,2018,Neural Ordinary Differential Equations,https://arxiv.org/abs/1806.07366
+2609.33276,references,2017,Attention is All you Need,https://arxiv.org/abs/1706.03762
+2609.33276,references,2016,"MIMIC-III, a freely accessible critical care database",https://doi.org/10.1038/sdata.2016.35
+2609.33276,references,2012,PhysioNet 2012 Challenge: Predicting mortality of ICU patients using a cascaded SVM-GLM paradigm,https://www.semanticscholar.org/paper/195fccf9e857b00b8fee6e402f2fc8ea7660d196
+2609.33276,references,2012,A Kernel Two-Sample Test,https://doi.org/10.5555/2503308.2188410
+2609.33276,references,2025,Transformers for Mixed-type Event Sequences,https://doi.org/10.52202/085713-3833
+2609.33276,references,2024,Trajectory Flow Matching with Applications to Clinical Time Series Modelling,https://doi.org/10.52202/079017-3404
+2609.33276,references,2019,Latent Ordinary Differential Equations for Irregularly-Sampled Time Series,https://www.semanticscholar.org/paper/d2eeec5bd43496c968f4b612cc3ede6d85c02a3d
+2609.33276,references,2019,Time-series Generative Adversarial Networks,https://www.semanticscholar.org/paper/08d350a25720d865a52c00f3af6cb80e7af52d58
+2609.33276,references,2019,Set Transformer: A Framework for Attention-based Permutation-Invariant Neural Networks,https://scholar.google.com/scholar?q=Set+Transformer%3A+A+Framework+for+Attention-based+Permutation-Invariant+Neural+Networks
+2609.33276,references,2010,Localization Data for Person Activity,https://scholar.google.com/scholar?q=Localization+Data+for+Person+Activity
+2609.33279,references,2026,Deep learning models for acute kidney injury prediction: multi-center external validation and evaluation under simulated continuous monitoring conditions,https://doi.org/10.1038/s41746-026-02722-2
+2609.33279,references,2024,Are Language Models Actually Useful for Time Series Forecasting?,https://arxiv.org/abs/2406.16964
+2609.33279,references,2024,Time Series Forecasting with LLMs: Understanding and Enhancing Model Capabilities,https://arxiv.org/abs/2402.10835
+2609.33279,references,2023,Probabilistic Imputation for Time-series Classification with Missing Data,https://arxiv.org/abs/2308.06738
+2609.33279,references,2023,Time Series as Images: Vision Transformer for Irregularly Sampled Time Series,https://arxiv.org/abs/2303.12799
+2609.33279,references,2023,ManyDG: Many-domain Generalization for Healthcare Applications,https://arxiv.org/abs/2301.08834
+2609.33279,references,2022,Out-of-Distribution Representation Learning for Time Series Classification,https://arxiv.org/abs/2209.07027
+2609.33279,references,2021,Masked Autoencoders Are Scalable Vision Learners,https://arxiv.org/abs/2111.06377
+2609.33279,references,2021,Graph-Guided Network for Irregularly Sampled Multivariate Time Series,https://arxiv.org/abs/2110.05357
+2609.33279,references,2021,Self-Supervised Transformer for Sparse and Irregularly Sampled Multivariate Clinical Time-Series,https://arxiv.org/abs/2107.14293
+2609.33279,references,2021,Invariance Principle Meets Information Bottleneck for Out-of-Distribution Generalization,https://arxiv.org/abs/2106.06607
+2609.33279,references,2020,Adaptive Risk Minimization: Learning to Adapt to Domain Shift,https://arxiv.org/abs/2007.02931
+2609.33279,references,2020,Multi-Time Attention Networks for Irregularly Sampled Time Series,https://arxiv.org/abs/2101.10318
+2609.33279,references,2020,Out-of-Distribution Generalization via Risk Extrapolation (REx),https://arxiv.org/abs/2003.00688
+2609.33279,references,2019,Distributionally Robust Neural Networks for Group Shifts: On the Importance of Regularization for Worst-Case Generalization,https://arxiv.org/abs/1911.08731
+2609.33279,references,2019,Set Functions for Time Series,https://arxiv.org/abs/1909.12064
+2609.33279,references,2019,Invariant Risk Minimization,https://arxiv.org/abs/1907.02893
+2609.33279,references,2018,Deep learning for time series classification: a review,https://arxiv.org/abs/1809.04356
+2609.33279,references,2018,"The eICU Collaborative Research Database, a freely available multi-center database for critical care research",https://doi.org/10.1038/sdata.2018.178
+2609.33279,references,2018,Neural Ordinary Differential Equations,https://arxiv.org/abs/1806.07366
+2609.33279,references,2018,Domain Generalization with Adversarial Feature Learning,https://doi.org/10.1109/CVPR.2018.00566
+2609.33279,references,2018,BRITS: Bidirectional Recurrent Imputation for Time Series,https://arxiv.org/abs/1805.10572
+2609.33279,references,2017,mixup: Beyond Empirical Risk Minimization,https://arxiv.org/abs/1710.09412
+2609.33279,references,2017,Learning to Generalize: Meta-Learning for Domain Generalization,https://arxiv.org/abs/1710.03463
+2609.33279,references,2016,Geometric Deep Learning: Going beyond Euclidean data,https://arxiv.org/abs/1611.08097
+2609.33279,references,2016,Deep CORAL: Correlation Alignment for Deep Domain Adaptation,https://arxiv.org/abs/1607.01719
+2609.33279,references,2016,Recurrent Neural Networks for Multivariate Time Series with Missing Values,https://arxiv.org/abs/1606.01865
+2609.33279,references,2015,Learning to Diagnose with LSTM Recurrent Neural Networks,https://arxiv.org/abs/1511.03677
+2609.33279,references,2015,Domain-Adversarial Training of Neural Networks,https://arxiv.org/abs/1505.07818
+2609.33279,references,2012,Introducing a New Benchmarked Dataset for Activity Monitoring,https://doi.org/10.1109/ISWC.2012.13
+2609.33279,references,1995,Gaussian Processes for Regression,https://scholar.google.com/scholar?q=Gaussian+Processes+for+Regression
+2609.33279,references,1994,Neural Network Time Series: Forecasting of Financial Markets,https://www.semanticscholar.org/paper/e5af89e161a32b12b1a7cc7c9559f53e9a946216
+2609.33279,references,1991,Principles of Risk Minimization for Learning Theory,https://www.semanticscholar.org/paper/9642a175637a400b425f0ac0cb6a2b067cc8fe6b
+2609.33279,references,2019,Latent Ordinary Differential Equations for Irregularly-Sampled Time Series,https://www.semanticscholar.org/paper/d2eeec5bd43496c968f4b612cc3ede6d85c02a3d
+2609.33279,references,2019,"Statistical analysis with missing data , volume 793",https://scholar.google.com/scholar?q=Statistical+analysis+with+missing+data+%2C+volume+793
+2609.33279,references,2014,A Framework for the Analysis of Unevenly Spaced Time Series Data,https://www.semanticscholar.org/paper/bb307aa6671a5a65314d3a26fffa6c7ef48a3c86
+2609.33279,references,2013,A Public Domain Dataset for Human Activity Recognition using Smartphones,https://www.semanticscholar.org/paper/83de43bc849ad3d9579ccf540e6fe566ef90a58e
+2609.33279,references,,Benchmarks for out-of-distribution generalization in time series,https://scholar.google.com/scholar?q=Benchmarks+for+out-of-distribution+generalization+in+time+series
+2003.03828,citations,2026,Noise-floor-corrected complex residual polynomial network for specific emitter identification,https://doi.org/10.1016/j.phycom.2026.103454
+2003.03828,citations,2026,OrPoNet: An Interpretable and Scalable Neuralization of Polynomial Expansions,https://doi.org/10.1016/j.jcp.2026.115599
+2003.03828,citations,2026,Learning with Volterra Neural Networks: A System Theoretic Perspective,https://arxiv.org/abs/2609.01928
+2003.03828,citations,2026,Exact Algebraic Computation of Learning Coefficients for Two-Dimensional Singular Models,https://arxiv.org/abs/2608.20183
+2003.03828,citations,2026,Bern2Edge: A Neurosymbolic Compiler for Edge Deployment via Bernstein Polynomial Networks,https://arxiv.org/abs/2608.20497
+2003.03828,citations,2026,A Polynomial Architecture-Attribution Co-Design Framework for Exact Aumann-Shapley Attribution in GNNs,https://arxiv.org/abs/2607.21094
+2003.03828,citations,2026,Foundation Model RNAGAN Enhances Biomedical Insight of Nasopharyngeal Carcinoma Metastasis,https://doi.org/10.64898/2026.07.02.736240
+2003.03828,citations,2026,KVNN: Learnable Multi-Kernel Volterra Neural Networks,https://arxiv.org/abs/2604.15141
+2003.03828,citations,2026,PolySAE: Modeling Feature Interactions in Sparse Autoencoders via Polynomial Decoding,https://arxiv.org/abs/2602.01322
+2003.03828,citations,2025,Beyond Linear Probes: Dynamic Safety Monitoring for Language Models,https://arxiv.org/abs/2509.26238
+2003.03828,citations,2025,Identifiability of Deep Polynomial Neural Networks,https://arxiv.org/abs/2506.17093
+2003.03828,citations,2025,Unifying and Conquering Adversarial Attacks against Deep Face Recognition,https://doi.org/10.1109/FG61629.2025.11099392
+2003.03828,citations,2025,A Training Framework for Optimal and Stable Training of Polynomial Neural Networks,https://arxiv.org/abs/2505.11589
+2003.03828,citations,2025,Field-programmable photonic nonlinearity,https://doi.org/10.1038/s41566-025-01660-x
+2003.03828,citations,2025,Poly-MgNet: Polynomial Building Blocks in Multigrid-Inspired ResNets,https://arxiv.org/abs/2503.10594
+2003.03828,citations,2025,Polynomial Neural Networks for Improved AI Transparency: An Analysis of their Inherent Explainability (Operational Rationale) Capabilities,https://doi.org/10.1016/j.dche.2025.100230
+2003.03828,citations,2025,"Polynomial, trigonometric, and tropical activations",https://arxiv.org/abs/2502.01247
+2003.03828,citations,2024,Polynomial Composition Activations: Unleashing the Dynamics of Large Language Models,https://arxiv.org/abs/2411.03884
+2003.03828,citations,2024,Scalable Multi-Round Multi-Party Privacy-Preserving Neural Network Training,https://doi.org/10.1109/TIT.2024.3441509
+2003.03828,citations,2024,Padé-ResNet: Improving the Accuracy and Stability of Medical Image Classification,https://doi.org/10.1109/ICSP62129.2024.10846648
+2003.03828,citations,2024,Power-Softmax: Towards Secure LLM Inference over Encrypted Data,https://arxiv.org/abs/2410.09457
+2003.03828,citations,2024,Fuzzy Neural Networks That Change Their Configuration,https://doi.org/10.1134/S036176882470035X
+2003.03828,citations,2024,Tensor Polynomial Additive Model,https://arxiv.org/abs/2406.02980
+2003.03828,citations,2024,Polynomial-Augmented Neural Networks (PANNs) with Weak Orthogonality Constraints for Enhanced Function and PDE Approximation,https://arxiv.org/abs/2406.02336
+2003.03828,citations,2024,Polynormer: Polynomial-Expressive Graph Transformer in Linear Time,https://arxiv.org/abs/2403.01232
+2003.03828,citations,2024,Multilinear Mixture of Experts: Scalable Expert Specialization through Factorization,https://arxiv.org/abs/2402.12550
+2003.03828,citations,2024,Geometry of Polynomial Neural Networks,https://arxiv.org/abs/2402.00949
+2003.03828,citations,2024,Multilinear Operator Networks,https://arxiv.org/abs/2401.17992
+2003.03828,citations,2023,QuadraNet: Improving High-Order Neural Interaction Efficiency with Hardware-Aware Quadratic Neural Networks,https://arxiv.org/abs/2311.17956
+2003.03828,citations,2023,Converting Transformers to Polynomial Form for Secure Inference Over Homomorphic Encryption,https://arxiv.org/abs/2311.08610
+2003.03828,citations,2023,Formal Synthesis of Neural Barrier Certificates for Continuous Systems via Counterexample Guided Learning,https://doi.org/10.1145/3609125
+2003.03828,citations,2023,A Novel Convolutional Neural Network Architecture with a Continuous Symmetry,https://arxiv.org/abs/2308.01621
+2003.03828,citations,2023,The Deep Arbitrary Polynomial Chaos Neural Network or how Deep Artificial Neural Networks could benefit from Data-Driven Homogeneous Chaos Theory,https://arxiv.org/abs/2306.14753
+2003.03828,citations,2023,Improving the Transferability of Adversarial Attacks through Experienced Precise Nesterov Momentum,https://doi.org/10.1109/IJCNN54540.2023.10191329
+2003.03828,citations,2023,Connections Between Pairs of Filters Improve the Accuracy of Convolutional Neural Networks,https://arxiv.org/abs/2606.13736
+2003.03828,citations,2023,Training Large Scale Polynomial CNNs for E2E Inference over Homomorphic Encryption,https://arxiv.org/abs/2304.14836
+2003.03828,citations,2023,Tackling Face Verification Edge Cases: In-Depth Analysis and Human-Machine Fusion Approach,https://arxiv.org/abs/2304.08134
+2003.03828,citations,2023,"Linear Complexity Self-Attention With <inline-formula><tex-math notation=""LaTeX"">$3{\mathrm{rd}}$</tex-math><alternatives><mml:math><mml:mrow><mml:mn>3</mml:mn><mml:mi> rd </mml:mi></mml:mrow></mml:math><inline-graphic xlink:href=""babiloni-ieq1-3231971.gif""/></alternatives></inline-formula> Order Po",https://doi.org/10.1109/TPAMI.2022.3231971
+2003.03828,citations,2023,Polynomial Neural Fields for Subband Decomposition and Manipulation,https://arxiv.org/abs/2302.04862
+2003.03828,citations,2023,Tensor Networks Meet Neural Networks: A Survey,https://arxiv.org/abs/2302.09019
+2003.03828,citations,2022,On the Ability of Graph Neural Networks to Model Interactions Between Vertices,https://arxiv.org/abs/2211.16494
+2003.03828,citations,2022,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://arxiv.org/abs/2209.07736
+2003.03828,citations,2022,On the Study of Sample Complexity for Polynomial Neural Networks,https://arxiv.org/abs/2207.08896
+2003.03828,citations,2022,Adversarial Audio Synthesis with Complex-valued Polynomial Networks,https://arxiv.org/abs/2206.06811
+2003.03828,citations,2022,Scalable Interpretability via Polynomials,https://arxiv.org/abs/2205.14108
+2003.03828,citations,2022,Recent advances on loss functions in deep learning for computer vision,https://doi.org/10.1016/j.neucom.2022.04.127
+2003.03828,citations,2022,Quadratic Neuron-Empowered Heterogeneous Autoencoder for Unsupervised Anomaly Detection,https://arxiv.org/abs/2204.01707
+2003.03828,citations,2022,QuadraLib: A Performant Quadratic Neural Network Library for Architecture Optimization and Design Exploration,https://arxiv.org/abs/2204.01701
+2003.03828,citations,2022,The Spectral Bias of Polynomial Neural Networks,https://arxiv.org/abs/2202.13473
+2003.03828,citations,2022,An improved approach towards biometric face recognition using artificial neural network,https://doi.org/10.1007/s11042-021-11721-2
+2003.03828,citations,2022,L0 structure-prior assisted blur-intensity aware efficient video deblurring,https://doi.org/10.1016/j.neucom.2022.02.013
+2003.03828,citations,2022,FP-nets as novel deep networks inspired by vision,https://doi.org/10.1167/jov.22.1.8
+2003.03828,citations,2022,Research on recognition of painted faces,https://doi.org/10.1117/1.JEI.31.1.013005
+2003.03828,citations,2021,Tensor Component Analysis for Interpreting the Latent Space of GANs,https://arxiv.org/abs/2111.11736
+2003.03828,citations,2021,Poly-NL: Linear Complexity Non-local Layers with Polynomials,https://arxiv.org/abs/2107.02859
+2003.03828,citations,2021,3D human tongue reconstruction from single “in-the-wild” images,https://arxiv.org/abs/2106.12302
+2003.03828,citations,2021,Personalizing Pre-trained Models,https://arxiv.org/abs/2106.01499
+2003.03828,citations,2021,Optimal Load Balancing in Cloud using ANFIS and MGWO based Polynomial Neural Network,https://doi.org/10.21203/RS.3.RS-529618/V1
+2003.03828,citations,2021,Polynomial degree reduction in the L2-norm on a symmetric interval for the canonical basis,https://arxiv.org/abs/2105.07258
+2003.03828,citations,2021,Tensor Methods in Computer Vision and Deep Learning,https://arxiv.org/abs/2107.03436
+2003.03828,citations,2021,Adaptive Neuro Fuzzy Interference and PNN Memory Based Grey Wolf Optimization Algorithm for Optimal Load Balancing,https://doi.org/10.1007/s11277-021-08400-8
+2003.03828,citations,2021,Polynomial Trajectory Predictions for Improved Learning Performance,https://arxiv.org/abs/2101.12616
+2003.03828,citations,2020,Numerical Calabi-Yau metrics from holomorphic networks,https://arxiv.org/abs/2012.04797
+2003.03828,citations,2020,NAPS: Non-adversarial polynomial synthesis,https://doi.org/10.1016/j.patrec.2020.11.006
+2003.03828,citations,2020,Unsupervised Controllable Generation with Self-Training,https://arxiv.org/abs/2007.09250
+2003.03828,citations,2020,RoCGAN: Robust Conditional GAN,https://doi.org/10.1007/s11263-020-01348-5
+2003.03828,citations,2020,Deep Polynomial Neural Networks,https://arxiv.org/abs/2006.13026
+2003.03828,citations,2025,Secure Biometric Verification in the Presence of Malicious Adversaries,https://doi.org/10.1109/ACCESS.2024.3522859
+2003.03828,citations,2025,Compressive single-pixel imaging with low-order nonlinear neural networks,https://doi.org/10.3788/ai.2025.10007
+2003.03828,citations,2024,HyResPINNs: Adaptive Hybrid Residual Networks for Learning Optimal Combinations of Neural and RBF Components for Physics-Informed Modeling,https://doi.org/10.48550/arXiv.2410.03573
+2003.03828,citations,2023,Quadratic Residual Multiplicative Filter Neural Networks for Efficient Approximation of Complex Sensor Signals,https://doi.org/10.1109/ACCESS.2023.3297724
+2003.03828,citations,2022,Open-Source Face Recognition Frameworks: A Review of the Landscape,https://www.semanticscholar.org/paper/34e7dd1691c656f40ad348ed7ee57d428803dba9
+2003.03828,citations,2022,Heterogeneous Autoencoder Empowered by Quadratic Neurons,https://doi.org/10.48550/arXiv.2204.01707
+2003.03828,citations,2021,Applications of Geometric Deep Learning to Flight Dynamics Modelling,https://www.semanticscholar.org/paper/5eff865e666eb3d9bd4dbd104996040287b6dc12
+2003.03828,citations,,H Y R ES PINN S : H YBRID R ESIDUAL N ETWORKS FOR A DAPTIVE N EURAL AND RBF I NTEGRATION IN S OLVING PDE S,https://www.semanticscholar.org/paper/5f969a00e708786b88a9f52bb4a196826aff9845
+2107.02859,citations,2026,Learning heat: High-fidelity experimental and Koo–Kleinstreuer–Li thermal conductivity predictions in nanofluids via advanced data augmentation and metaheuristic search,https://doi.org/10.1016/j.icheatmasstransfer.2025.110022
+2107.02859,citations,2026,PolySAE: Modeling Feature Interactions in Sparse Autoencoders via Polynomial Decoding,https://arxiv.org/abs/2602.01322
+2107.02859,citations,2024,Architecture Design: From Neural Networks to Foundation Models,https://doi.org/10.1109/DSAA61799.2024.10722783
+2107.02859,citations,2024,Multilinear Operator Networks,https://arxiv.org/abs/2401.17992
+2107.02859,citations,2023,Regularization of polynomial networks for image recognition,https://arxiv.org/abs/2303.13896
+2107.02859,citations,2022,The Spectral Bias of Polynomial Neural Networks,https://arxiv.org/abs/2202.13473
+2107.02859,citations,2021,Improving Face-Based Age Estimation With Attention-Based Dynamic Patch Fusion,https://arxiv.org/abs/2112.10167
+2107.02859,citations,2025,Polynomial and Differential Networks for End-to-End Autonomous Driving,https://doi.org/10.1109/ACCESS.2025.3562666
+2202.13473,citations,2026,PRISM: Geometry-Aware Adaptation for Cross-Modal Retrieval under Distribution Shift,https://doi.org/10.1145/3799682.3840876
+2202.13473,citations,2026,RGDM: Robust Graph Diffusion Model,https://arxiv.org/abs/2611.04146
+2202.13473,citations,2026,Gradient Descent with Projection Finds Over-Parameterized Neural Networks for Learning Low-Degree Polynomials with Nearly Minimax Optimal Rate,https://arxiv.org/abs/2603.21062
+2202.13473,citations,2025,Shallow Neural Networks Learn Low-Degree Spherical Polynomials with Feature Learning by Learnable Channel Attention,https://arxiv.org/abs/2512.20562
+2202.13473,citations,2025,HOPE: Enhanced Position Image Priors via High-Order Implicit Representations,https://doi.org/10.1109/TIP.2025.3607582
+2202.13473,citations,2025,Is the Frequency Principle always valid?,https://arxiv.org/abs/2508.17323
+2202.13473,citations,2025,Identifiability of Deep Polynomial Neural Networks,https://arxiv.org/abs/2506.17093
+2202.13473,citations,2025,"Hadamard Product in Deep Learning: Introduction, Advances and Challenges",https://arxiv.org/abs/2504.13112
+2202.13473,citations,2024,Learnable Activation Functions in Physics-Informed Neural Networks for Solving Partial Differential Equations,https://arxiv.org/abs/2411.15111
+2202.13473,citations,2024,Fast Training of Sinusoidal Neural Fields via Scaling Initialization,https://arxiv.org/abs/2410.04779
+2202.13473,citations,2024,Architecture Design: From Neural Networks to Foundation Models,https://doi.org/10.1109/DSAA61799.2024.10722783
+2202.13473,citations,2024,PNeRV: A Polynomial Neural Representation for Videos,https://arxiv.org/abs/2406.19299
+2202.13473,citations,2024,HOIN: High-Order Implicit Neural Representations,https://arxiv.org/abs/2404.14674
+2202.13473,citations,2024,"Robust NAS under adversarial training: benchmark, theory, and beyond",https://arxiv.org/abs/2403.13134
+2202.13473,citations,2024,Neural Redshift: Random Networks are not Random Functions,https://arxiv.org/abs/2403.02241
+2202.13473,citations,2024,Graph Contrastive Learning with Low-Rank Regularization and Low-Rank Attention for Noisy Node Classification,https://arxiv.org/abs/2402.09600
+2202.13473,citations,2023,Random Polynomial Neural Networks: Analysis and Design,https://doi.org/10.1109/TNNLS.2023.3288577
+2202.13473,citations,2023,Deep ReLU Networks Have Surprisingly Simple Polytopes,https://arxiv.org/abs/2305.09145
+2202.13473,citations,2023,Regularization of polynomial networks for image recognition,https://arxiv.org/abs/2303.13896
+2202.13473,citations,2023,"Linear Complexity Self-Attention With <inline-formula><tex-math notation=""LaTeX"">$3{\mathrm{rd}}$</tex-math><alternatives><mml:math><mml:mrow><mml:mn>3</mml:mn><mml:mi> rd </mml:mi></mml:mrow></mml:math><inline-graphic xlink:href=""babiloni-ieq1-3231971.gif""/></alternatives></inline-formula> Order Po",https://doi.org/10.1109/TPAMI.2022.3231971
+2202.13473,citations,2023,Polynomial Neural Fields for Subband Decomposition and Manipulation,https://arxiv.org/abs/2302.04862
+2202.13473,citations,2022,Spectral Regularization Allows Data-frugal Learning over Combinatorial Spaces,https://arxiv.org/abs/2210.02604
+2202.13473,citations,2022,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://arxiv.org/abs/2209.07736
+2202.13473,citations,2022,Sound and Complete Verification of Polynomial Networks,https://arxiv.org/abs/2209.07235
+2202.13473,citations,2022,On the Study of Sample Complexity for Polynomial Neural Networks,https://arxiv.org/abs/2207.08896
+2202.13473,citations,2021,NN2Poly: A Polynomial Representation for Deep Feed-Forward Artificial Neural Networks,https://arxiv.org/abs/2112.11397
+2202.13473,citations,2025,Shallow Neural Networks Learn Low-Degree Spherical Polynomials with Learnable Channel Attention,https://doi.org/10.48550/arXiv.2512.20562
+2202.13473,citations,2025,Element-wise Multiplicative Operations in Neural Architectures: A Comprehensive Survey of the Hadamard Product,https://doi.org/10.36227/techrxiv.174680987.78156088/v1
+2202.13473,citations,2025,From Gating to Attention: The Ubiquity of the Hadamard Product in Deep Learning,https://doi.org/10.36227/techrxiv.174612239.92481002/v1
+2202.13473,citations,2023,Quadratic Residual Multiplicative Filter Neural Networks for Efficient Approximation of Complex Sensor Signals,https://doi.org/10.1109/ACCESS.2023.3297724
+2209.07736,citations,2026,Machine learning we can trust: tensor algebra and the design of reliable foundation models,https://doi.org/10.1002/aaai.70095
+2209.07736,citations,2026,Stage-Sensitive Risk Structure Analysis in Construction Digital Transformation: An Unsupervised Learning-Enhanced DEMATEL–ISM Framework,https://doi.org/10.3390/buildings16122386
+2209.07736,citations,2026,A knowledge guided hyperdimensional computing framework for culturally compliant fashion design,https://doi.org/10.1007/s10791-026-10208-8
+2209.07736,citations,2026,"Super High Capacity of Lithium Battery Silicon–Carbon Anode over 6,500 mAh g−1",https://doi.org/10.34133/research.1179
+2209.07736,citations,2025,Discrete Finite-Time Convergent Neurodynamics Approach for Precise Grasping of Multi-Finger Robotic Hand,https://doi.org/10.3390/math13233823
+2209.07736,citations,2025,Physics-informed neural network with pretraining optimization for ocean acoustic field predictiona).,https://doi.org/10.1121/10.0039871
+2209.07736,citations,2025,Super high capacity of silicon carbon anode over 6500 mAh g-1 for lithium battery,https://arxiv.org/abs/2507.02704
+2209.07736,citations,2025,Learning-enabled Polynomial Lyapunov Function Synthesis via High-Accuracy Counterexample-Guided Framework,https://doi.org/10.1109/CVPR52734.2025.00961
+2209.07736,citations,2025,"Hadamard Product in Deep Learning: Introduction, Advances and Challenges",https://arxiv.org/abs/2504.13112
+2209.07736,citations,2024,Learnable Activation Functions in Physics-Informed Neural Networks for Solving Partial Differential Equations,https://arxiv.org/abs/2411.15111
+2209.07736,citations,2024,Polynomial Neural Barrier Certificate Synthesis of Hybrid Systems via Counterexample Guidance,https://doi.org/10.1109/TCAD.2024.3447226
+2209.07736,citations,2024,Architecture Design: From Neural Networks to Foundation Models,https://doi.org/10.1109/DSAA61799.2024.10722783
+2209.07736,citations,2024,The Extrapolation Power of Implicit Models,https://arxiv.org/abs/2407.14430
+2209.07736,citations,2024,Comparing Spectral Bias and Robustness For Two-Layer Neural Networks: SGD vs Adaptive Random Fourier Features,https://arxiv.org/abs/2402.00332
+2209.07736,citations,2023,Deep Neural Networks Tend To Extrapolate Predictably,https://arxiv.org/abs/2310.00873
+2209.07736,citations,2023,TMPNN: High-Order Polynomial Regression Based on Taylor Map Factorization,https://arxiv.org/abs/2307.16105
+2209.07736,citations,2023,Regularization of polynomial networks for image recognition,https://arxiv.org/abs/2303.13896
+2209.07736,citations,2023,"Linear Complexity Self-Attention With <inline-formula><tex-math notation=""LaTeX"">$3{\mathrm{rd}}$</tex-math><alternatives><mml:math><mml:mrow><mml:mn>3</mml:mn><mml:mi> rd </mml:mi></mml:mrow></mml:math><inline-graphic xlink:href=""babiloni-ieq1-3231971.gif""/></alternatives></inline-formula> Order Po",https://doi.org/10.1109/TPAMI.2022.3231971
+2209.07736,citations,2023,Quadratic Residual Multiplicative Filter Neural Networks for Efficient Approximation of Complex Sensor Signals,https://doi.org/10.1109/ACCESS.2023.3297724
+2401.17992,citations,2026,TESSAL: Chain Tensor-Sketched Deep Analytic Continual Learning,https://arxiv.org/abs/2611.36006
+2401.17992,citations,2026,Activation-Free Backbones for Image Recognition: Polynomial Alternatives within MetaFormer-Style Vision Models,https://arxiv.org/abs/2605.20839
+2401.17992,citations,2026,On the Role of Depth in the Expressivity of RNNs,https://arxiv.org/abs/2604.02201
+2401.17992,citations,2025,Unified Spatiotemporal Physics-Informed Learning (USPIL): A Framework for Modeling Complex Predator-Prey Dynamics,https://arxiv.org/abs/2509.13425
+2401.17992,citations,2025,Canonical Latent Representations in Conditional Diffusion Models,https://arxiv.org/abs/2506.09955
+2401.17992,citations,2025,Low-Rank Adaptation in Multilinear Operator Networks for Security-Preserving Incremental Learning,https://doi.org/10.1109/CVPR52734.2025.02267
+2401.17992,citations,2025,A Probabilistic Neuro-symbolic Layer for Algebraic Constraint Satisfaction,https://arxiv.org/abs/2503.19466
+2401.17992,citations,2025,Deep Tree Tensor Networks,https://arxiv.org/abs/2502.09928
+2401.17992,citations,2024,A Real-Time Downhole Fluid Identification System Empowered by Efficient Quadratic Neural Network,https://doi.org/10.3390/electronics13245021
+2401.17992,citations,2024,Architecture Design: From Neural Networks to Foundation Models,https://doi.org/10.1109/DSAA61799.2024.10722783
+2401.17992,citations,2024,PNeRV: A Polynomial Neural Representation for Videos,https://arxiv.org/abs/2406.19299
+2401.17992,citations,2024,AdaNCA: Neural Cellular Automata As Adaptors For More Robust Vision Transformer,https://arxiv.org/abs/2406.08298
+2401.17992,citations,2024,A Tensor Decomposition Perspective on Second-order RNNs,https://arxiv.org/abs/2406.05045
+2401.17992,citations,2024,Polynomial-Augmented Neural Networks (PANNs) with Weak Orthogonality Constraints for Enhanced Function and PDE Approximation,https://arxiv.org/abs/2406.02336
+2401.17992,citations,2024,SpiralMLP: A Lightweight Vision MLP Architecture,https://arxiv.org/abs/2404.00648
+2405.19201,citations,2026,Mult-Domain Discrete Graph Generation,https://arxiv.org/abs/2611.38253
+2405.19201,citations,2026,A Mechanistic Study of Algorithmic Generalization in Diffusion Models on Modular Arithmetic,https://arxiv.org/abs/2604.17673
+2405.19201,citations,2026,Making Reconstruction FID Predictive of Diffusion Generation FID,https://arxiv.org/abs/2603.05630
+2405.19201,citations,2025,Mitigating Diffusion Model Hallucinations with Dynamic Guidance,https://arxiv.org/abs/2510.05356
+2405.19201,citations,2025,Concept Reachability in Diffusion Models: Beyond Dataset Constraints,https://arxiv.org/abs/2505.19313
+2405.19201,citations,2025,Image Interpolation with Score-based Riemannian Metrics of Diffusion Models,https://arxiv.org/abs/2504.20288
+2405.19201,citations,2024,PDDM: IP Image Design via Diffusion Model,https://doi.org/10.1109/ICDSCA63855.2024.10859800
+2405.19201,citations,2026,Grokking of Diffusion Models: Case Study on Modular Addition,https://doi.org/10.48550/arXiv.2604.17673
+2407.14430,citations,2025,Bridging Equivariant GNNs and Spherical CNNs for Structured Physical Domains,https://doi.org/10.52202/085713-5508
+2504.13112,citations,2026,No-reference quality assessment of neural-assisted reconstruction in Hadamard-based single-pixel imaging,https://doi.org/10.1016/j.optcom.2026.133717
+2504.13112,citations,2026,Urolithiasis detection based on data fusion of laser-induced breakdown spectroscopy and fourier transform infrared spectroscopy.,https://doi.org/10.1016/j.saa.2026.128759
+2504.13112,citations,2026,Evolution of cooperation in public goods games on temporal higher‑order networks driven by utility and degree vectors,https://doi.org/10.1016/j.ipm.2026.104713
+2504.13112,citations,2026,Resilient Concurrent Causal Discovery for Topological Event Sequences,https://arxiv.org/abs/2608.21815
+2504.13112,citations,2026,Development of adaptive activation functions with curvature and range modulation for abstract image feature learning in complex CNNs for cross-domain applications,https://doi.org/10.1371/journal.pone.0355613
+2504.13112,citations,2026,Quatnet: an interest propagation recommendation model using quaternion-based knowledge graph embedding representation,https://doi.org/10.1186/s40537-026-01509-2
+2504.13112,citations,2026,FocalVulNORM: Focal Attention for Normatively Conditioned Vulnerability Repair with Multi-Task Verification,https://doi.org/10.3390/app16136752
+2504.13112,citations,2026,Advancing remote sensing image interpretation through foundation model composition,https://doi.org/10.1080/2150704X.2026.2693605
+2504.13112,citations,2026,Quantum element-wise transforms,https://arxiv.org/abs/2606.06456
+2504.13112,citations,2026,LViM: Language-Infused Visual Mamba for apple leaf pests and diseases precise segmentation in complex environments,https://doi.org/10.1016/j.plaphe.2026.100236
+2504.13112,citations,2026,A knowledge guided hyperdimensional computing framework for culturally compliant fashion design,https://doi.org/10.1007/s10791-026-10208-8
+2504.13112,citations,2026,Activation-Free Backbones for Image Recognition: Polynomial Alternatives within MetaFormer-Style Vision Models,https://arxiv.org/abs/2605.20839
+2504.13112,citations,2026,Clinical oriented automatic rating lung diseases with lung ultrasound videos,https://doi.org/10.1016/j.bspc.2026.109462
+2504.13112,citations,2026,Multimodal sentiment analysis with temporal semantics self-supervised multi-task learning and single-modality label generation,https://doi.org/10.1016/j.eswa.2026.132863
+2504.13112,citations,2026,Positivity of a Hadamard Product,https://arxiv.org/abs/2604.19602
+2504.13112,citations,2026,GEM3D-CIM: General Purpose Matrix Computation Using 3-D-Integrated SRAM--eDRAM Hybrid Compute-In-Memory-on-Memory Architecture,https://arxiv.org/abs/2604.13969
+2504.13112,citations,2026,Intelligent recognition of abnormal working conditions in pipe networks based on multimodal information fusion,https://doi.org/10.1117/12.3111309
+2504.13112,citations,2026,Intelligent prediction of post-seismic debris flow source volumes: a physics-informed generative deep learning framework,https://doi.org/10.1080/17499518.2026.2651228
+2504.13112,citations,2026,PolySAE: Modeling Feature Interactions in Sparse Autoencoders via Polynomial Decoding,https://arxiv.org/abs/2602.01322
+2504.13112,citations,2026,Collaborative characterization of sub-salt carbonate fractures using LightGEUnet and seismic frequency division: A case study of the Eastern Amu Darya Right Bank,https://doi.org/10.1016/j.jappgeo.2025.106013
+2504.13112,citations,2026,A coupled failure mode and effects analysis method for hardware-software failure interactions in embedded systems of intelligent equipment,https://doi.org/10.1016/j.ress.2025.112184
+2504.13112,citations,2026,A Hybrid Model with Quantum Feature Map Based on CNN and Vision Transformer for Clinical Support in Diagnosis of Acute Appendicitis,https://doi.org/10.3390/biomedicines14010183
+2504.13112,citations,2026,Configurable physics-informed operator network for real-time multi-scenario hydrodynamics in river networks,https://doi.org/10.1016/j.jhydrol.2026.135042
+2504.13112,citations,2025,Spectral radius inequalities for generalized Hadamard products of exponentiated nonnegative matrices,https://doi.org/10.1186/s13660-025-03424-1
+2504.13112,citations,2025,A novel spatiotemporal Fourier neural operator for dynamic wake prediction,https://doi.org/10.1016/j.energy.2025.139233
+2504.13112,citations,2025,Digital-Driven New Quality Productivity and Its Impact on Supply Chain Resilience: A Complex Network Approach Integrating the Hadamard Product,https://doi.org/10.3390/app152011193
+2504.13112,citations,2025,HadaSmileNet: Hadamard Fusion of Handcrafted and Deep-Learning Features for Enhancing Facial Emotion Recognition of Genuine Smiles,https://arxiv.org/abs/2509.18550
+2504.13112,citations,2025,LSTM-Based Traffic Prediction for 5G Mobile Network Operator,https://doi.org/10.23919/softcom66362.2025.11197406
+2504.13112,citations,2025,LFA-Net: A Lightweight Network with LiteFusion Attention for Retinal Vessel Segmentation,https://arxiv.org/abs/2509.21738
+2504.13112,citations,2025,Improved spectral radius bounds for Schur product via trace and non-diagonal elements,https://doi.org/10.1088/1742-6596/3119/1/012007
+2504.13112,citations,2025,Text-conditioned State Space Model For Domain-generalized Change Detection Visual Question Answering,https://arxiv.org/abs/2508.08974
+2504.13112,citations,2025,Visual Attention Fusion Network (VAFNet): Bridging Bottom-Up and Top-Down Features in Infrared and Visible Image Fusion,https://doi.org/10.3390/sym17071104
+2504.13112,citations,2025,An Enhanced YOLOv11-Based Approach for Pavement Distress Detection via Multi-Scal Feature Fusion and Adaptive Learning,https://doi.org/10.1109/ISCTT66403.2025.11137827
+2504.13112,citations,2025,Expressive yet Efficient Feature Expansion with Adaptive Cross-Hadamard Products,https://arxiv.org/abs/2505.22226
+2504.13112,citations,2025,Towards Interpretability Without Sacrifice: Faithful Dense Layer Decomposition with Mixture of Decoders,https://arxiv.org/abs/2505.21364
+2504.13112,citations,2025,Hadamax Encoding: Elevating Performance in Model-Free Atari,https://arxiv.org/abs/2505.15345
+2504.13112,citations,2027,Data-Driven Robust Resource Allocation for V2X Communications With Uncertain Channels,https://doi.org/10.1109/TWC.2026.3762753
+2504.13112,citations,2026,PANDORA: Lightweight Adversarial Defense for Edge IoT using Uncertainty-Aware Metric Learning,https://doi.org/10.14722/ndss.2026.240713
+2504.13112,citations,2026,Text-Embedded Domain-Generalized State Space Model for the Visual Question Answering of SAR Images,https://doi.org/10.1109/LGRS.2026.3726964
+2504.13112,citations,2025,Comparison of selected production scheduling methods in flow systems,https://doi.org/10.53052/9788367652506.09
+2504.13112,citations,,Understanding and inverse design of implicit bias in stochastic learning: a geometric perspective,https://www.semanticscholar.org/paper/8584d2dd5e1cc5bb9d03ddd5a15231418239c31b
+2510.05356,citations,2026,AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration,https://arxiv.org/abs/2612.37562
+2510.05356,citations,2026,Standard Evaluation Metrics for Generative Image Models Do Not Isolate and May Reward Hallucinations,https://arxiv.org/abs/2612.34588
+2510.05356,citations,2026,Unified Backbone Refinement for Diffusion Models via Internal-Latent Analysis,https://arxiv.org/abs/2607.09753
+2510.05356,citations,2026,Score-Control for Hallucination Reduction in Diffusion Models,https://arxiv.org/abs/2606.00377
+2510.05356,citations,2026,Local Intrinsic Dimension Unveils Hallucinations in Diffusion Models,https://arxiv.org/abs/2605.05026
+2510.05356,citations,2026,Understanding Hallucinations in Large Visual and Language Models,https://doi.org/10.1145/3811409
+2510.05356,citations,2026,VIGIL: Tackling Hallucination Detection in Image Recontextualization,https://arxiv.org/abs/2602.14633
+2605.20839,citations,2026,LOL: A Lightweight Vision Backbone with Overview-Guided Context Integration,https://arxiv.org/abs/2612.11260
+B38,citations,2026,High-Order Interaction and Low-Order Parallelization of Features Fusion with Novel Mamba-UNet Architecture for Medical Image Segmentation,https://doi.org/10.1109/JAS.2026.125720
+B38,citations,2025,A DeBERTa-BiLSTM-Self-Attention Based Ensemble Model for Sentiment Analysis,https://doi.org/10.1109/IICSPI66775.2025.11438019
+B38,citations,2023,Which Transformer to Favor: A Comparative Analysis of Efficiency in Vision Transformers,https://arxiv.org/abs/2308.09372

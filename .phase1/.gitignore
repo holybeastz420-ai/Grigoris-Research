@@ -1,0 +1,13 @@
+*
+!.gitignore
+!reading.py
+!search.py
+!reading-notes.psv
+!author-records.csv
+!search-log.csv
+!search-hits.csv
+!citation-log.csv
+!citation-hits.csv
+!github-results.csv
+!source-log.csv
+!query_urls.py

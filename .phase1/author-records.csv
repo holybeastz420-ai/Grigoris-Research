@@ -1,0 +1,444 @@
+source,local_index,source_year_or_creation,title,url,venue_or_label
+Scholar,0,2015,The first facial landmark tracking in-the-wild challenge: Benchmark and results,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:u5HHmVD_uO8C,"Proceedings of the IEEE international conference on computer vision …, 2015"
+Scholar,1,2021,Tensor methods in computer vision and deep learning,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:4DMP91E08xMC,"Proceedings of the IEEE 109 (5), 863-890, 2021"
+Scholar,2,2019,Robust Conditional Generative Adversarial Networks,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:3fE2CSJIrl8C,"International Conference on Learning Representations (ICLR), 2019"
+Scholar,3,2021,Deep Polynomial Neural Networks,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:Zph67rFs4hoC,"IEEE Transactions on Pattern Analysis and Machine Intelligence (PAMI), 2021"
+Scholar,4,2017,The menpo facial landmark localisation challenge,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:UeHWp8X0CEIC,"IEEE Conference on Computer Vision and Pattern Recognition-Workshops (CVPRW) 1, 2017"
+Scholar,5,2017,"A Comprehensive Performance Evaluation of Deformable Face Tracking"" In-the-Wild""",https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:2osOgNQ5qMEC,"International Journal of Computer Vision (IJCV), 2017"
+Scholar,6,2019,The menpo benchmark for multi-pose 2d and 3d facial landmark localisation and tracking,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:hqOjcs7Dif8C,"International Journal of Computer Vision 127 (6), 599-624, 2019"
+Scholar,7,2020,nets: Deep Polynomial Neural Networks,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:MXK_kJrjxJIC,"CVPR, 2020"
+Scholar,8,2015,Offline deformable face tracking in arbitrary videos,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:u-x6o8ySG0sC,"Proceedings of the IEEE international conference on computer vision …, 2015"
+Scholar,9,2024,Revisiting character-level adversarial attacks for language models,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:fPk4N6BV_jEC,"ICML'24, 2024"
+Scholar,10,2025,"Hadamard product in deep learning: Introduction, advances and challenges",https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:abG-DnoFyZgC,"IEEE Transactions on Pattern Analysis and Machine Intelligence 47 (8), 6531-6549, 2025"
+Scholar,11,2020,RoCGAN: Robust Conditional GAN,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:Wp0gIr-vW9MC,"International Journal of Computer Vision 128 (10), 2665-2683, 2020"
+Scholar,12,2018,The 3d menpo facial landmark tracking challenge,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:Tyk-4Ss8FVUC,"Institute of Electrical and Electronics Engineers, 2018"
+Scholar,13,2024,Leveraging the context through multi-round interactions for jailbreaking attacks,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:O3NaXMp0MMsC,"arXiv preprint arXiv:2402.09177, 2024"
+Scholar,14,2024,Multilinear mixture of experts: Scalable expert specialization through factorization,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:NaGl4SEjCO4C,"Advances in Neural Information Processing Systems 37, 53022-53063, 2024"
+Scholar,15,2017,Deep face deblurring,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:qjMakFHDy7sC,"2017 IEEE Conference on Computer Vision and Pattern Recognition Workshops …, 2017"
+Scholar,16,2022,Augmenting Deep Classifiers with Polynomial Neural Networks,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:_kc_bZDykSQC,"ECCV'22, 2022"
+Scholar,17,2022,The Spectral Bias of Polynomial Neural Networks,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:IWHjjKOFINEC,"10th International Conference on Learning Representations (ICLR), 2022"
+Scholar,18,2019,Motion deblurring of faces,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:YsMSGLbcyi4C,"International journal of computer vision 127 (6), 801-823, 2019"
+Scholar,19,2022,"Robustness in deep learning: The good (width), the bad (depth), and the ugly (initialization)",https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:hFOr9nPyWt4C,"Advances in Neural Information Processing Systems (NeurIPS), 2022"
+Scholar,20,2022,Generalization Properties of NAS under Activation and Skip Connection Search,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:-f6ydRqryjwC,"Advances in Neural Information Processing Systems (NeurIPS), 2022"
+Scholar,21,2023,Regularization of polynomial networks for image recognition,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:TFP_iSt0sucC,"CVPR'23, 2023"
+Scholar,22,2022,Mimicme: A large scale diverse 4d database for facial expression analysis,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:iH-uZ7U-co4C,"European Conference on Computer Vision, 467-484, 2022"
+Scholar,23,2021,Poly-NL: Linear Complexity Non-Local Layers With 3rd Order Polynomials,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:QIV2ME_5wuYC,"IEEE/CVF International Conference on Computer Vision (ICCV), 10518-10528, 2021"
+Scholar,24,2019,Polygan: High-order polynomial generators,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:5nxA0vEk-isC,"arXiv preprint arXiv:1908.06571, 2019"
+Scholar,25,2024,Multilinear Operator Networks,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:GnPB-g6toBAC,"International Conference on Learning Representations (ICLR), 2024, 2024"
+Scholar,26,2025,Everything everywhere all at once: Llms can in-context learn multiple tasks in superposition,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:yD5IFk8b50cC,"International Conference on Machine Learning, 2025, 2025"
+Scholar,27,2023,On the convergence of encoder-only shallow transformers,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:M3NEmzRMIkIC,"Advances in Neural Information Processing Systems (NeurIPS), 2023, 2023"
+Scholar,28,2023,Benign overfitting in deep neural networks under lazy training,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:isC4tDSrTZIC,"International Conference on Machine Learning, 43105-43128, 2023"
+Scholar,29,2024,Rest: Efficient and accelerated eeg seizure analysis through residual state updates,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:u_35RYKgDlwC,"International Conference on Machine Learning, 2024, 2024"
+Scholar,30,2022,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:4JMBOYKVnBMC,"Advances in Neural Information Processing Systems (NeurIPS), 2022"
+Scholar,31,2021,Conditional generation using polynomial expansions,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:dhFuZR0502QC,"Advances in Neural Information Processing Systems 34, 28390-28404, 2021"
+Scholar,32,2020,Multilinear Latent Conditioning for Generating Unseen Attribute Combinations,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:aqlVkmm33-oC,"Proceedings of the 37th International Conference on Machine Learning (ICML), 2020"
+Scholar,33,2023,Maximum Independent Set: Self-Training through Dynamic Programming,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:maZDTaKrznsC,"Advances in Neural Information Processing Systems (NeurIPS), 2023, 2023"
+Scholar,34,2023,Linear Complexity Self-Attention With Order Polynomials,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:bEWYMUwI8FkC,"IEEE Transactions on Pattern Analysis and Machine Intelligence 45 (11 …, 2023"
+Scholar,35,2025,Corrective diffusion language models,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:UxriW0iASnsC,"arXiv preprint arXiv:2512.15596, 2025"
+Scholar,36,2024,"Robust NAS under adversarial training: benchmark, theory, and beyond",https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:SeFeTyx0c_EC,"International Conference on Learning Representations (ICLR), 2024, 2024"
+Scholar,37,2024,Efficient local linearity regularization to overcome catastrophic overfitting,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:hMod-77fHWUC,"International Conference on Learning Representations (ICLR), 2024, 2024"
+Scholar,38,2023,Federated learning under covariate shifts with generalization guarantees,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:JV2RwH3_ST0C,"arXiv preprint arXiv:2306.05325, 2023"
+Scholar,39,2022,Controlling the complexity and lipschitz constant improves polynomial nets,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:qUcmZB5y_30C,"10th International Conference on Learning Representations (ICLR), 2022"
+Scholar,40,2025,Single-pass Detection of Jailbreaking Input in Large Language Models,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:b0M2c_1WBrUC,"TMLR, 2025"
+Scholar,41,2024,Generalization of Scaled Deep ResNets in the Mean-Field Regime,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:70eg2SAEIzsC,"International Conference on Learning Representations (ICLR), 2024, 2024"
+Scholar,42,2024,Learning to remove cuts in integer linear programming,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:rO6llkc54NcC,"arXiv preprint arXiv:2406.18781, 2024"
+Scholar,43,2022,Adversarial audio synthesis with complex-valued polynomial networks,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:j3f4tGmQtD8C,"arXiv preprint arXiv:2206.06811, 2022"
+Scholar,44,2017,"Pd 2 t: Person-specific detection, deformable tracking",https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:zYLM7Y9cAGgC,"IEEE Transactions on Pattern Analysis and Machine Intelligence (PAMI) 40 (11 …, 2017"
+Scholar,45,2025,Certified robustness under bounded levenshtein distance,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:bFI3QPDXJZMC,"International Conference on Learning Representations (ICLR), 2025, 2025"
+Scholar,46,2024,"Going beyond compositions, DDPMs can produce zero-shot interpolations",https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:3s1wT3WcHBgC,"International Conference on Machine Learning, 2024, 2024"
+Scholar,47,2024,Tensor methods in deep learning,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:k_IJM867U9cC,"Signal Processing and Machine Learning Theory, 1009-1048, 2024"
+Scholar,48,2023,Revisiting adversarial training for the worst-performing class,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:r0BpntZqJG4C,"TMLR'23, 2023"
+Scholar,49,2026,Towards interpretability without sacrifice: Faithful dense layer decomposition with mixture of decoders,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:xtRiw3GOFMkC,"Advances in Neural Information Processing Systems 38, 144468-144513, 2026"
+Scholar,50,2022,Sound and Complete Verification of Polynomial Networks,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:hC7cP41nSMkC,"Advances in Neural Information Processing Systems (NeurIPS), 2022"
+Scholar,51,2018,Ipst: incremental pictorial structures for model-free tracking of deformable objects,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:eQOLeE2rZwMC,"IEEE Transactions on Image Processing 27 (7), 3529-3540, 2018"
+Scholar,52,2025,Mitigating Diffusion Model Hallucinations with Dynamic Guidance,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:P5F9QuxV20EC,"arXiv preprint arXiv:2510.05356, 2025"
+Scholar,53,2020,Reconstructing the noise manifold for image denoising,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:OU6Ihb5iCvQC,"arXiv preprint arXiv:2002.04147, 2020"
+Scholar,54,2022,Cluster-guided image synthesis with unconditional models,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:L8Ckcad2t8MC,"2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR …, 2022"
+Scholar,55,2025,Quantify uncertainty and hallucination in foundation models: the next frontier in reliable AI,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:f2IySw72cVMC,"ICLR 2025 Workshop Proposals, 2025"
+Scholar,56,2024,Migs: Multi-identity gaussian splatting via tensor decomposition,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:4OULZ7Gr8RgC,"European Conference on Computer Vision, 388-408, 2024"
+Scholar,57,2021,Unsupervised controllable generation with self-training,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:KlAtU1dfN6UC,"2021 International Joint Conference on Neural Networks (IJCNN), 1-8, 2021"
+Scholar,58,2016,Surface based object detection in rgbd images,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:9yKSN-GCB0IC,"British Machine Vision Conference, 2016"
+Scholar,59,2026,Why DDIM Hallucinates More Than DDPM: A Theoretical Analysis of Reverse Dynamics,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:XiSMed-E-HIC,"arXiv preprint arXiv:2605.06831, 2026"
+Scholar,60,2024,Mi-nerf: Learning a single face nerf from multiple identities,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:J_g5lzvAfSwC,"arXiv preprint arXiv:2403.19920, 2024"
+Scholar,61,2020,NAPS: Non-adversarial polynomial synthesis,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:M3ejUd6NZC8C,"Pattern Recognition Letters 140, 318-324, 2020"
+Scholar,62,2018,Visual Data Augmentation through Learning,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:W7OEmFMy1HYC,"arXiv preprint arXiv:1801.06665, 2018"
+Scholar,63,2024,Demonstrations in in-context learning for llms with large label space,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:dfsIfKJdRG4C,"First Workshop on Long-Context Foundation Models@ ICML 2024, 2024"
+Scholar,64,2020,Reconstructing the Noise Variance Manifold for Image Denoising,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:4TOpqqG69KYC,"European Conference on Computer Vision (ECCV), 622-639, 2020"
+Scholar,65,2026,Activation-Free Backbones for Image Recognition: Polynomial Alternatives within MetaFormer-Style Vision Models,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:Tiz5es2fbqcC,"arXiv preprint arXiv:2605.20839, 2026"
+Scholar,66,2025,Reliable agent engineering should integrate machine-compatible organizational principles,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:dshw04ExmUIC,"arXiv preprint arXiv:2512.07665, 2025"
+Scholar,67,2025,Inducing Uncertainty on Open-Weight Models for Test-Time Privacy in Image Recognition,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:KxtntwgDAa4C,"arXiv preprint arXiv:2509.11625, 2025"
+Scholar,68,2024,PNeRV: A polynomial neural representation for videos,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:vV6vV6tmYwMC,"arXiv preprint arXiv:2406.19299, 2024"
+Scholar,69,2022,Deep Polynomial Neural Networks,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:mB3voiENLucC,"US Patent App. 17/194,561, 2022"
+Scholar,70,2019,Newton residual learning,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:ULOm3_A8WrAC,
+Scholar,71,2026,Domain generalization under sampling pattern shifts in irregular time series,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:08ZZubdj9fEC,"arXiv preprint arXiv:2609.33279, 2026"
+Scholar,72,2026,LJ-Bench: Ontology-Based Benchmark for US Crime,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:EUQCXRtRnyEC,"arXiv preprint arXiv:2603.20572, 2026"
+Scholar,73,2025,Agentic AI in the Wild: From Hallucinations to Reliable Autonomy,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:SP6oXDckpogC,"ICLR 2026 Workshop Proposals, 2025"
+Scholar,74,2024,MI-NeRF: Learning a single NeRF for multiple identities,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:NhqRSupF_l8C,"European Conference on Computer Vision, 451-469, 2024"
+Scholar,75,2020,Polynomial function approximation and its application to deep generative models.,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:7PzlFSSx8tAC,"Imperial College London, UK, 2020"
+Scholar,76,2026,ChronoFlow: Hierarchical Flow Matching for Irregular Time Series Generation,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:tOudhMTPpwUC,"arXiv preprint arXiv:2609.33276, 2026"
+Scholar,77,2026,Machine learning we can trust: tensor algebra and the design of reliable foundation models,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:l7t_Zn2s7bgC,"AI Magazine 47 (3), e70095, 2026"
+Scholar,78,,Character-level robustness should be revisited,https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1bU041kAAAAJ&pagesize=100&citation_for_view=1bU041kAAAAJ:738O_yMBCRsC,"ICLR 2024 Workshop on Secure and Trustworthy Large Language Models, 0"
+Semantic Scholar,0,2026,Beyond Neuron-Level Sparsity: Achieving Faithful and Interpretable LLMs with Mixture of Decoders,https://doi.org/10.1609/aaai.v40i47.41340,AAAI Conference on Artificial Intelligence
+Semantic Scholar,1,2026,Activation-Free Backbones for Image Recognition: Polynomial Alternatives within MetaFormer-Style Vision Models,https://doi.org/10.48550/arXiv.2605.20839,arXiv.org
+Semantic Scholar,2,2026,Domain Generalization under Sampling Pattern Shifts in Irregular Time Series,https://doi.org/10.48550/arXiv.2609.33279,arXiv.org
+Semantic Scholar,3,2026,Machine learning we can trust: tensor algebra and the design of reliable foundation models,https://doi.org/10.1002/aaai.70095,The AI Magazine
+Semantic Scholar,4,2026,ChronoFlow: Hierarchical Flow Matching for Irregular Time Series Generation,https://doi.org/10.48550/arXiv.2609.33276,arXiv.org
+Semantic Scholar,5,2026,LJ-Bench: Ontology-Based Benchmark for U.S. Crime,https://doi.org/10.48550/arXiv.2603.20572,Trans. Mach. Learn. Res.
+Semantic Scholar,6,2026,Why DDIM Hallucinates More Than DDPM: A Theoretical Analysis of Reverse Dynamics,https://doi.org/10.48550/arXiv.2605.06831,arXiv.org
+Semantic Scholar,7,2025,Inducing Uncertainty on Open-Weight Models for Test-Time Privacy in Image Recognition,https://doi.org/10.48550/arXiv.2509.11625,arXiv.org
+Semantic Scholar,8,2025,Reliable agent engineering should integrate machine-compatible organizational principles,https://doi.org/10.48550/arXiv.2512.07665,arXiv.org
+Semantic Scholar,9,2025,Single-pass Detection of Jailbreaking Input in Large Language Models,https://doi.org/10.48550/arXiv.2502.15435,Trans. Mach. Learn. Res.
+Semantic Scholar,10,2025,Certified Robustness Under Bounded Levenshtein Distance,https://doi.org/10.48550/arXiv.2501.13676,International Conference on Learning Representations
+Semantic Scholar,11,2025,"Hadamard Product in Deep Learning: Introduction, Advances and Challenges",https://doi.org/10.1109/TPAMI.2025.3560423,IEEE Transactions on Pattern Analysis and Machine Intelligence
+Semantic Scholar,12,2025,Everything Everywhere All at Once: LLMs can In-Context Learn Multiple Tasks in Superposition,https://www.semanticscholar.org/paper/a3a210a7d53cefaccab2ca501b88d3f0449c9efa,International Conference on Machine Learning
+Semantic Scholar,13,2025,Mitigating Diffusion Model Hallucinations with Dynamic Guidance,https://doi.org/10.48550/arXiv.2510.05356,arXiv.org
+Semantic Scholar,14,2025,Towards Interpretability Without Sacrifice: Faithful Dense Layer Decomposition with Mixture of Decoders,https://doi.org/10.48550/arXiv.2505.21364,Neural Information Processing Systems
+Semantic Scholar,15,2025,Corrective Diffusion Language Models,https://doi.org/10.48550/arXiv.2512.15596,arXiv.org
+Semantic Scholar,16,2024,"Going beyond Compositions, DDPMs Can Produce Zero-Shot Interpolations",https://www.semanticscholar.org/paper/04cf695745efa8b3645c01b731f09f038470921a,International Conference on Machine Learning
+Semantic Scholar,17,2024,Leveraging the Context through Multi-Round Interactions for Jailbreaking Attacks,https://doi.org/10.48550/arXiv.2402.09177,arXiv.org
+Semantic Scholar,18,2024,Multilinear Mixture of Experts: Scalable Expert Specialization through Factorization,https://doi.org/10.48550/arXiv.2402.12550,Neural Information Processing Systems
+Semantic Scholar,19,2024,Efficient local linearity regularization to overcome catastrophic overfitting,https://doi.org/10.48550/arXiv.2401.11618,International Conference on Learning Representations
+Semantic Scholar,20,2024,MI-NeRF: Learning a Single Face NeRF from Multiple Identities,https://doi.org/10.48550/arXiv.2403.19920,arXiv.org
+Semantic Scholar,21,2024,Learning to Remove Cuts in Integer Linear Programming,https://doi.org/10.48550/arXiv.2406.18781,International Conference on Machine Learning
+Semantic Scholar,22,2024,REST: Efficient and Accelerated EEG Seizure Analysis through Residual State Updates,https://doi.org/10.48550/arXiv.2406.16906,International Conference on Machine Learning
+Semantic Scholar,23,2024,Everything Everywhere All at Once: LLMs can In-Context Learn Multiple Tasks in Superposition,https://doi.org/10.48550/arXiv.2410.05603,arXiv.org
+Semantic Scholar,24,2024,Generalization of Scaled Deep ResNets in the Mean-Field Regime,https://doi.org/10.48550/arXiv.2403.09889,International Conference on Learning Representations
+Semantic Scholar,25,2024,Revisiting character-level adversarial attacks,https://doi.org/10.48550/arXiv.2405.04346,International Conference on Machine Learning
+Semantic Scholar,26,2024,"Robust NAS under adversarial training: benchmark, theory, and beyond",https://doi.org/10.48550/arXiv.2403.13134,International Conference on Learning Representations
+Semantic Scholar,27,2024,MIGS: Multi-Identity Gaussian Splatting via Tensor Decomposition,https://doi.org/10.48550/arXiv.2407.07284,European Conference on Computer Vision
+Semantic Scholar,28,2024,Architecture Design: From Neural Networks to Foundation Models,https://doi.org/10.1109/DSAA61799.2024.10722783,International Conference on Data Science and Advanced Analytics
+Semantic Scholar,29,2024,PNeRV: A Polynomial Neural Representation for Videos,https://doi.org/10.48550/arXiv.2406.19299,Trans. Mach. Learn. Res.
+Semantic Scholar,30,2024,The Last Mile to Supervised Performance: Semi-Supervised Domain Adaptation for Semantic Segmentation,https://doi.org/10.48550/arXiv.2411.18728,arXiv.org
+Semantic Scholar,31,2024,MI-NeRF: Learning a Single NeRF for Multiple Identities,https://doi.org/10.1007/978-3-031-92591-7_30,ECCV Workshops
+Semantic Scholar,32,2024,Multilinear Operator Networks,https://doi.org/10.48550/arXiv.2401.17992,International Conference on Learning Representations
+Semantic Scholar,33,2023,Benign Overfitting in Deep Neural Networks under Lazy Training,https://doi.org/10.48550/arXiv.2305.19377,International Conference on Machine Learning
+Semantic Scholar,34,2023,Federated Learning under Covariate Shifts with Generalization Guarantees,https://doi.org/10.48550/arXiv.2306.05325,Trans. Mach. Learn. Res.
+Semantic Scholar,35,2023,Maximum Independent Set: Self-Training through Dynamic Programming,https://doi.org/10.48550/arXiv.2310.18672,Neural Information Processing Systems
+Semantic Scholar,36,2023,On the Convergence of Encoder-only Shallow Transformers,https://doi.org/10.48550/arXiv.2311.01575,Neural Information Processing Systems
+Semantic Scholar,37,2023,Revisiting adversarial training for the worst-performing class,https://doi.org/10.48550/arXiv.2302.08872,Trans. Mach. Learn. Res.
+Semantic Scholar,38,2023,Linear Complexity Self-Attention With 3rd Order Polynomials,https://doi.org/10.1109/TPAMI.2022.3231971,IEEE Transactions on Pattern Analysis and Machine Intelligence
+Semantic Scholar,39,2023,Regularization of polynomial networks for image recognition,https://doi.org/10.1109/CVPR52729.2023.01547,Computer Vision and Pattern Recognition
+Semantic Scholar,40,2022,MimicME: A Large Scale Diverse 4D Database for Facial Expression Analysis,https://doi.org/10.1007/978-3-031-20074-8_27,European Conference on Computer Vision
+Semantic Scholar,41,2022,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://doi.org/10.48550/arXiv.2209.07736,Neural Information Processing Systems
+Semantic Scholar,42,2022,Controlling the Complexity and Lipschitz Constant improves polynomial nets,https://doi.org/10.48550/arXiv.2202.05068,International Conference on Learning Representations
+Semantic Scholar,43,2022,The Spectral Bias of Polynomial Neural Networks,https://doi.org/10.48550/arXiv.2202.13473,International Conference on Learning Representations
+Semantic Scholar,44,2022,Augmenting Deep Classifiers with Polynomial Neural Networks 19,https://www.semanticscholar.org/paper/9a5887aab1ccbc02ec9d23065b2712ae0a3cf8ee,
+Semantic Scholar,45,2022,Adversarial Audio Synthesis with Complex-valued Polynomial Networks,https://doi.org/10.48550/arXiv.2206.06811,arXiv.org
+Semantic Scholar,46,2022,Sound and Complete Verification of Polynomial Networks,https://doi.org/10.48550/arXiv.2209.07235,Neural Information Processing Systems
+Semantic Scholar,47,2022,"Robustness in deep learning: The good (width), the bad (depth), and the ugly (initialization)",https://doi.org/10.48550/arXiv.2209.07263,Neural Information Processing Systems
+Semantic Scholar,48,2022,Generalization Properties of NAS under Activation and Skip Connection Search,https://doi.org/10.48550/arXiv.2209.07238,Neural Information Processing Systems
+Semantic Scholar,49,2021,Self-Supervised Neural Architecture Search for Imbalanced Datasets,https://doi.org/10.48550/arXiv.2109.08580,arXiv.org
+Semantic Scholar,50,2021,Poly-NL: Linear Complexity Non-local Layers With 3rd Order Polynomials,https://doi.org/10.1109/ICCV48922.2021.01035,IEEE International Conference on Computer Vision
+Semantic Scholar,51,2021,Tensor Methods in Computer Vision and Deep Learning,https://doi.org/10.1109/JPROC.2021.3074329,Proceedings of the IEEE
+Semantic Scholar,52,2021,Cluster-guided Image Synthesis with Unconditional Models,https://doi.org/10.1109/CVPR52688.2022.01125,Computer Vision and Pattern Recognition
+Semantic Scholar,53,2021,Augmenting Deep Classifiers with Polynomial Neural Networks,https://doi.org/10.1007/978-3-031-19806-9_40,European Conference on Computer Vision
+Semantic Scholar,54,2021,Polynomial Networks in Deep Classifiers,https://doi.org/10.48550/arXiv.2104.07916,arXiv.org
+Semantic Scholar,55,2021,Poly-NL: Linear Complexity Non-local Layers with Polynomials,https://doi.org/10.48550/arXiv.2107.02859,arXiv.org
+Semantic Scholar,56,2021,CoPE: Conditional image generation using Polynomial Expansions,https://doi.org/10.48550/arXiv.2104.05077,arXiv.org
+Semantic Scholar,57,2021,Conditional Generation Using Polynomial Expansions,https://www.semanticscholar.org/paper/f77027d1d73047870c52e857dc23a6d46641db4b,Neural Information Processing Systems
+Semantic Scholar,58,2020,Π-Nets: Deep Polynomial Neural Networks,https://doi.org/10.1109/CVPR42600.2020.00735,Computer Vision and Pattern Recognition
+Semantic Scholar,59,2020,Reconstructing the Noise Manifold for Image Denoising,https://doi.org/10.48550/arXiv.2002.04147,arXiv.org
+Semantic Scholar,60,2020,Reconstructing the Noise Variance Manifold for Image Denoising,https://doi.org/10.1007/978-3-030-58545-7_36,European Conference on Computer Vision
+Semantic Scholar,61,2020,Supplementary of ‘Π-Nets: Deep Polynomial Neural Networks’,https://www.semanticscholar.org/paper/63ac7aa27fa4d99b13dc027353b94af216362e11,
+Semantic Scholar,62,2020,Multilinear Latent Conditioning for Generating Unseen Attribute Combinations,https://doi.org/10.48550/arXiv.2009.04075,International Conference on Machine Learning
+Semantic Scholar,63,2020,Polynomial function approximation and its application to deep generative models,https://doi.org/10.25560/90057,
+Semantic Scholar,64,2020,Unsupervised Controllable Generation with Self-Training,https://doi.org/10.1109/IJCNN52387.2021.9534045,IEEE International Joint Conference on Neural Network
+Semantic Scholar,65,2020,RoCGAN: Robust Conditional GAN,https://doi.org/10.1007/s11263-020-01348-5,International Journal of Computer Vision
+Semantic Scholar,66,2020,NAPS: Non-adversarial polynomial synthesis,https://doi.org/10.1016/j.patrec.2020.11.006,Pattern Recognition Letters
+Semantic Scholar,67,2020,Deep Polynomial Neural Networks,https://doi.org/10.1109/TPAMI.2021.3058891,IEEE Transactions on Pattern Analysis and Machine Intelligence
+Semantic Scholar,68,2019,Newton Residual Learning,https://www.semanticscholar.org/paper/149f81c70971ad0fcbabda15f599fcc53869856e,
+Semantic Scholar,69,2019,PolyGAN: High-Order Polynomial Generators,https://doi.org/10.48550/arXiv.1908.06571,arXiv.org
+Semantic Scholar,70,2018,Robust Conditional Generative Adversarial Networks,https://doi.org/10.48550/arXiv.1805.08657,International Conference on Learning Representations
+Semantic Scholar,71,2018,"PD2T: Person-Specific Detection, Deformable Tracking",https://doi.org/10.1109/TPAMI.2017.2769654,IEEE Transactions on Pattern Analysis and Machine Intelligence
+Semantic Scholar,72,2018,Motion Deblurring of Faces,https://doi.org/10.1007/s11263-018-1138-7,International Journal of Computer Vision
+Semantic Scholar,73,2018,1 Generative Adversarial Network Generative Adversarial Networks,https://www.semanticscholar.org/paper/44681a63e794b72c3bd2653e54a1439c1e89f7f5,
+Semantic Scholar,74,2018,Visual Data Augmentation through Learning,https://doi.org/10.48550/arXiv.1801.06665,arXiv.org
+Semantic Scholar,75,2018,IPST: Incremental Pictorial Structures for Model-Free Tracking of Deformable Objects,https://doi.org/10.1109/TIP.2018.2816121,IEEE Transactions on Image Processing
+Semantic Scholar,76,2018,The Menpo Benchmark for Multi-pose 2D and 3D Facial Landmark Localisation and Tracking,https://doi.org/10.1007/s11263-018-1134-y,International Journal of Computer Vision
+Semantic Scholar,77,2017,Deep Face Deblurring,https://doi.org/10.1109/CVPRW.2017.252,2017 IEEE Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+Semantic Scholar,78,2017,The Menpo Facial Landmark Localisation Challenge: A Step Towards the Solution,https://doi.org/10.1109/CVPRW.2017.263,2017 IEEE Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+Semantic Scholar,79,2017,The 3D Menpo Facial Landmark Tracking Challenge,https://doi.org/10.1109/ICCVW.2017.16,2017 IEEE International Conference on Computer Vision Workshops (ICCVW)
+Semantic Scholar,80,2017,Data augmentation through space linearization,https://www.semanticscholar.org/paper/a30478ad5b941204237945bd8b6be26040d71c57,
+Semantic Scholar,81,2016,"The first Facial Landmark Tracking in-the-Wild Challenge: benchmark and results. In: 2015 IEEE International Conference on Computer Vision, 7-13 Dec 2015,",https://www.semanticscholar.org/paper/1ca6e315219fe274a59b2f138e687d1463fbb341,
+Semantic Scholar,82,2016,A Comprehensive Performance Evaluation of Deformable Face Tracking “In-the-Wild”,https://doi.org/10.1007/s11263-017-0999-5,International Journal of Computer Vision
+Semantic Scholar,83,2015,The First Facial Landmark Tracking in-the-Wild Challenge: Benchmark and Results,https://doi.org/10.1109/ICCVW.2015.132,2015 IEEE International Conference on Computer Vision Workshop (ICCVW)
+Semantic Scholar,84,2015,Offline Deformable Face Tracking in Arbitrary Videos,https://doi.org/10.1109/ICCVW.2015.126,2015 IEEE International Conference on Computer Vision Workshop (ICCVW)
+Semantic Scholar,85,2015,Surface Based Object Detection in RGBD Images,https://doi.org/10.5244/C.29.187,British Machine Vision Conference
+Semantic Scholar,86,,Certified Robustness in NLP Under Bounded Levenshtein Distance,https://www.semanticscholar.org/paper/19c407eaf2c9075c87b2b481a0ed885aaf954f8d,
+Semantic Scholar,87,,Generalization Guarantees of Deep ResNets in the Mean-Field Regime,https://www.semanticscholar.org/paper/5eb68ca454a962234de002ecff294f0e548daf56,
+Semantic Scholar,88,,C HARACTER - LEVEL ROBUSTNESS SHOULD BE REVISITED,https://www.semanticscholar.org/paper/80d3d1248cd2cef479da258b695c253078ed003c,
+UW,0,2025,Mitigating Diffusion Model Hallucinations with Dynamic Guidance,https://arxiv.org/abs/2510.05356,preprint
+UW,1,2025,Inducing Uncertainty on Open-Weight Models for Test-Time Privacy in Image Recognition,https://arxiv.org/abs/2509.11625,preprint
+UW,2,2026,Corrective Diffusion Language Models,https://arxiv.org/abs/2512.15596,neurips
+UW,3,2026,Why DDIM Hallucinates More than DDPM: A Theoretical Analysis of Reverse Dynamics,https://arxiv.org/abs/2605.06831,icml
+UW,4,2026,Activation-Free Backbones for Image Recognition: Polynomial Alternatives within MetaFormer-Style Vision Models,https://arxiv.org/abs/2605.20839,icml
+UW,5,2025,Towards Interpretability Without Sacrifice: Faithful Dense Layer Decomposition with Mixture of Decoders,https://arxiv.org/abs/2505.21364,neurips
+UW,6,2025,Everything Everywhere All at Once: LLMs can In-Context Learn Multiple Tasks in Superposition,https://arxiv.org/abs/2410.05603,icml
+UW,7,2025,Certified Robustness Under Bounded Levenshtein Distance,https://arxiv.org/abs/2501.13676,iclr
+UW,8,2024,Multilinear Mixture of Experts: Scalable Expert Specialization through Factorization,https://openreview.net/pdf?id=bIa03mAtxQ,neurips
+UW,9,2024,MIGS: Multi-Identity Gaussian Splatting via Tensor Decomposition,https://arxiv.org/abs/2407.07284,eccv
+UW,10,2024,Revisiting character-level adversarial attacks for Language Models,https://openreview.net/pdf/3ca014f375f8aa0572aad3f58b3d89bc2a2f80d7.pdf,icml
+UW,11,2024,"Going beyond compositional generalization, DDPMs can produce zero-shot interpolation",https://openreview.net/pdf/670b48719735353ec2924a4ef3d0a1cdb3d30749.pdf,icml
+UW,12,2024,Learning to Remove Cuts in Integer Linear Programming,https://openreview.net/pdf?id=k10805cgak,icml
+UW,13,2024,REST: Efficient and Accelerated EEG Seizure Analysis through Residual State Updates,https://openreview.net/pdf?id=9GbAea74O6,icml
+UW,14,2024,Multilinear Operator Networks,https://openreview.net/pdf?id=bbCL5aRjUx,iclr
+UW,15,2024,Generalization of Scaled Deep ResNets in the Mean-Field Regime,https://openreview.net/pdf?id=tMzPZTvz2H,iclr
+UW,16,2024,"Robust NAS under adversarial training: benchmark, theory, and beyond",https://openreview.net/pdf?id=cdUpf6t6LZ,iclr
+UW,17,2024,Efficient local linearity regularization to overcome catastrophic overfitting,https://openreview.net/pdf?id=SZzQz8ikwg,iclr
+UW,18,2024,Leveraging the context through multi-round interactions for jailbreaking attacks,https://arxiv.org/abs/2402.09177,preprint
+UW,19,2023,Maximum Independent Set: Self-Training through Dynamic Programming,https://openreview.net/pdf?id=igE3Zbxvws,neurips
+UW,20,2023,On the Convergence of Encoder-Only Shallow Transformers,https://arxiv.org/abs/2311.01575,neurips
+UW,21,2023,Benign Overfitting in Deep Neural Networks under Lazy Training,https://openreview.net/pdf?id=LvT0l1CD81,icml
+UW,22,2023,Regularization of polynomial networks for image recognition,https://openaccess.thecvf.com/content/CVPR2023/papers/Chrysos_Regularization_of_Polynomial_Networks_for_Image_Recognition_CVPR_2023_paper.pdf,cvpr
+UW,23,2022,"Robustness in deep learning: The good (width), the bad (depth), and the ugly (initialization)",https://openreview.net/pdf?id=m8vzptcFKsT,neurips
+UW,24,2022,Generalization Properties of NAS under Activation and Skip Connection Search,https://openreview.net/pdf?id=aQySSrCbBul,neurips
+UW,25,2022,Sound and Complete Verification of Polynomial Networks,https://openreview.net/pdf?id=gsdHDI-p6NI,neurips
+UW,26,2022,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://openreview.net/pdf?id=_cXUMAnWJJj,neurips
+UW,27,2022,Augmenting Deep Classifiers with Polynomial Neural Networks,https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136850682.pdf,eccv
+UW,28,2022,Cluster-guided Image Synthesis with Unconditional Models,https://openaccess.thecvf.com/content/CVPR2022/papers/Georgopoulos_Cluster-Guided_Image_Synthesis_With_Unconditional_Models_CVPR_2022_paper.pdf,cvpr
+UW,29,2022,The Spectral Bias of Polynomial Neural Networks,https://openreview.net/pdf?id=P7FLfMLTSEX,iclr
+UW,30,2022,Controlling the Complexity and Lipschitz Constant improves Polynomial Nets,https://openreview.net/pdf?id=dQ7Cy_ndl1s,iclr
+UW,31,2021,Conditional Generation Using Polynomial Expansions,https://proceedings.neurips.cc/paper/2021/file/ef0d3930a7b6c95bd2b32ed45989c61f-Paper.pdf,neurips
+UW,32,2021,Poly-NL: Linear Complexity Non-local Layers with Polynomials,https://arxiv.org/pdf/2107.02859.pdf,iccv
+UW,33,2021,Unsupervised Controllable Generation with Self-Training,https://arxiv.org/pdf/2007.09250.pdf,ijcnn
+UW,34,2020,Reconstructing the Noise Manifold for Image Denoising,https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123540596.pdf,eccv
+UW,35,2020,Multilinear Latent Conditioning for Generating Unseen Attribute Combinations,http://proceedings.mlr.press/v119/georgopoulos20a/georgopoulos20a.pdf,icml
+UW,36,2020,Π-nets: Deep Polynomial Neural Networks,https://openaccess.thecvf.com/content_CVPR_2020/papers/Chrysos_P-nets_Deep_Polynomial_Neural_Networks_CVPR_2020_paper.pdf,cvpr
+UW,37,2019,Robust Conditional Generative Adversarial Networks,https://arxiv.org/pdf/1805.08657.pdf,iclr
+UW,38,2026,Machine learning we can trust: tensor algebra and the design of reliable foundation models,http://dx.doi.org/10.1002/aaai.70095,AI magazine
+UW,39,2026,LJ-Bench: Ontology-Based Benchmark for U.S. Crime,https://openreview.net/forum?id=gsWEbyzFl2,tmlr
+UW,40,2025,"Hadamard product in deep learning: Introduction, Advances and Challenges",https://ieeexplore.ieee.org/document/10965485,tpami
+UW,41,2025,Single-pass Detection of Jailbreaking Input in Large Language Models,https://openreview.net/forum?id=42v6I5Ut9a,tmlr
+UW,42,2023,Federated Learning under Covariate Shifts with Generalization Guarantees,https://arxiv.org/abs/2306.05325,tmlr
+UW,43,2023,Linear Complexity Self-Attention with 3rd Order Polynomials,https://ieeexplore.ieee.org/abstract/document/10076897,tpami
+UW,44,2023,Revisiting adversarial training for the worst-performing class,https://openreview.net/forum?id=wkecshlYxI,tmlr
+UW,45,2021,Deep Polynomial Neural Networks,https://ieeexplore.ieee.org/document/9353253,tpami
+UW,46,2021,Tensor Methods in Computer Vision and Deep Learning,https://ieeexplore.ieee.org/document/9420085,pieee
+UW,47,2020,Non-adversarial polynomial synthesis,https://www.sciencedirect.com/science/article/abs/pii/S0167865520304116,prl
+UW,48,2020,RoCGAN: Robust Conditional GAN,https://link.springer.com/article/10.1007/s11263-020-01348-5,ijcv
+UW,49,2019,Motion Deblurring of Faces,https://link.springer.com/article/10.1007/s11263-018-1138-7,ijcv
+UW,50,2019,The Menpo Benchmark for Multi-pose 2D and 3D Facial Landmark Localisation and Tracking,https://link.springer.com/article/10.1007/s11263-018-1134-y,ijcv
+UW,51,2018,"A Comprehensive Performance Evaluation of Deformable Face Tracking ""In-the-Wild""",https://link.springer.com/article/10.1007/s11263-017-0999-5,ijcv
+UW,52,2018,IPST: Incremental Pictorial Structures for model-free Tracking of deformable objects,https://ieeexplore.ieee.org/document/8316962,tip
+UW,53,2017,"PD2T: Person-specific Detection, Deformable Tracking",https://ieeexplore.ieee.org/abstract/document/8094942,tpami
+UW,54,2021,Self-Supervised Neural Architecture Search for Imbalanced Datasets,https://arxiv.org/pdf/2109.08580.pdf,icmlw
+UW,55,2020,Unsupervised Controllable Generation with Self-Training,https://arxiv.org/pdf/2007.09250.pdf,icmlw
+UW,56,2017,The 3D Menpo Facial Landmark Tracking Challenge,https://openaccess.thecvf.com/content_ICCV_2017_workshops/papers/w36/Zafeiriou_The_3D_Menpo_ICCV_2017_paper.pdf,iccvw
+UW,57,2017,Deep Face Deblurring,https://openaccess.thecvf.com/content_cvpr_2017_workshops/w33/papers/Chrysos_Deep_Face_Deblurring_CVPR_2017_paper.pdf,cvprw
+UW,58,2017,The Menpo Facial Landmark Localisation Challenge,https://openaccess.thecvf.com/content_cvpr_2017_workshops/w33/papers/Zafeiriou_The_Menpo_Facial_CVPR_2017_paper.pdf,cvprw
+UW,59,2015,The First Facial Landmark Tracking in-the-Wild Challenge: Benchmark and Results,https://openaccess.thecvf.com/content_iccv_2015_workshops/w25/papers/Shen_The_First_Facial_ICCV_2015_paper.pdf,iccvw
+UW,60,2015,Offline Deformable Face Tracking in Arbitrary Videos,https://openaccess.thecvf.com/content_iccv_2015_workshops/w25/papers/Chrysos_Offline_Deformable_Face_ICCV_2015_paper.pdf,iccvw
+UW,61,2015,Surface Based Object Detection in RGBD Images,https://hal.inria.fr/hal-01263930/document,bmvc
+UW,62,2021,Polynomial function approximation and its application to deep generative models,https://doi.org/10.25560/90057,PhD Thesis
+OR v2,1,2024,Quantify Uncertainty and Hallucination in Foundation Models: The Next Frontier in Reliable AI,https://openreview.net/forum?id=yog1djOEOW,ICLR 2025 Workshop Proposals
+OR v2,2,2023,Regularization of polynomial networks for image recognition,https://openreview.net/forum?id=zGVs7vjdAk,CVPR 2023
+OR v2,3,2023,An old dog can learn (some) new tricks: A tale of a three-decade old architecture,https://openreview.net/forum?id=yqAToOgxgf,Submitted to ICLR 2024
+OR v2,6,2026,Corrective Diffusion Language Models,https://openreview.net/forum?id=Gteb9OmhzF,NeurIPS 2026 poster
+OR v2,9,2024,MI-NeRF: Learning a Single NeRF for Multiple Identities,https://openreview.net/forum?id=6acD37BMP8,ECCV Workshops (12) 2024
+OR v2,10,2025,Mitigating Diffusion Model Hallucinations with Dynamic Guidance,https://openreview.net/forum?id=iYu3pvziuA,CoRR 2025
+OR v2,11,2026,Activation-Free Backbones for Image Recognition: Polynomial Alternatives within MetaFormer-Style Vision Models,https://openreview.net/forum?id=FR1XRg47fL,ICML 2026 regular
+OR v2,12,2026,Why DDIM Hallucinates More Than DDPM: A Theoretical Analysis of Reverse Dynamics,https://openreview.net/forum?id=u8WTpsljQh,ICML 2026 regular
+OR v2,13,2026,Mitigating Diffusion Model Hallucinations with Dynamic Guidance,https://openreview.net/forum?id=dGVQWEq77W,Greeks in AI 2026 Poster
+OR v2,14,2026,Why DDIM Hallucinates More than DDPM: A Theoretical Analysis of Reverse Dynamics,https://openreview.net/forum?id=69l46IA1yi,Greeks in AI 2026 Oral
+OR v2,15,2026,LJ-Bench: Ontology-Based Benchmark for U.S. Crime,https://openreview.net/forum?id=TQ6Da0TELn,Greeks in AI 2026 Poster
+OR v2,16,2026,Activation-Free Backbones for Image Recognition: Polynomial Alternatives for Spatial and Channel Mixing,https://openreview.net/forum?id=aJY5djsbdV,Greeks in AI 2026 Poster
+OR v2,17,2025,Towards Interpretability Without Sacrifice: Faithful Dense Layer Decomposition with Mixture of Decoders,https://openreview.net/forum?id=jcvX8XFNqX,NeurIPS 2025 poster
+OR v2,18,2025,Corrective Diffusion Language Models,https://openreview.net/forum?id=fxtoZzeWtp,CoRR 2025
+OR v2,19,2025,Reliable agent engineering should integrate machine-compatible organizational principles,https://openreview.net/forum?id=oKoZPeLieM,CoRR 2025
+OR v2,20,2025,LJ-Bench: Ontology-Based Benchmark for U.S. Crime,https://openreview.net/forum?id=gsWEbyzFl2,Accepted by TMLR
+OR v2,21,2025,Mitigating Diffusion Model Hallucinations with Dynamic Guidance,https://openreview.net/forum?id=EK0uucnqTz,Submitted to ICLR 2026
+OR v2,22,2025,Data Augmentations for Arithmetic Length Generalization in Small Transformers,https://openreview.net/forum?id=UZovxtlIym,Submitted to ICLR 2026
+OR v2,23,2025,Inducing Uncertainty on Open-Weight Models for Test-Time Privacy in Image Recognition,https://openreview.net/forum?id=4XMPZGOQ5d,Submitted to ICLR 2026
+OR v2,24,2025,Inducing Uncertainty on Open-Weight Models for Test-Time Privacy in Image Recognition,https://openreview.net/forum?id=7b0nf3WpbA,NeurIPS 2025 - Reliable ML Workshop
+OR v2,25,2025,Inducing Uncertainty on Open-Weight Models for Test-Time Privacy in Image Recognition,https://openreview.net/forum?id=DbAYhVNJyE,RegML 2025 Poster
+OR v2,26,2025,Everything Everywhere All at Once: LLMs can In-Context Learn Multiple Tasks in Superposition,https://openreview.net/forum?id=5hZCK4Wbex,ICML 2025 spotlightposter
+OR v2,29,2025,MIGS: Multi-Identity Gaussian Splatting via Tensor Decomposition,https://openreview.net/forum?id=7TpiPkVMxf,Greeks in AI 2025 Oral
+OR v2,30,2024,PNeRV: A Polynomial Neural Representation for Videos,https://openreview.net/forum?id=cVy16rctzl,CoRR 2024
+OR v2,31,2024,PNeRV: A Polynomial Neural Representation for Videos,https://openreview.net/forum?id=S9MDcGfGcl,Trans. Mach. Learn. Res. 2024
+OR v2,32,2024,Everything Everywhere All at Once: LLMs can In-Context Learn Multiple Tasks in Superposition,https://openreview.net/forum?id=98NalIH588,CoRR 2024
+OR v2,33,2024,Learning to Remove Cuts in Integer Linear Programming,https://openreview.net/forum?id=Fwq5QJU4FB,ICML 2024
+OR v2,34,2025,Single-pass Detection of Jailbreaking Input in Large Language Models,https://openreview.net/forum?id=tloMwqQUCV,CoRR 2025
+OR v2,35,2024,Efficient local linearity regularization to overcome catastrophic overfitting,https://openreview.net/forum?id=zvYjnQK9tT,CoRR 2024
+OR v2,36,2023,Federated Learning under Covariate Shifts with Generalization Guarantees,https://openreview.net/forum?id=mLQd93PesT,CoRR 2023
+OR v2,37,2023,Federated Learning under Covariate Shifts with Generalization Guarantees,https://openreview.net/forum?id=SJ7EVfA6Lx,Trans. Mach. Learn. Res. 2023
+OR v2,38,2024,REST: Efficient and Accelerated EEG Seizure Analysis through Residual State Updates,https://openreview.net/forum?id=aH8kf2Itt1,CoRR 2024
+OR v2,39,2024,REST: Efficient and Accelerated EEG Seizure Analysis through Residual State Updates,https://openreview.net/forum?id=SiQ9D7o0Gh,ICML 2024
+OR v2,40,2024,MIGS: Multi-Identity Gaussian Splatting via Tensor Decomposition,https://openreview.net/forum?id=FbK23jchlz,ECCV (24) 2024
+OR v2,41,2024,Certified Robustness Under Bounded Levenshtein Distance,https://openreview.net/forum?id=cd79pbXi4N,ICLR 2025 Poster
+OR v2,42,2024,Single-pass Detection of Jailbreaking Input in Large Language Models,https://openreview.net/forum?id=42v6I5Ut9a,Accepted by TMLR
+OR v2,43,2024,Everything Everywhere All at Once: LLMs can In-Context Learn Multiple Tasks in Superposition,https://openreview.net/forum?id=FxLxbJTm7F,Submitted to ICLR 2025
+OR v2,44,2024,LJ-Bench: Ontology-based Benchmark for Crime,https://openreview.net/forum?id=1ymGFnxfVB,Submitted to ICLR 2025
+OR v2,45,2024,Leveraging the Context through Multi-Round Interactions for Jailbreaking Attacks,https://openreview.net/forum?id=w0b7fCX2nN,ICLR 2025 Conference Withdrawn Submission
+OR v2,46,2024,Multilinear Mixture of Experts: Scalable Expert Specialization through Factorization,https://openreview.net/forum?id=Ukoex5lZhu,CoRR 2024
+OR v2,47,2024,Auditing Data Controller Compliance with Data Withdrawal,https://openreview.net/forum?id=85X9awoVtv,ICLR 2025 Conference Withdrawn Submission
+OR v2,48,2024,MIGS: Multi-Identity Gaussian Splatting via Tensor Decomposition,https://openreview.net/forum?id=cmS0mi9Mby,CoRR 2024
+OR v2,49,2024,Multilinear Mixture of Experts: Scalable Expert Specialization through Factorization,https://openreview.net/forum?id=bIa03mAtxQ,NeurIPS 2024 poster
+OR v2,50,2022,The Spectral Bias of Polynomial Neural Networks,https://openreview.net/forum?id=XDjUN30y6f,CoRR 2022
+OR v2,51,2024,MI-NeRF: Learning a Single Face NeRF from Multiple Identities,https://openreview.net/forum?id=EWZK5EYj20,CoRR 2024
+OR v2,52,2024,Efficient local linearity regularization to overcome catastrophic overfitting,https://openreview.net/forum?id=ICQR4hh4oW,ICLR 2024
+OR v2,53,2023,Federated Learning under Covariate Shifts with Generalization Guarantees,https://openreview.net/forum?id=N7lCDaeNiS,Accepted by TMLR
+OR v2,54,2023,PNeRV: A Polynomial Neural Representation for Videos,https://openreview.net/forum?id=oCBsxCov2g,Accepted by TMLR
+OR v2,55,2022,Revisiting adversarial training for the worst-performing class,https://openreview.net/forum?id=wkecshlYxI,Accepted by TMLR
+OR v2,56,2024,Certified Robustness in NLP Under Bounded Levenshtein Distance,https://openreview.net/forum?id=5llRwQ03CU,NextGenAISafety 2024 Poster
+OR v2,57,2024,Demonstrations in In-context Learning for LLMs with Large Label Space,https://openreview.net/forum?id=OKImsVzG2M,LCFM 2024
+OR v2,58,2024,Learning to Remove Cuts in Integer Linear Programming,https://openreview.net/forum?id=k10805cgak,ICML 2024 Poster
+OR v2,59,2024,REST: Efficient and Accelerated EEG Seizure Analysis through Residual State Updates,https://openreview.net/forum?id=9GbAea74O6,ICML 2024 Poster
+OR v2,60,2024,"Going beyond Compositions, DDPMs Can Produce Zero-Shot Interpolations",https://openreview.net/forum?id=1pj0Sk8GfP,ICML 2024 Poster
+OR v2,61,2024,Revisiting Character-level Adversarial Attacks for Language Models,https://openreview.net/forum?id=AZWqXfM6z9,ICML 2024 Poster
+OR v2,62,2024,TUCKER DECOMPOSITION FOR INTERPRETABLE NEURAL ORDINARY DIFFERENTIAL EQUATIONS,https://openreview.net/forum?id=1AmGKznxyD,AI4DiffEqtnsInSci @ ICLR 2024 Poster
+OR v2,63,2023,"Robust NAS under adversarial training: benchmark, theory, and beyond",https://openreview.net/forum?id=cdUpf6t6LZ,ICLR 2024 poster
+OR v2,64,2023,Generalization of Scaled Deep ResNets in the Mean-Field Regime,https://openreview.net/forum?id=tMzPZTvz2H,ICLR 2024 spotlight
+OR v2,65,2024,Single-pass detection of jailbreaking input in large language models,https://openreview.net/forum?id=LLtAgx6qH1,SeT LLM @ ICLR 2024
+OR v2,66,2024,Character-level robustness should be revisited,https://openreview.net/forum?id=acFY02jmZs,SeT LLM @ ICLR 2024
+OR v2,67,2024,Leveraging Context in Jailbreaking Attacks,https://openreview.net/forum?id=zT8Jcz7bMB,SeT LLM @ ICLR 2024
+OR v2,68,2023,Multilinear Operator Networks,https://openreview.net/forum?id=bbCL5aRjUx,ICLR 2024 poster
+OR v2,69,2023,Efficient local linearity regularization to overcome catastrophic overfitting,https://openreview.net/forum?id=SZzQz8ikwg,ICLR 2024 poster
+OR v2,70,2023,MI-NeRF: Learning a Single Face NeRF from Multiple Identities,https://openreview.net/forum?id=whFQe4MRIY,Submitted to ICLR 2024
+OR v2,71,2023,Generalization Guarantees of Deep ResNets in the Mean-Field Regime,https://openreview.net/forum?id=kXf5CfXBbU,M3L 2023 Poster
+OR v2,72,2023,Maximum Independent Set: Self-Training through Dynamic Programming,https://openreview.net/forum?id=igE3Zbxvws,NeurIPS 2023 poster
+OR v2,73,2023,On the Convergence of Encoder-only Shallow Transformers,https://openreview.net/forum?id=8ZveVHfmIE,NeurIPS 2023 poster
+OR v2,74,2023,Benign Overfitting in Deep Neural Networks under Lazy Training,https://openreview.net/forum?id=LvT0l1CD81,ICML 2023 Poster
+OR v1,2,2020,Unsupervised Controllable Generation with Self-Training,https://openreview.net/forum?id=gowM5EeWimY,CoRR 2020
+OR v1,3,2021,Unsupervised Controllable Generation with Self-Training,https://openreview.net/forum?id=M3Fo5C83B84,IJCNN 2021
+OR v1,4,2018,Robust Conditional Generative Adversarial Networks,https://openreview.net/forum?id=Byg0DsCqYQ,ICLR.cc/2019/Conference/-/Blind_Submission
+OR v1,5,2019,PolyGAN: High-Order Polynomial Generators,https://openreview.net/forum?id=Bye30kSYDH,ICLR.cc/2020/Conference/-/Withdrawn_Submission
+OR v1,6,2020,NAPS: Non-adversarial polynomial synthesis,https://openreview.net/forum?id=6l9irzdUvrf,Pattern Recognit. Lett. 2020
+OR v1,7,2020,P-nets: Deep Polynomial Neural Networks,https://openreview.net/forum?id=ofZ4Fbm1_QE,CVPR 2020
+OR v1,8,2021,Polynomial Networks in Deep Classifiers,https://openreview.net/forum?id=kam4oEb4eip,CoRR 2021
+OR v1,9,2021,CoPE: Conditional image generation using Polynomial Expansions,https://openreview.net/forum?id=nCH0iYk07An,CoRR 2021
+OR v1,10,2017,Deep Face Deblurring,https://openreview.net/forum?id=rybusCZ_-S,CVPR Workshops 2017
+OR v1,11,2020,RoCGAN: Robust Conditional GAN,https://openreview.net/forum?id=qJYoaD4r0HA,Int. J. Comput. Vis. 2020
+OR v1,12,2016,"A Comprehensive Performance Evaluation of Deformable Face Tracking ""In-the-Wild""",https://openreview.net/forum?id=S01EnTyZhM,CoRR 2016
+OR v1,13,2018,"A Comprehensive Performance Evaluation of Deformable Face Tracking ""In-the-Wild""",https://openreview.net/forum?id=VXcPMIdie7-,Int. J. Comput. Vis. 2018
+OR v1,14,2023,Regularization of polynomial networks for image recognition,https://openreview.net/forum?id=SXTB5ppd2f7,CoRR 2023
+OR v1,15,2022,Augmenting Deep Classifiers with Polynomial Neural Networks,https://openreview.net/forum?id=GsURBCHRWsX,ECCV (25) 2022
+OR v1,16,2022,Deep Polynomial Neural Networks,https://openreview.net/forum?id=ciUvA-vcYG,IEEE Trans. Pattern Anal. Mach. Intell. 2022
+OR v1,17,2018,Visual Data Augmentation through Learning,https://openreview.net/forum?id=6EBcrQDNx1,CoRR 2018
+OR v1,18,2019,PolyGAN: High-Order Polynomial Generators,https://openreview.net/forum?id=qICBeB0M6cq,CoRR 2019
+OR v1,19,2020,Deep Polynomial Neural Networks,https://openreview.net/forum?id=X2CC5zUaJTv,CoRR 2020
+OR v1,20,2020,Π-nets: Deep Polynomial Neural Networks,https://openreview.net/forum?id=Sc4QTKCwCO3,CoRR 2020
+OR v1,21,2021,Polynomial Networks in Deep Classifiers,https://openreview.net/forum?id=CfCDL63FD3u,CoRR 2021
+OR v1,22,2022,Augmenting Deep Classifiers with Polynomial Neural Networks,https://openreview.net/forum?id=ehbHdXXfuJ,ECCV (25) 2022
+OR v1,23,2021,Conditional Generation Using Polynomial Expansions,https://openreview.net/forum?id=Yh215kBG24Q,NeurIPS 2021
+OR v1,24,2022,Deep Polynomial Neural Networks,https://openreview.net/forum?id=kjb58nJEELP,IEEE Trans. Pattern Anal. Mach. Intell. 2022
+OR v1,25,2021,Conditional Generation Using Polynomial Expansions,https://openreview.net/forum?id=wPA_5Wsjt8i,NeurIPS 2021 Poster
+OR v1,26,2021,Conditional Generation Using Polynomial Expansions,https://openreview.net/forum?id=cqD6imhK1TX,NeurIPS 2021 Poster
+OR v1,27,2020,MVP: Multivariate polynomials for conditional generation,https://openreview.net/forum?id=dak8uQE6BOG,ICLR.cc/2021/Conference/-/Blind_Submission
+OR v1,28,2020,P-nets: Deep Polynomial Neural Networks,https://openreview.net/forum?id=F99hQV24Th1,CVPR 2020
+OR v1,29,2019,Newton Residual Learning,https://openreview.net/forum?id=BkxaXeHYDB,ICLR.cc/2020/Conference/-/Withdrawn_Submission
+OR v1,30,2020,P-nets: Deep Polynomial Neural Networks,https://openreview.net/forum?id=sYGFmUMxyr,CVPR 2020
+OR v1,31,2022,Augmenting Deep Classifiers with Polynomial Neural Networks,https://openreview.net/forum?id=VJ6cXxHSgC,ECCV (25) 2022
+OR v1,32,2022,Deep Polynomial Neural Networks,https://openreview.net/forum?id=nHYm5nIv4by,IEEE Trans. Pattern Anal. Mach. Intell. 2022
+OR v1,33,2021,Deep Polynomial Neural Networks,https://openreview.net/forum?id=BeOc1J9zX1G,OpenReview.net/Archive/-/Direct_Upload
+OR v1,34,2018,"PD2T: Person-Specific Detection, Deformable Tracking",https://openreview.net/forum?id=SQRPg9BgdTH,IEEE Trans. Pattern Anal. Mach. Intell.2018
+OR v1,35,2018,"A Comprehensive Performance Evaluation of Deformable Face Tracking ""In-the-Wild"".",https://openreview.net/forum?id=rQENlzPeOTS,International Journal of Computer Vision2018
+OR v1,36,2020,P-nets: Deep Polynomial Neural Networks,https://openreview.net/forum?id=t1u9QkI6xkR,CVPR 2020
+OR v1,37,2020,Π-nets: Deep Polynomial Neural Networks,https://openreview.net/forum?id=6NRwot9J1-y,CoRR 2020
+OR v1,38,2020,RoCGAN: Robust Conditional GAN,https://openreview.net/forum?id=A184a2bWOn,Int. J. Comput. Vis. 2020
+OR v1,39,2019,Robust Conditional Generative Adversarial Networks,https://openreview.net/forum?id=_g8DA96liBc,ICLR (Poster) 2019
+OR v1,40,2020,Π-nets: Deep Polynomial Neural Networks,https://openreview.net/forum?id=8bSXGGGBmZb,CoRR 2020
+OR v1,41,2019,Motion Deblurring of Faces,https://openreview.net/forum?id=_pNEuP8F80T,Int. J. Comput. Vis. 2019
+OR v1,42,2018,Motion deblurring of faces,https://openreview.net/forum?id=Gq_NMegFMK,CoRR 2018
+OR v1,47,2019,The Menpo Benchmark for Multi-pose 2D and 3D Facial Landmark Localisation and Tracking,https://openreview.net/forum?id=T6cGKTiAuh8,Int. J. Comput. Vis. 2019
+OR v1,48,2022,"Robustness in deep learning: The good (width), the bad (depth), and the ugly (initialization)",https://openreview.net/forum?id=m8vzptcFKsT,NeurIPS 2022 Accept
+OR v1,49,2022,Sound and Complete Verification of Polynomial Networks,https://openreview.net/forum?id=gsdHDI-p6NI,NeurIPS 2022 Accept
+OR v1,50,2022,MimicME: A Large Scale Diverse 4D Database for Facial Expression Analysis,https://openreview.net/forum?id=N0dKi4nU7V,ECCV (8) 2022
+OR v1,51,2022,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://openreview.net/forum?id=a0sYXaYJEAz,NeurIPS 2022
+OR v1,52,2020,Multilinear Latent Conditioning for Generating Unseen Attribute Combinations,https://openreview.net/forum?id=yj0u5MTGIwK,CoRR 2020
+OR v1,53,2017,The Menpo Facial Landmark Localisation Challenge: A Step Towards the Solution,https://openreview.net/forum?id=B1VFJJGd-H,CVPR Workshops 2017
+OR v1,54,2021,Poly-NL: Linear Complexity Non-local Layers with Polynomials,https://openreview.net/forum?id=mkzF97xSQN,CoRR 2021
+OR v1,55,2022,The Spectral Bias of Polynomial Neural Networks,https://openreview.net/forum?id=fJI0NMpR_VB,ICLR 2022
+OR v1,56,2023,Linear Complexity Self-Attention With 3rd Order Polynomials,https://openreview.net/forum?id=2k_ogJ7Y3Si,IEEE Trans. Pattern Anal. Mach. Intell. 2023
+OR v1,57,2017,The 3D Menpo Facial Landmark Tracking Challenge,https://openreview.net/forum?id=BBCydbWFPq,ICCV Workshops 2017
+OR v1,58,2021,Tensor Methods in Computer Vision and Deep Learning,https://openreview.net/forum?id=x7oemG_SF9T,CoRR 2021
+OR v1,59,2022,"Robustness in deep learning: The good (width), the bad (depth), and the ugly (initialization)",https://openreview.net/forum?id=gw7SLuzyr8,CoRR 2022
+OR v1,60,2022,Generalization Properties of NAS under Activation and Skip Connection Search,https://openreview.net/forum?id=QxwCVUi7RS,CoRR 2022
+OR v1,61,2022,Controlling the Complexity and Lipschitz Constant improves Polynomial Nets,https://openreview.net/forum?id=YbcIcGECWQf,ICLR 2022
+OR v1,62,2022,Sound and Complete Verification of Polynomial Networks,https://openreview.net/forum?id=s8FiTyqd3p1,CoRR 2022
+OR v1,63,2022,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://openreview.net/forum?id=oYDMz3LyUM6,CoRR 2022
+OR v1,64,2023,Revisiting adversarial training for the worst-performing class,https://openreview.net/forum?id=_eIHAW4SPVD,CoRR 2023
+OR v1,65,2022,Sound and Complete Verification of Polynomial Networks,https://openreview.net/forum?id=UedAkjHpr9T,CoRR 2022
+OR v1,66,2022,Cluster-guided Image Synthesis with Unconditional Models,https://openreview.net/forum?id=-wnNSyk1tQf,CVPR 2022
+OR v1,67,2020,Multilinear Latent Conditioning for Generating Unseen Attribute Combinations,https://openreview.net/forum?id=ADWRoJbVNK,ICML 2020
+OR v1,68,2021,Tensor Methods in Computer Vision and Deep Learning,https://openreview.net/forum?id=uFCjvYfmdm,Proc. IEEE 2021
+OR v1,69,2021,Cluster-guided Image Synthesis with Unconditional Models,https://openreview.net/forum?id=n84Cg4q46M,CoRR 2021
+OR v1,70,2022,Cluster-guided Image Synthesis with Unconditional Models,https://openreview.net/forum?id=jmtDoMnpkf,CVPR 2022
+OR v1,71,2021,Tensor Methods in Computer Vision and Deep Learning,https://openreview.net/forum?id=z_dBBZU4GpN,CoRR 2021
+OR v1,72,2020,Reconstructing the Noise Variance Manifold for Image Denoising,https://openreview.net/forum?id=EeSydQhBUDR,ECCV 2020
+OR v1,73,2020,Multilinear Latent Conditioning for Generating Unseen Attribute Combinations,https://openreview.net/forum?id=xts5nO7dnE0,ICML 2020
+OR v1,74,2021,Poly-NL: Linear Complexity Non-local Layers With 3rd Order Polynomials,https://openreview.net/forum?id=aCwEvg2A1Bd,ICCV 2021
+OR v1,75,2022,Handling Covariate Shifts in Federated Learning with Generalization Guarantees,https://openreview.net/forum?id=Ho7W1yr8tV,Submitted to ICLR 2023
+OR v1,76,2021,Controlling the Complexity and Lipschitz Constant improves Polynomial Nets,https://openreview.net/forum?id=dQ7Cy_ndl1s,ICLR 2022 Poster
+OR v1,77,2021,Protect the weak: Class focused online learning for adversarial training,https://openreview.net/forum?id=0uZu36la_y4,ICLR 2022 Submitted
+OR v1,78,2021,A Rate-Distortion Approach to Domain Generalization,https://openreview.net/forum?id=d20jtFYzyxe,ICLR 2022 Submitted
+OR v1,79,2021,The Spectral Bias of Polynomial Neural Networks,https://openreview.net/forum?id=P7FLfMLTSEX,ICLR 2022 Poster
+OR v1,80,2022,Generalization Properties of NAS under Activation and Skip Connection Search,https://openreview.net/forum?id=aQySSrCbBul,NeurIPS 2022 Accept
+OR v1,81,2015,Surface Based Object Detection in RGBD Images,https://openreview.net/forum?id=uk3dATlGeIC,BMVC 2015
+OR v1,83,2019,The Menpo Benchmark for Multi-pose 2D and 3D Facial Landmark Localisation and Tracking.,https://openreview.net/forum?id=BQRWDWPxOpB,International Journal of Computer Vision2019
+OR v1,84,2020,Multilinear Latent Conditioning for Generating Unseen Attribute Combinations,https://openreview.net/forum?id=VaZcy2uWsas,ICML 2020
+OR v1,85,2021,Tensor Methods in Computer Vision and Deep Learning,https://openreview.net/forum?id=jD9gn-N2mO,Proc. IEEE 2021
+OR v1,86,2021,Tensor Methods in Computer Vision and Deep Learning,https://openreview.net/forum?id=URwT9R6nSQ,Proc. IEEE 2021
+OR v1,87,2021,Tensor Methods in Computer Vision and Deep Learning,https://openreview.net/forum?id=PEZTFZ56Y_c,Proc. IEEE 2021
+OR v1,88,2021,Tensor Methods in Computer Vision and Deep Learning,https://openreview.net/forum?id=RcsAlNcI_q,CoRR 2021
+OR v1,89,2020,Reconstructing the Noise Manifold for Image Denoising,https://openreview.net/forum?id=WW1lIqzuREX,CoRR 2020
+OR v1,90,2020,Reconstructing the Noise Variance Manifold for Image Denoising,https://openreview.net/forum?id=Mf3LuF2aHz,ECCV (9) 2020
+OR v1,91,2022,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://openreview.net/forum?id=_cXUMAnWJJj,NeurIPS 2022 Accept
+OR v1,98,2015,The First Facial Landmark Tracking in-the-Wild Challenge: Benchmark and Results,https://openreview.net/forum?id=1_WS3SttSiYC,ICCV Workshops 2015
+arXiv,1603.06015v2,2016,"A Comprehensive Performance Evaluation of Deformable Face Tracking ""In-the-Wild""",https://arxiv.org/abs/1603.06015v2,preprint
+arXiv,1704.08772v2,2017,Deep Face Deblurring,https://arxiv.org/abs/1704.08772v2,preprint
+arXiv,1801.06665v1,2018,Visual Data Augmentation through Learning,https://arxiv.org/abs/1801.06665v1,preprint
+arXiv,1803.03330v1,2018,Motion deblurring of faces,https://arxiv.org/abs/1803.03330v1,preprint
+arXiv,1805.08657v2,2018,Robust Conditional Generative Adversarial Networks,https://arxiv.org/abs/1805.08657v2,preprint
+arXiv,1908.06571v2,2019,PolyGAN: High-Order Polynomial Generators,https://arxiv.org/abs/1908.06571v2,preprint
+arXiv,2002.04147v2,2020,Reconstructing the Noise Manifold for Image Denoising,https://arxiv.org/abs/2002.04147v2,preprint
+arXiv,2003.03828v2,2020,Π-nets: Deep Polynomial Neural Networks,https://arxiv.org/abs/2003.03828v2,preprint
+arXiv,2006.13026v2,2020,Deep Polynomial Neural Networks,https://arxiv.org/abs/2006.13026v2,preprint
+arXiv,2007.09250v2,2020,Unsupervised Controllable Generation with Self-Training,https://arxiv.org/abs/2007.09250v2,preprint
+arXiv,2009.04075v1,2020,Multilinear Latent Conditioning for Generating Unseen Attribute Combinations,https://arxiv.org/abs/2009.04075v1,preprint
+arXiv,2104.05077v3,2021,CoPE: Conditional image generation using Polynomial Expansions,https://arxiv.org/abs/2104.05077v3,preprint
+arXiv,2104.07916v2,2021,Augmenting Deep Classifiers with Polynomial Neural Networks,https://arxiv.org/abs/2104.07916v2,preprint
+arXiv,2107.02859v1,2021,Poly-NL: Linear Complexity Non-local Layers with Polynomials,https://arxiv.org/abs/2107.02859v1,preprint
+arXiv,2107.03436v1,2021,Tensor Methods in Computer Vision and Deep Learning,https://arxiv.org/abs/2107.03436v1,preprint
+arXiv,2109.08580v2,2021,Self-Supervised Neural Architecture Search for Imbalanced Datasets,https://arxiv.org/abs/2109.08580v2,preprint
+arXiv,2112.12911v1,2021,Cluster-guided Image Synthesis with Unconditional Models,https://arxiv.org/abs/2112.12911v1,preprint
+arXiv,2202.05068v1,2022,Controlling the Complexity and Lipschitz Constant improves polynomial nets,https://arxiv.org/abs/2202.05068v1,preprint
+arXiv,2202.13473v1,2022,The Spectral Bias of Polynomial Neural Networks,https://arxiv.org/abs/2202.13473v1,preprint
+arXiv,2206.06811v2,2022,Adversarial Audio Synthesis with Complex-valued Polynomial Networks,https://arxiv.org/abs/2206.06811v2,preprint
+arXiv,2209.07235v2,2022,Sound and Complete Verification of Polynomial Networks,https://arxiv.org/abs/2209.07235v2,preprint
+arXiv,2209.07238v4,2022,Generalization Properties of NAS under Activation and Skip Connection Search,https://arxiv.org/abs/2209.07238v4,preprint
+arXiv,2209.07263v4,2022,"Robustness in deep learning: The good (width), the bad (depth), and the ugly (initialization)",https://arxiv.org/abs/2209.07263v4,preprint
+arXiv,2209.07736v2,2022,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://arxiv.org/abs/2209.07736v2,preprint
+arXiv,2302.08872v1,2023,Revisiting adversarial training for the worst-performing class,https://arxiv.org/abs/2302.08872v1,preprint
+arXiv,2303.13896v1,2023,Regularization of polynomial networks for image recognition,https://arxiv.org/abs/2303.13896v1,preprint
+arXiv,2305.19377v1,2023,Benign Overfitting in Deep Neural Networks under Lazy Training,https://arxiv.org/abs/2305.19377v1,preprint
+arXiv,2306.05325v1,2023,Federated Learning under Covariate Shifts with Generalization Guarantees,https://arxiv.org/abs/2306.05325v1,preprint
+arXiv,2310.18672v1,2023,Maximum Independent Set: Self-Training through Dynamic Programming,https://arxiv.org/abs/2310.18672v1,preprint
+arXiv,2311.01575v2,2023,On the Convergence of Encoder-only Shallow Transformers,https://arxiv.org/abs/2311.01575v2,preprint
+arXiv,2401.11618v2,2024,Efficient local linearity regularization to overcome catastrophic overfitting,https://arxiv.org/abs/2401.11618v2,preprint
+arXiv,2401.17992v1,2024,Multilinear Operator Networks,https://arxiv.org/abs/2401.17992v1,preprint
+arXiv,2402.09177v2,2024,Leveraging the Context through Multi-Round Interactions for Jailbreaking Attacks,https://arxiv.org/abs/2402.09177v2,preprint
+arXiv,2402.12550v4,2024,Multilinear Mixture of Experts: Scalable Expert Specialization through Factorization,https://arxiv.org/abs/2402.12550v4,preprint
+arXiv,2403.09889v1,2024,Generalization of Scaled Deep ResNets in the Mean-Field Regime,https://arxiv.org/abs/2403.09889v1,preprint
+arXiv,2403.13134v1,2024,"Robust NAS under adversarial training: benchmark, theory, and beyond",https://arxiv.org/abs/2403.13134v1,preprint
+arXiv,2403.19920v2,2024,MI-NeRF: Learning a Single Face NeRF from Multiple Identities,https://arxiv.org/abs/2403.19920v2,preprint
+arXiv,2405.04346v2,2024,Revisiting Character-level Adversarial Attacks for Language Models,https://arxiv.org/abs/2405.04346v2,preprint
+arXiv,2405.19201v2,2024,"Going beyond Compositions, DDPMs Can Produce Zero-Shot Interpolations",https://arxiv.org/abs/2405.19201v2,preprint
+arXiv,2406.16906v1,2024,REST: Efficient and Accelerated EEG Seizure Analysis through Residual State Updates,https://arxiv.org/abs/2406.16906v1,preprint
+arXiv,2406.18781v1,2024,Learning to Remove Cuts in Integer Linear Programming,https://arxiv.org/abs/2406.18781v1,preprint
+arXiv,2406.19299v1,2024,PNeRV: A Polynomial Neural Representation for Videos,https://arxiv.org/abs/2406.19299v1,preprint
+arXiv,2407.07284v2,2024,MIGS: Multi-Identity Gaussian Splatting via Tensor Decomposition,https://arxiv.org/abs/2407.07284v2,preprint
+arXiv,2410.05603v1,2024,Everything Everywhere All at Once: LLMs can In-Context Learn Multiple Tasks in Superposition,https://arxiv.org/abs/2410.05603v1,preprint
+arXiv,2411.18728v1,2024,The Last Mile to Supervised Performance: Semi-Supervised Domain Adaptation for Semantic Segmentation,https://arxiv.org/abs/2411.18728v1,preprint
+arXiv,2501.13676v2,2025,Certified Robustness Under Bounded Levenshtein Distance,https://arxiv.org/abs/2501.13676v2,preprint
+arXiv,2502.15435v1,2025,Single-pass Detection of Jailbreaking Input in Large Language Models,https://arxiv.org/abs/2502.15435v1,preprint
+arXiv,2504.13112v1,2025,"Hadamard product in deep learning: Introduction, Advances and Challenges",https://arxiv.org/abs/2504.13112v1,preprint
+arXiv,2505.21364v3,2025,Towards Interpretability Without Sacrifice: Faithful Dense Layer Decomposition with Mixture of Decoders,https://arxiv.org/abs/2505.21364v3,preprint
+arXiv,2509.11625v2,2025,Inducing Uncertainty on Open-Weight Models for Test-Time Privacy in Image Recognition,https://arxiv.org/abs/2509.11625v2,preprint
+arXiv,2510.05356v2,2025,Mitigating Diffusion Model Hallucinations with Dynamic Guidance,https://arxiv.org/abs/2510.05356v2,preprint
+arXiv,2512.07665v1,2025,Reliable agent engineering should integrate machine-compatible organizational principles,https://arxiv.org/abs/2512.07665v1,preprint
+arXiv,2512.15596v3,2025,Corrective Diffusion Language Models,https://arxiv.org/abs/2512.15596v3,preprint
+arXiv,2603.20572v1,2026,LJ-Bench: Ontology-Based Benchmark for U.S. Crime,https://arxiv.org/abs/2603.20572v1,preprint
+arXiv,2605.06831v2,2026,Why DDIM Hallucinates More Than DDPM: A Theoretical Analysis of Reverse Dynamics,https://arxiv.org/abs/2605.06831v2,preprint
+arXiv,2605.20839v1,2026,Activation-Free Backbones for Image Recognition: Polynomial Alternatives within MetaFormer-Style Vision Models,https://arxiv.org/abs/2605.20839v1,preprint
+arXiv,2609.33276v1,2026,ChronoFlow: Hierarchical Flow Matching for Irregular Time Series Generation,https://arxiv.org/abs/2609.33276v1,preprint
+arXiv,2609.33279v1,2026,Domain Generalization under Sampling Pattern Shifts in Irregular Time Series,https://arxiv.org/abs/2609.33279v1,preprint
