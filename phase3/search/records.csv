@@ -1,0 +1,1125 @@
+id,date_if_known,record,url
+A1,2025-12-18,REGLUE Your Latents with Global and Local Semantics for Entangled Diffusion,https://arxiv.org/abs/2512.16636v2
+A1,2026-10-23,Where Rounding Happens Matters: Rounding-Location Alignment Stabilizes LLM Reinforcement Learning,https://arxiv.org/abs/2610.32951v1
+A1,2026-02-02,Dissecting Outlier Dynamics in LLM NVFP4 Pretraining,https://arxiv.org/abs/2602.02047v1
+A1,2024-09-19,Scaling FP8 training to trillion-token LLMs,https://arxiv.org/abs/2409.12517v2
+A1,2026-05-25,PowLU: An Activation Function for Stable Pre-Training of LLMs,https://arxiv.org/abs/2605.25704v1
+A1,2025-11-13,Leveraging Parameter Space Symmetries for Reasoning Skill Transfer in LLMs,https://arxiv.org/abs/2511.10850v1
+A1,2026-02-15,Synergistic Intra and Cross-Layer Regularization Losses for MoE Expert Specialization,https://arxiv.org/abs/2602.14159v2
+A1,2026-12-21,When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space,https://arxiv.org/abs/2612.35476v1
+A1,2026-08-03,Wiring Beats Blending: Structure-Aware Compensation for Transformer Downscaling,https://arxiv.org/abs/2608.02829v5
+A1,2026-09-30,Awakening of the Buddha: Subspace Learning During Population-Loss Plateaus,https://arxiv.org/abs/2609.39408v1
+A1,2026-09-22,LoRango: It Takes Two LoRAs to Unlock Hidden Behaviors in Diffusion Models,https://arxiv.org/abs/2609.25884v1
+A1,2026-11-26,Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models,https://arxiv.org/abs/2611.36634v1
+A1,2026-09-22,GTR: Gated Token Recurrence for Efficient Dense Prediction,https://arxiv.org/abs/2609.26590v2
+A1,2026-12-14,"Same Function, Different Edits",https://arxiv.org/abs/2612.22004v2
+A1,2026-11-19,A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights,https://arxiv.org/abs/2611.26450v1
+A1,2026-12-07,Extracting Parameters from Deep Transformers,https://arxiv.org/abs/2612.10685v1
+A1,2026-12-08,Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M,https://arxiv.org/abs/2612.13092v2
+A1,2026-04-23,Beyond N-gram: Data-Aware X-GRAM Extraction for Efficient Embedding Parameter Scaling,https://arxiv.org/abs/2604.21724v2
+A1,2026-11-27,Localizing and Fixing the Instability of Hadamard Rotations on 4-bit Vision Transformers,https://arxiv.org/abs/2611.37100v1
+A1,2026-04-15,Three-Phase Transformer,https://arxiv.org/abs/2604.14430v1
+A1,2026-12-08,Variance-Restored Associative Right-Whitening for Continual Low-Rank Adaptation of Large Language Models,https://arxiv.org/abs/2612.12461v1
+A1,2026-05-15,Measuring Maximum Activations in Open Large Language Models,https://arxiv.org/abs/2605.15572v2
+A1,2026-10-16,FuTransformer: FP8 prefill and INT4 decode for Llama-style inference on Hopper,https://arxiv.org/abs/2610.23796v1
+A2,2026-12-11,ET$^5$: Efficient Initialization for Linearizing Vision Transformers with Test-Time Training,https://arxiv.org/abs/2612.17844v1
+A2,2026-10-06,Adaptive Mean Estimation by In-Context Learning: A Gradient-Flow Analysis,https://arxiv.org/abs/2610.07804v1
+A2,2026-04-19,Representation-Guided Parameter-Efficient LLM Unlearning,https://arxiv.org/abs/2604.17396v1
+A2,2026-08-10,Why Post-Norm Transformers Collapse: Attention Amplification and Gradient Repair Failure,https://arxiv.org/abs/2608.09417v2
+A2,2026-06-16,Conservation Laws for Modern Neural Architectures,https://arxiv.org/abs/2606.17816v1
+A2,2026-06-28,Dead-Direction Conditioners: Gauge-Equivariant Preconditioning for Deep Networks,https://arxiv.org/abs/2606.29176v1
+A2,2026-07-03,"Wiola 13M, a Gated Spiral Attention Architecture for Parameter Efficient Small Language Models",https://arxiv.org/abs/2608.14604v1
+A2,2026-09-30,Awakening of the Buddha: Subspace Learning During Population-Loss Plateaus,https://arxiv.org/abs/2609.39408v1
+A2,2026-02-17,ExpertWeaver: Unlocking the Inherent MoE in Dense LLMs with GLU Activation Patterns,https://arxiv.org/abs/2602.15521v1
+A2,2025-06-17,Flat Channels to Infinity in Neural Loss Landscapes,https://arxiv.org/abs/2506.14951v4
+A2,2026-11-25,Quaternion-Tucker ZigZag Networks: Halving Transformer Backbone Parameters and Enabling Exact 2D Zero-Loss Continual Scaling,https://arxiv.org/abs/2611.33983v1
+A2,2026-12-18,Full Parameter Extraction on Multilayer Transformers with Discrete Token-ID Inputs,https://arxiv.org/abs/2612.30743v1
+A2,2026-08-03,Wiring Beats Blending: Structure-Aware Compensation for Transformer Downscaling,https://arxiv.org/abs/2608.02829v5
+A2,2026-05-20,The Devil is in the Condition Numbers: Why is GLU Better than non-GLU Structure?,https://arxiv.org/abs/2605.20749v2
+A2,2026-12-07,Extracting Parameters from Deep Transformers,https://arxiv.org/abs/2612.10685v1
+A2,2026-12-08,Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M,https://arxiv.org/abs/2612.13092v2
+A3,2026-11-08,SGA-Sparse: Training Native SwiGLU Gates for Activation-Sparse and Low-Bit LLMs,https://arxiv.org/abs/2611.11223v1
+A3,2026-08-06,Cryptanalytic Extraction of Isolated Bias-Free GLU Feed-Forward Blocks by Antipodal Separation,https://arxiv.org/abs/2608.06631v1
+A3,2025-06-29,Masked Gated Linear Unit,https://arxiv.org/abs/2506.23225v1
+A3,2026-05-08,Revisiting Transformer Layer Parameterization Through Causal Energy Minimization,https://arxiv.org/abs/2605.07588v1
+A3,2022-01-01,The GatedTabTransformer. An enhanced deep learning architecture for tabular modeling,https://arxiv.org/abs/2201.00199v1
+A3,2026-04-07,Gated-SwinRMT: Unifying Swin Windowed Attention with Retentive Manhattan Decay via Input-Dependent Gating,https://arxiv.org/abs/2604.06014v2
+A3,1993-04-27,Gluing of Branched Surfaces by Sewing of Fermionic String Vertices,https://arxiv.org/abs/hep-th/9304134v1
+A3,2026-12-21,When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space,https://arxiv.org/abs/2612.35476v1
+A3,2026-12-07,Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100,https://arxiv.org/abs/2612.12081v2
+A4,2024-10-10,Bilinear MLPs enable weight-based mechanistic interpretability,https://arxiv.org/abs/2410.08417v2
+A4,2026-02-05,Structural Disentanglement in Bilinear MLPs via Architectural Inductive Bias,https://arxiv.org/abs/2602.05635v1
+A4,2022-03-07,Bayesian Bilinear Neural Network for Predicting the Mid-price Dynamics in Limit-Order Book Markets,https://arxiv.org/abs/2203.03613v2
+A4,2019-08-04,Low-Rank Pairwise Alignment Bilinear Network For Few-Shot Fine-Grained Image Classification,https://arxiv.org/abs/1908.01313v3
+A4,2023-04-17,Convex NMPC reformulations for a special class of nonlinear multi-input systems with application to rank-one bilinear networks,https://arxiv.org/abs/2304.08147v3
+A4,2022-07-23,Augmented Bilinear Network for Incremental Multi-Stock Time-Series Classification,https://arxiv.org/abs/2207.11577v1
+A4,2021-06-08,Progressive Spatio-Temporal Bilinear Network with Monte Carlo Dropout for Landmark-based Facial Expression Recognition with Uncertainty Estimation,https://arxiv.org/abs/2106.04332v1
+A4,2020-11-07,On the spatial attention in Spatio-Temporal Graph Convolutional Networks for skeleton-based human action recognition,https://arxiv.org/abs/2011.03833v2
+A4,2017-09-18,Where to Focus: Deep Attention-based Spatially Recurrent Bilinear Networks for Fine-Grained Visual Recognition,https://arxiv.org/abs/1709.05769v1
+A4,2026-12-23,"When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis",https://arxiv.org/abs/2612.39951v1
+A4,2015-01-22,Deep Multimodal Learning for Audio-Visual Speech Recognition,https://arxiv.org/abs/1501.05396v1
+A5,2026-06-20,Gated MLPs as Symmetry-Broken Rank-1 Bilinear Attention,https://arxiv.org/abs/2606.22172v1
+A5,2026-05-18,"Symmetry-Compatible Principle for Optimizer Design: Embeddings, LM Heads, SwiGLU MLPs, and MoE Routers",https://arxiv.org/abs/2605.18106v5
+A5,2026-02-27,GLUScope: A Tool for Analyzing GLU Neurons in Transformer Language Models,https://arxiv.org/abs/2602.23826v2
+A5,2026-12-13,"Closed-Gate Activations Carry One Bit: Binary-Gated Static Biases, Downstream Cascades, and Zero-Cost Sparsity Compensation in Gated MLPs",https://arxiv.org/abs/2612.21007v1
+A5,2025-11-17,From Black-Box to White-Box: Control-Theoretic Neural Network Interpretability,https://arxiv.org/abs/2511.12852v1
+A5,2025-11-13,Leveraging Parameter Space Symmetries for Reasoning Skill Transfer in LLMs,https://arxiv.org/abs/2511.10850v1
+A5,2015-12-01,A Fokker-Planck approach to graded information propagation in pulse-gated feedforward neuronal networks,https://arxiv.org/abs/1512.00520v1
+A5,2026-02-22,Efficient Image Super-Resolution with Multi-Scale Spatial Adaptive Attention Networks,https://arxiv.org/abs/2603.00118v1
+A5,2026-03-02,GLoRIA: Gated Low-Rank Interpretable Adaptation for Dialectal ASR,https://arxiv.org/abs/2603.02464v1
+A5,2026-07-17,Kolmogorov--Arnold Networks for Small Language Models,https://arxiv.org/abs/2607.15525v1
+A5,2024-12-23,DiffFormer: a Differential Spatial-Spectral Transformer for Hyperspectral Image Classification,https://arxiv.org/abs/2412.17350v1
+A5,2025-06-21,LoLA-SpecViT: Local Attention SwiGLU Vision Transformer with LoRA for Hyperspectral Imaging,https://arxiv.org/abs/2506.17759v1
+A5,2024-02-06,ReLU$^2$ Wins: Discovering Efficient Activation Functions for Sparse LLMs,https://arxiv.org/abs/2402.03804v1
+A5,2026-10-28,Closed Gates Leak: Decomposing Adjacent-Layer Cancellation in Gated Language Models,https://arxiv.org/abs/2610.39068v2
+A5,2026-02-15,Synergistic Intra and Cross-Layer Regularization Losses for MoE Expert Specialization,https://arxiv.org/abs/2602.14159v2
+A5,2026-12-07,Extracting Parameters from Deep Transformers,https://arxiv.org/abs/2612.10685v1
+A5,2026-04-23,Beyond N-gram: Data-Aware X-GRAM Extraction for Efficient Embedding Parameter Scaling,https://arxiv.org/abs/2604.21724v2
+A5,2025-02-17,Hyper-SET: Designing Transformers via Hyperspherical Energy Minimization,https://arxiv.org/abs/2502.11646v3
+A5,2026-10-19,"Polar Ascent for Sparse PCA on the Stiefel Manifold: Exact Models, Finite Identification and Local Rates",https://arxiv.org/abs/2610.25721v2
+A5,2026-01-27,Speed is Confidence,https://arxiv.org/abs/2601.19085v2
+A5,2026-03-07,PolyGLU: State-Conditional Activation Routing in Transformer Feed-Forward Networks,https://arxiv.org/abs/2603.13347v1
+A5,2024-06-10,Turbo Sparse: Achieving LLM SOTA Performance with Minimal Activated Parameters,https://arxiv.org/abs/2406.05955v2
+A5,2026-05-08,Revisiting Transformer Layer Parameterization Through Causal Energy Minimization,https://arxiv.org/abs/2605.07588v1
+A5,2026-12-27,"Bits Are Cheap, Dimensions Are Not: Compression Hurts Language Models by Erasing Their Own Signal",https://arxiv.org/abs/2612.43177v1
+A5,2026-12-08,Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M,https://arxiv.org/abs/2612.13092v2
+A5,2026-12-01,Identifiability of LLaMA-style decoders,https://arxiv.org/abs/2612.02679v1
+A5,2026-06-28,Dead-Direction Conditioners: Gauge-Equivariant Preconditioning for Deep Networks,https://arxiv.org/abs/2606.29176v1
+A5,2026-10-23,SPA: Structure-Preserving Approximation of Gated Activations under FHE,https://arxiv.org/abs/2610.32065v1
+A5,2026-09-30,Awakening of the Buddha: Subspace Learning During Population-Loss Plateaus,https://arxiv.org/abs/2609.39408v1
+A5,2026-03-20,Layer-wise Target Propagation: Efficient Component Attribution through Target Centric Propagation,https://arxiv.org/abs/2603.19742v3
+A5,2026-12-20,ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair,https://arxiv.org/abs/2612.32829v1
+A5,2026-12-09,Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model,https://arxiv.org/abs/2612.14880v1
+A5,2026-12-07,Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100,https://arxiv.org/abs/2612.12081v2
+A5,2026-09-03,Fast Polynomial Transcendentals for LLMs,https://arxiv.org/abs/2610.00049v1
+A5,2026-02-01,Learnable Koopman-Enhanced Transformer-Based Time Series Forecasting with Spectral Control,https://arxiv.org/abs/2602.02592v2
+A5,2026-11-19,A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights,https://arxiv.org/abs/2611.26450v1
+A6,2026-07-28,"Quotient Dynamics, Effective Curvature, and Implicit Bias in Positive Quadratic Networks",https://arxiv.org/abs/2607.25624v1
+A6,2026-01-15,High-Dimensional Analysis of Gradient Flow for Extensive-Width Quadratic Neural Networks,https://arxiv.org/abs/2601.10483v2
+A6,2025-06-06,Alternating Gradient Flows: A Theory of Feature Learning in Two-layer Neural Networks,https://arxiv.org/abs/2506.06489v4
+A6,2025-05-23,The Nuclear Route: Sharp Asymptotics of ERM in Overparameterized Quadratic Networks,https://arxiv.org/abs/2505.17958v3
+A6,2026-10-14,Spectral Indistinguishability and Learning-Curve Identifiability in Quadratic Networks,https://arxiv.org/abs/2610.20678v2
+A6,2026-04-03,Escape dynamics and implicit bias of one-pass SGD in overparameterized quadratic networks,https://arxiv.org/abs/2604.03068v1
+A6,2019-09-26,The Implicit Bias of Depth: How Incremental Learning Drives Generalization,https://arxiv.org/abs/1909.12051v2
+A6,2021-07-31,Efficient Neural Network Approximation of Robust PCA for Automated Analysis of Calcium Imaging Data,https://arxiv.org/abs/2108.01665v1
+A6,2025-10-29,On the Dataless Training of Neural Networks,https://arxiv.org/abs/2510.25962v1
+A6,2026-10-13,Over-parameterization Is Neither Robust nor Fragile in Matrix Sensing: A Geometric Theory of Solution Robustness,https://arxiv.org/abs/2610.18318v1
+A6,2022-06-01,Attention-embedded Quadratic Network (Qttention) for Effective and Interpretable Bearing Fault Diagnosis,https://arxiv.org/abs/2206.00390v2
+A7,2026-09-28,On Parameter Symmetries and Conservation Laws in Gradient Flow,https://arxiv.org/abs/2609.34549v1
+A7,2025-11-13,Gradient Flow Equations for Deep Linear Neural Networks: A Survey from a Network Perspective,https://arxiv.org/abs/2511.10362v1
+A7,2023-12-08,Equivalence of entropy solutions and gradient flows for pressureless 1D Euler systems,https://arxiv.org/abs/2312.04932v3
+A7,2024-08-28,Convergence Analysis of Gradient Flow for Overparameterized LQR Formulations,https://arxiv.org/abs/2408.15456v3
+A7,2026-12-16,Structural Limits of Parallel Search in Continuous Chain-of-Thought,https://arxiv.org/abs/2612.26327v1
+A8,2019-12-11,GLU-Net: Global-Local Universal Network for Dense Flow and Correspondences,https://arxiv.org/abs/1912.05524v3
+A8,2026-12-18,From 1 to n: gluing local contour deformations for lattice correlation functions,https://arxiv.org/abs/2612.31037v1
+A8,2026-07-20,All Tree-Level Massive Cosmological Correlators via Spectral Gluing,https://arxiv.org/abs/2607.18223v1
+A8,2025-09-01,Splitting and gluing in sine-dilaton gravity: matter correlators and the wormhole Hilbert space,https://arxiv.org/abs/2509.01680v2
+A8,2026-11-16,Convergence rates of moment--SOS hierarchies with correlative sparsity via gluing and projection,https://arxiv.org/abs/2611.20933v1
+A8,2009-04-27,Real-Time Correlators and Non-Relativistic Holography,https://arxiv.org/abs/0904.4270v2
+A8,2013-01-30,Holographic correlation functions of hexagon Wilson loops with one local operator,https://arxiv.org/abs/1301.7220v3
+A8,2017-10-10,Unifying Neural-network Quantum States and Correlator Product States via Tensor Networks,https://arxiv.org/abs/1710.03545v1
+A8,2024-09-03,Spectral Representation of Cosmological Correlators,https://arxiv.org/abs/2409.02072v1
+A8,2020-09-21,On Gluing CFT Correlators to Higher-Spin Amplitudes in AdS,https://arxiv.org/abs/2009.10110v1
+A8,2006-11-27,"Correlators, Probabilities and Topologies in N=4 SYM",https://arxiv.org/abs/hep-th/0611290v2
+A8,2018-05-15,Gluing polyhedra with entanglement in loop quantum gravity,https://arxiv.org/abs/1805.05856v2
+A8,2024-09-19,Scaling FP8 training to trillion-token LLMs,https://arxiv.org/abs/2409.12517v2
+A8,1998-05-19,On the Generalized Gluing and Resmoothing Theorem,https://arxiv.org/abs/hep-th/9805119v1
+A8,2017-09-11,A Gluing Operator for the Ambitwistor String,https://arxiv.org/abs/1709.03262v2
+A8,2026-03-27,Cosmological Correlators Using Tensor Networks,https://arxiv.org/abs/2603.26090v3
+A8,2011-10-25,Semiclassical correlators of three states with large S^5 charges in string theory in AdS_5 x S^5,https://arxiv.org/abs/1110.5621v5
+A8,2026-11-02,Correlators of the Jacobi Unitary Ensemble on a General Interval and Hurwitz Numbers,https://arxiv.org/abs/2611.02795v1
+A8,2026-05-25,PowLU: An Activation Function for Stable Pre-Training of LLMs,https://arxiv.org/abs/2605.25704v1
+A8,2023-10-31,Linear and nonlinear instability of vortex columns,https://arxiv.org/abs/2310.20674v3
+A8,2026-11-13,Local gluing classification and bulk-locked clock rings for $\mathbb{Z}_N$ models on a Klein bottle,https://arxiv.org/abs/2611.17816v1
+A8,2026-01-23,Gluing Randomness via Entanglement: Tight Bound from Second Rényi Entropy,https://arxiv.org/abs/2601.16454v1
+A8,2020-09-16,Instability in large bounded domains -- branched versus unbranched resonances,https://arxiv.org/abs/2009.07904v2
+A8,2026-09-16,Weakening Neurons: An Input-Output Functionality in Transformers with Outsize Influence,https://arxiv.org/abs/2609.18612v1
+A8,2025-01-14,Transforming Indoor Localization: Advanced Transformer Architecture for NLOS Dominated Wireless Environments with Distributed Sensors,https://arxiv.org/abs/2501.07774v2
+A8,2019-05-16,Gated Convolutional Neural Networks for Domain Adaptation,https://arxiv.org/abs/1905.06906v1
+A8,2024-08-22,Modeling Time-Dependent Responses of Optical Compressors with Selective State Space Models,https://arxiv.org/abs/2408.12549v4
+A8,2017-12-07,Orbital instability of standing waves for NLS equation on Star Graphs,https://arxiv.org/abs/1712.02773v2
+A8,2021-02-12,Site-Selective Dynamics of Azidolysozyme,https://arxiv.org/abs/2102.06545v1
+A8,2017-05-09,Gluing Ladders into Fishnets,https://arxiv.org/abs/1705.03545v2
+A8,2026-02-15,Synergistic Intra and Cross-Layer Regularization Losses for MoE Expert Specialization,https://arxiv.org/abs/2602.14159v2
+A8,2008-08-26,Unconventional pairs glued by conventional phonons in cuprate superconductors,https://arxiv.org/abs/0808.3520v1
+A8,2026-11-30,Correlation functions from integrability: 2D fishnets,https://arxiv.org/abs/2611.41892v1
+A8,2026-11-26,Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models,https://arxiv.org/abs/2611.36634v1
+A8,2026-10-22,Graphical Rigidity of Continuous Variable Graph States under Gaussian Local Transformations,https://arxiv.org/abs/2610.31933v1
+A8,2026-05-25,Compactified imaginary Toda theory,https://arxiv.org/abs/2605.25494v1
+A8,2019-12-27,Multi-particle finite-volume effects for hexagon tessellations,https://arxiv.org/abs/1912.12231v1
+A8,2026-10-12,Scalable Quantum Monte Carlo for Shannon-Rényi Entropy: An Experiment-visitable Probe of Quantum Phases and Criticality,https://arxiv.org/abs/2610.16494v1
+A8,2015-10-06,Gluing Hexagons at Three Loops,https://arxiv.org/abs/1510.01683v1
+A8,2026-11-27,Localizing and Fixing the Instability of Hadamard Rotations on 4-bit Vision Transformers,https://arxiv.org/abs/2611.37100v1
+A8,2010-06-30,Factorization constraints and boundary conditions in rational CFT,https://arxiv.org/abs/1006.5923v1
+A8,2019-01-31,Quantum Statistics and Spacetime Topology: Quantum Surgery Formulas,https://arxiv.org/abs/1901.11537v1
+A8,2016-03-14,Gauge Invariants and Correlators in Flavoured Quiver Gauge Theories,https://arxiv.org/abs/1603.04369v1
+A8,2024-08-23,Conformal Bootstrap for surfaces with boundary in Liouville CFT. Part 1: Segal axioms,https://arxiv.org/abs/2408.13133v1
+A8,2026-04-15,Three-Phase Transformer,https://arxiv.org/abs/2604.14430v1
+A8,2005-05-17,From Free Fields to AdS -- Thermal Case,https://arxiv.org/abs/hep-th/0505148v4
+A8,2021-12-29,Segal's axioms and bootstrap for Liouville Theory,https://arxiv.org/abs/2112.14859v2
+A8,2017-12-26,Coulomb Branch Operators and Mirror Symmetry in Three Dimensions,https://arxiv.org/abs/1712.09384v3
+A8,2017-04-16,Four dimensional ambitwistor strings and form factors of local and Wilson line operators,https://arxiv.org/abs/1704.04758v4
+A8,2024-07-19,Gluing together Quantum Field Theory and Quantum Mechanics: a look at the Bell-CHSH inequality,https://arxiv.org/abs/2407.14636v2
+A8,2019-12-19,Unitarity Methods in AdS/CFT,https://arxiv.org/abs/1912.09521v2
+A8,2022-12-19,Hartle-Hawking wavefunction in double scaled SYK,https://arxiv.org/abs/2212.09213v3
+A8,2014-06-19,"Gapped quantum liquids and topological order, stochastic local transformations and emergence of unitarity",https://arxiv.org/abs/1406.5090v2
+A8,2026-10-29,Chiral superconductivity on a closed Klein bottle: a chirality wall and its Majorana seam spectrum,https://arxiv.org/abs/2610.40251v2
+A8,2023-07-25,"Correlation Functions of Huge Operators in AdS$_3$/CFT$_2$: Domes, Doors and Book Pages",https://arxiv.org/abs/2307.13188v1
+A8,2026-05-27,Worldline Higher Spin Gravity,https://arxiv.org/abs/2605.27956v1
+A8,2015-12-03,An almost sure KPZ relation for SLE and Brownian motion,https://arxiv.org/abs/1512.01223v5
+A8,2020-06-12,"Liouville quantum gravity -- holography, JT and matrices",https://arxiv.org/abs/2006.07072v5
+A8,2013-09-05,Voltage-induced strain control of the magnetic anisotropy in a Ni thin film on flexible substrate,https://arxiv.org/abs/1309.1417v1
+A8,2018-04-19,Tangle blocks in the theory of link invariants,https://arxiv.org/abs/1804.07278v2
+A8,2026-02-03,Open modular functors from non-finite tensor categories,https://arxiv.org/abs/2602.03519v2
+A8,2026-11-18,Asymptotic analysis of a $3\times3$-doubly periodic random lozenge tiling model of a hexagon,https://arxiv.org/abs/2611.24278v1
+A8,2026-10-18,A Self-Coupling Gaussian Extremal Inequality for Information-Constrained Optimal Transport with Applications to Rate-Distortion-Perception,https://arxiv.org/abs/2610.25041v1
+A8,2004-04-23,Topological Landau-Ginzburg models on a world-sheet foam,https://arxiv.org/abs/hep-th/0404189v1
+A8,2026-12-09,Fast Scalable Generative Surrogates for Parton-to-Reconstructed Jet Simulation on CMS Open Data,https://arxiv.org/abs/2612.44962v1
+A8,2025-10-03,A Holographic prescription for generalized Schwinger-Keldysh contours,https://arxiv.org/abs/2510.03404v1
+A8,2000-06-16,Deformations of Topological Open Strings,https://arxiv.org/abs/hep-th/0006120v3
+A8,2025-02-25,Worldline geometries for scattering amplitudes,https://arxiv.org/abs/2502.18030v1
+A8,2014-02-06,Magnetic domain-wall motion study under an electric field in a Finemet thin film on flexible substrate,https://arxiv.org/abs/1402.1413v1
+A8,2024-11-12,Composite fermions and parton wavefunctions in twisted graphene on hexagonal boron nitride,https://arxiv.org/abs/2411.07958v1
+A8,2017-11-09,Existence and instability of deformed catenoidal solutions for fractional Allen--Cahn equation,https://arxiv.org/abs/1711.03215v2
+A8,2005-04-20,Low Degree Metabolites Explain Essential Reactions and Enhance Modularity in Biological Networks,https://arxiv.org/abs/q-bio/0504026v2
+A8,1999-02-24,Can the trace formula describe weak localisation?,https://arxiv.org/abs/cond-mat/9902328v1
+A8,2004-03-13,Coulomb-gas formulation of SU(2) branes and chiral blocks,https://arxiv.org/abs/hep-th/0403145v3
+A8,2006-07-30,Open and Closed String Worldsheets from Free Large N Gauge Theories with Adjoint and Fundamental Matter,https://arxiv.org/abs/hep-th/0607244v3
+A8,2025-12-30,Virasoro Symmetry in Neural Network Field Theories,https://arxiv.org/abs/2512.24420v4
+A8,2026-12-17,"4D Topological Quantum Field Theory, part IV: (Twice) Extended Theories",https://arxiv.org/abs/2612.28058v1
+A8,2022-09-26,Molecular filtration by reduced graphene oxide sandwiched between wood sheets,https://arxiv.org/abs/2209.12983v1
+A8,2025-07-16,The late time ramp from chord diagrams in the double-scaled SYK model,https://arxiv.org/abs/2507.12543v2
+A8,2024-12-05,SLE$_κ(ρ)$ processes in the light cone regime on Liouville quantum gravity,https://arxiv.org/abs/2412.04005v1
+A8,2026-10-02,Conformal Bootstrap for surfaces with boundary in Liouville CFT. Part II: spectral resolution and bootstrap,https://arxiv.org/abs/2610.03539v1
+A8,2026-06-11,Hadamard ill-Posedness of the linearised Prandtl Equations in Gevrey spaces,https://arxiv.org/abs/2606.13542v1
+A8,2026-09-25,Fate of Bouncing Singularities at Finite $G_N$,https://arxiv.org/abs/2609.31309v3
+A8,2025-10-23,Generalized Replica Manifolds I: Surgery and Averaging,https://arxiv.org/abs/2510.20900v1
+A8,2026-11-24,Gauge symmetry permits extremely low-depth random unitary circuits,https://arxiv.org/abs/2611.33312v1
+A8,2023-10-27,Compactified Imaginary Liouville Theory,https://arxiv.org/abs/2310.18226v1
+A8,2004-02-07,From Free Fields to AdS -- II,https://arxiv.org/abs/hep-th/0402063v2
+A8,2025-11-12,Mixture-of-Channels: Exploiting Sparse FFNs for Efficient LLMs Pre-Training and Inference,https://arxiv.org/abs/2511.09323v1
+A8,2026-03-02,Line Defects in Liouville Conformal Field Theory: Localized Cosmological Constants and Decohered Hyperbolic Geometries,https://arxiv.org/abs/2603.02166v1
+A8,2024-01-13,Crossover from Integer to Fractional Quantum Hall Effect,https://arxiv.org/abs/2401.06965v3
+A9,2024-10-10,Bilinear MLPs enable weight-based mechanistic interpretability,https://arxiv.org/abs/2410.08417v2
+A9,2026-02-05,Structural Disentanglement in Bilinear MLPs via Architectural Inductive Bias,https://arxiv.org/abs/2602.05635v1
+A9,2023-05-05,A technical note on bilinear layers for interpretability,https://arxiv.org/abs/2305.03452v1
+A9,2024-06-06,Weight-based Decomposition: A Case for Bilinear MLPs,https://arxiv.org/abs/2406.03947v1
+A9,2020-12-23,Lattice gauge equivariant convolutional neural networks,https://arxiv.org/abs/2012.12901v2
+A9,2024-12-01,Bilinear Convolution Decomposition for Causal RL Interpretability,https://arxiv.org/abs/2412.00944v1
+A9,2021-11-08,Lattice gauge symmetry in neural networks,https://arxiv.org/abs/2111.04389v1
+A9,2017-12-19,Bilinear residual Neural Network for the identification and forecasting of dynamical systems,https://arxiv.org/abs/1712.07003v1
+A9,2020-11-07,On the spatial attention in Spatio-Temporal Graph Convolutional Networks for skeleton-based human action recognition,https://arxiv.org/abs/2011.03833v2
+A9,2021-09-29,Three-Stream 3D/1D CNN for Fine-Grained Action Classification and Segmentation in Table Tennis,https://arxiv.org/abs/2109.14306v1
+A9,2021-06-08,Progressive Spatio-Temporal Bilinear Network with Monte Carlo Dropout for Landmark-based Facial Expression Recognition with Uncertainty Estimation,https://arxiv.org/abs/2106.04332v1
+A9,2025-10-26,TABL-ABM: A Hybrid Framework for Synthetic LOB Generation,https://arxiv.org/abs/2510.22685v1
+A10,2022-02-27,The Spectral Bias of Polynomial Neural Networks,https://arxiv.org/abs/2202.13473v1
+A10,2022-02-05,The Implicit Bias of Gradient Descent on Generalized Gated Linear Networks,https://arxiv.org/abs/2202.02649v1
+A10,2020-11-27,Gradient Descent for Deep Matrix Factorization: Dynamics and Implicit Bias towards Low Rank,https://arxiv.org/abs/2011.13772v5
+A10,2022-09-16,Extrapolation and Spectral Bias of Neural Nets with Hadamard Product: a Polynomial Net Study,https://arxiv.org/abs/2209.07736v2
+A10,2022-07-21,The Neural Race Reduction: Dynamics of Abstraction in Gated Networks,https://arxiv.org/abs/2207.10430v1
+A10,2025-10-30,Mixture-of-Transformers Learn Faster: A Theoretical Study on Classification Problems,https://arxiv.org/abs/2510.27004v1
+A10,2025-11-10,Hybrid Autoencoders for Tabular Data: Leveraging Model-Based Augmentation in Low-Label Settings,https://arxiv.org/abs/2511.06961v1
+A10,2017-11-26,SkipNet: Learning Dynamic Routing in Convolutional Networks,https://arxiv.org/abs/1711.09485v2
+A10,2024-11-06,Flexible task abstractions emerge in linear networks with fast and bounded units,https://arxiv.org/abs/2411.03840v2
+A11,2026-12-13,"Closed-Gate Activations Carry One Bit: Binary-Gated Static Biases, Downstream Cascades, and Zero-Cost Sparsity Compensation in Gated MLPs",https://arxiv.org/abs/2612.21007v1
+A11,2026-08-07,Is SwiGLU's Open Positive Tail Necessary? Evidence from Closed-Tail Gating with MemGLU,https://arxiv.org/abs/2608.07323v1
+A11,2026-11-08,SGA-Sparse: Training Native SwiGLU Gates for Activation-Sparse and Low-Bit LLMs,https://arxiv.org/abs/2611.11223v1
+A11,2026-09-16,Weakening Neurons: An Input-Output Functionality in Transformers with Outsize Influence,https://arxiv.org/abs/2609.18612v1
+A11,2026-12-18,From 1 to n: gluing local contour deformations for lattice correlation functions,https://arxiv.org/abs/2612.31037v1
+A11,2026-07-20,All Tree-Level Massive Cosmological Correlators via Spectral Gluing,https://arxiv.org/abs/2607.18223v1
+A11,2026-11-16,Partial Gating Improves Language Modeling in MoE Transformers,https://arxiv.org/abs/2611.20663v2
+A11,2026-11-16,Convergence rates of moment--SOS hierarchies with correlative sparsity via gluing and projection,https://arxiv.org/abs/2611.20933v1
+A11,2026-10-23,Where Rounding Happens Matters: Rounding-Location Alignment Stabilizes LLM Reinforcement Learning,https://arxiv.org/abs/2610.32951v1
+A11,2026-09-22,GTR: Gated Token Recurrence for Efficient Dense Prediction,https://arxiv.org/abs/2609.26590v2
+A11,2026-07-30,Fairness Pruning: Locating Demographic Bias in GLU-MLP Layers via Differential Activations,https://arxiv.org/abs/2607.28319v1
+A11,2026-11-13,Local gluing classification and bulk-locked clock rings for $\mathbb{Z}_N$ models on a Klein bottle,https://arxiv.org/abs/2611.17816v1
+A11,2026-09-25,Transformer MLP Gate Thresholds Are Couplings to a Carried Reference Direction,https://arxiv.org/abs/2609.31956v1
+A11,2026-08-06,Cryptanalytic Extraction of Isolated Bias-Free GLU Feed-Forward Blocks by Antipodal Separation,https://arxiv.org/abs/2608.06631v1
+A11,2026-08-13,Graph Causal Optimal Transport and Wasserstein Distances,https://arxiv.org/abs/2608.13716v1
+A11,2026-12-22,Unitary Designs with Optimal Non-Clifford Resources and Depth,https://arxiv.org/abs/2612.37065v1
+A11,2026-11-02,Finite-horizon Optimal Consumption and Investment with Costly Income Adjustment,https://arxiv.org/abs/2611.03076v1
+A11,2026-12-21,When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space,https://arxiv.org/abs/2612.35476v1
+A11,2026-12-16,"Fibers of oriented matroids, gated amalgams, and Coxeter groups",https://arxiv.org/abs/2612.26393v1
+A11,2026-07-13,"Amplitude-Only FFN Intervention for Tool-Structured LLM Inference: Method, Gated Evaluation Protocol, and Cross-Model Empirical Results",https://arxiv.org/abs/2607.11183v5
+A11,2026-11-23,How to build and train your recurrent-depth model: A fixed-point perspective,https://arxiv.org/abs/2611.31513v1
+A11,2026-08-19,(Almost) quadruply optimal unitary designs in 1D,https://arxiv.org/abs/2608.18650v1
+A11,2026-12-07,Extracting Parameters from Deep Transformers,https://arxiv.org/abs/2612.10685v1
+A11,2026-09-30,Awakening of the Buddha: Subspace Learning During Population-Loss Plateaus,https://arxiv.org/abs/2609.39408v1
+A11,2026-12-08,Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M,https://arxiv.org/abs/2612.13092v2
+A11,2026-07-17,Kolmogorov--Arnold Networks for Small Language Models,https://arxiv.org/abs/2607.15525v1
+A11,2026-10-01,Dense Mixture-of-Experts as a Reparameterized Wide FFN: A Granularity Sweep at Fixed Compute,https://arxiv.org/abs/2610.02584v1
+A11,2026-11-19,A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights,https://arxiv.org/abs/2611.26450v1
+A11,2026-11-13,"Towards Seconds-level Video Representation: Quadratically Gated Feature Grid with Adaptive, Prediction-free Sampling",https://arxiv.org/abs/2611.17786v1
+A11,2026-08-13,Strong unitary designs in optimal depth and space,https://arxiv.org/abs/2608.13491v1
+A11,2026-10-23,SPA: Structure-Preserving Approximation of Gated Activations under FHE,https://arxiv.org/abs/2610.32065v1
+A11,2026-07-14,Fast measurement-based generation of large-scale Greenberger-Horne-Zeilinger state with atomic nuclear-spin qubits,https://arxiv.org/abs/2607.12565v1
+A11,2026-12-01,Identifiability of LLaMA-style decoders,https://arxiv.org/abs/2612.02679v1
+A11,2026-09-03,Metricity of separable quantum optimal transport with the Hilbert-Schmidt cost,https://arxiv.org/abs/2609.03769v2
+A11,2026-11-02,Correlators of the Jacobi Unitary Ensemble on a General Interval and Hurwitz Numbers,https://arxiv.org/abs/2611.02795v1
+A11,2026-12-07,Colliding Euler vortex rings and optimal vorticity growth,https://arxiv.org/abs/2612.10609v2
+A11,2026-10-29,The seeds and silhouettes of optimal gravitational shielding,https://arxiv.org/abs/2610.39262v1
+A11,2026-11-10,CP-MLPs: A Tensor-Rank Theory of Tied and Untied MLP Blocks,https://arxiv.org/abs/2611.13647v1
+A11,2026-09-22,LoRango: It Takes Two LoRAs to Unlock Hidden Behaviors in Diffusion Models,https://arxiv.org/abs/2609.25884v1
+A11,2026-08-25,Barycentric Weak Inner-Product Gromov-Wasserstein,https://arxiv.org/abs/2608.25145v1
+A11,2026-10-29,Toric codes all the way down: decoupling translation-invariant topological CSS codes in higher dimensions,https://arxiv.org/abs/2610.40592v3
+A11,2026-09-27,CipherGenome: Homomorphic Inference for Genomic Mixture-of-Experts,https://arxiv.org/abs/2609.35883v2
+A11,2026-12-07,Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100,https://arxiv.org/abs/2612.12081v2
+A11,2026-08-11,Optimal Convergence Rate for Periodic Homogenization of Rearrangement-Invariant Convex Hamilton--Jacobi Equations in Infinite Dimensions,https://arxiv.org/abs/2608.11449v1
+A11,2026-12-14,"Same Function, Different Edits",https://arxiv.org/abs/2612.22004v2
+A11,2026-10-18,A Self-Coupling Gaussian Extremal Inequality for Information-Constrained Optimal Transport with Applications to Rate-Distortion-Perception,https://arxiv.org/abs/2610.25041v1
+A11,2026-07-24,MTF-Net: Multi-Modal Temporal Feature Fusion Network for Pedestrian Intention Prediction,https://arxiv.org/abs/2609.20178v1
+A11,2026-12-24,"Same Function, Different Dynamics: Understanding Muon's Response to Reparameterization",https://arxiv.org/abs/2612.40446v1
+A11,2026-11-25,Quaternion-Tucker ZigZag Networks: Halving Transformer Backbone Parameters and Enabling Exact 2D Zero-Loss Continual Scaling,https://arxiv.org/abs/2611.33983v1
+A11,2026-11-30,Correlation functions from integrability: 2D fishnets,https://arxiv.org/abs/2611.41892v1
+A11,2026-12-21,On the Interaction of Tokens in a Dynamic Field,https://arxiv.org/abs/2612.34778v1
+A11,2026-08-03,Wiring Beats Blending: Structure-Aware Compensation for Transformer Downscaling,https://arxiv.org/abs/2608.02829v5
+A11,2026-12-16,Multi-Head Signed-Palette Attention: O(T * K) Decayed Linear Sequence Mixing That Outperforms RoPE + FlashAttention with Zero-Shot 8x Length Extrapolation,https://arxiv.org/abs/2612.26243v1
+A11,2026-10-19,An exactly solvable obstructed seam on a lattice Klein bottle: bulk-locked Majorana rings and register-dependent toric codes,https://arxiv.org/abs/2610.35931v1
+A11,2026-12-09,Fast Scalable Generative Surrogates for Parton-to-Reconstructed Jet Simulation on CMS Open Data,https://arxiv.org/abs/2612.44962v1
+A11,2026-09-13,Depth and Scale in the Sub-150M Regime: JugnuLM-53M vs JugnuLM-110M,https://arxiv.org/abs/2609.14715v1
+A11,2026-10-16,FuTransformer: FP8 prefill and INT4 decode for Llama-style inference on Hopper,https://arxiv.org/abs/2610.23796v1
+A11,2026-12-23,Support-Safe Functional Spectra for Gauge-Invariant Language Model Interventions,https://arxiv.org/abs/2612.38454v1
+A11,2026-10-06,Adaptive Mean Estimation by In-Context Learning: A Gradient-Flow Analysis,https://arxiv.org/abs/2610.07804v1
+A11,2026-12-11,ET$^5$: Efficient Initialization for Linearizing Vision Transformers with Test-Time Training,https://arxiv.org/abs/2612.17844v1
+A11,2026-11-24,Let The Pixels Through: Rethinking Long Skip Connections for Scalable Pixel Diffusion,https://arxiv.org/abs/2611.32151v1
+A11,2026-08-08,Sheaf-Based Federated Representation Learning,https://arxiv.org/abs/2608.10016v2
+A11,2026-11-04,NUMA-Torch: Compiler-Driven NUMA-Aware LLM Prefill on Multi-Socket CPUs,https://arxiv.org/abs/2611.07105v1
+A11,2026-10-29,Chiral superconductivity on a closed Klein bottle: a chirality wall and its Majorana seam spectrum,https://arxiv.org/abs/2610.40251v2
+A11,2026-12-17,"4D Topological Quantum Field Theory, part IV: (Twice) Extended Theories",https://arxiv.org/abs/2612.28058v1
+A11,2026-12-07,"LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams",https://arxiv.org/abs/2612.11563v1
+A11,2026-11-18,Asymptotic analysis of a $3\times3$-doubly periodic random lozenge tiling model of a hexagon,https://arxiv.org/abs/2611.24278v1
+A11,2026-09-03,Fast Polynomial Transcendentals for LLMs,https://arxiv.org/abs/2610.00049v1
+A11,2026-09-17,The exact region determined by Spearman's rho and Gini's gamma,https://arxiv.org/abs/2609.19890v1
+A11,2026-10-02,Conformal Bootstrap for surfaces with boundary in Liouville CFT. Part II: spectral resolution and bootstrap,https://arxiv.org/abs/2610.03539v1
+A11,2026-10-26,Smooth stationary water waves with multiple vortex spikes,https://arxiv.org/abs/2610.35129v2
+A11,2026-10-12,Scalable Quantum Monte Carlo for Shannon-Rényi Entropy: An Experiment-visitable Probe of Quantum Phases and Criticality,https://arxiv.org/abs/2610.16494v1
+A11,2026-09-25,Fate of Bouncing Singularities at Finite $G_N$,https://arxiv.org/abs/2609.31309v3
+A11,2026-09-25,Sipser-Spielman meets Dijkgraaf-Witten: non-Abelian qLDPC codes via twisted sheaf gauge theory and almost-constant-overhead magic state fountain,https://arxiv.org/abs/2609.31541v2
+A11,2026-11-24,Gauge symmetry permits extremely low-depth random unitary circuits,https://arxiv.org/abs/2611.33312v1
+A11,2026-10-28,From Local to Global: Sheaf-Theoretic Control Barrier Functions on Manifolds,https://arxiv.org/abs/2610.38781v1
+A11,2026-08-20,Systole Increasing Deformations to Maximal Translation Surfaces,https://arxiv.org/abs/2608.20264v2
+A11,2026-12-22,Integrability Does Not Melt: Conformal Blocks at Finite Temperature and Beyond,https://arxiv.org/abs/2612.37791v1
+A11,2026-08-17,On the stability of eigenvalues of varying bilinear forms in abstract Hilbertian settings and applications,https://arxiv.org/abs/2608.16788v2
+A11,2026-10-22,Graphical Rigidity of Continuous Variable Graph States under Gaussian Local Transformations,https://arxiv.org/abs/2610.31933v1
+A11,2026-12-06,Computing the geodesic diameter of portalgons,https://arxiv.org/abs/2612.09844v1
+A11,2026-07-30,"Harmonic, radial, and shell stability of the weighted Einstein constraints on the sphere at infinity",https://arxiv.org/abs/2607.28599v1
+A11,2026-12-04,Liouville Blocks from Spectral Networks Part II: Penner-type Matrix Models and CFT-abelianisation,https://arxiv.org/abs/2612.07241v1
+A11,2026-12-19,A framework for quantum generalized cohomology Part I. The quantum product,https://arxiv.org/abs/2612.32100v1
+A11,2026-11-09,The Alt-Phillips Multiple Membrane Free Boundary Problem,https://arxiv.org/abs/2611.11736v1
+A11,2026-12-08,Development and performance evaluation of a compact atom spin gyroscope,https://arxiv.org/abs/2612.12751v1
+A11,2026-12-15,"Four-manifolds and 2d CFTs, part I: towards a functorial AGT correspondence",https://arxiv.org/abs/2612.25121v1
+A11,2026-09-03,Cutting corners: exciting and magical bounds from the cusp bootstrap,https://arxiv.org/abs/2609.04041v2
+A11,2026-08-02,Exact Finite-$N$ eRS Surface-Defect Indices and Giant-Graviton Corrections in $\mathcal N=4$ SYM,https://arxiv.org/abs/2608.01349v2
+A11,2026-12-02,Extremal Geometry of Narain Lattices,https://arxiv.org/abs/2612.03720v1
+B1,2026,WavGateMamba: A Frequency-Enhanced and Gated Mamba Model for Multimodal Depression Detection,https://doi.org/10.1007/978-981-95-6950-2_7
+B1,2026,DGIM-SAM: dual-kernel gated interaction modulation and spectral adaptive modulation for real-time wildfire detection,https://doi.org/10.1088/1361-6501/aebaa4
+B3,2026,GLUScope: A Tool for Analyzing GLU Neurons in Transformer Language Models,https://doi.org/10.48550/arxiv.2602.23826
+B3,2026,Closed Gates Leak: Decomposing Adjacent-Layer Cancellation in Gated Language Models,https://doi.org/10.48550/arxiv.2610.39068
+B3,2026,Reader--Writer Coupling in Transformer MLPs,https://doi.org/10.48550/arxiv.2610.29340
+B3,2026,"One Bit of Superposition: What Quiet MLP Neurons Carry, and Why Models Need It",https://doi.org/10.5281/zenodo.25156394
+B4,2026,Language Model Circuits Are Sparse in the Neuron Basis,https://doi.org/10.48550/arxiv.2601.22594
+B4,2025,Mixture of Experts Made Intrinsically Interpretable,https://doi.org/10.48550/arxiv.2503.07639
+B4,2026,Beyond Linear Probes: Dynamic Safety Monitoring for Language Models,https://doi.org/10.48550/arxiv.2509.26238
+B4,2026,Towards Intrinsic Interpretability of Large Language Models: A Survey of Design Principles and Architectures,https://doi.org/10.18653/v1/2026.acl-long.1605
+B4,2026,Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety,https://doi.org/10.48550/arxiv.2611.08438
+B4,2025,Interpretability in Parameter Space: Minimizing Mechanistic Description Length with Attribution-based Parameter Decomposition,https://doi.org/10.48550/arxiv.2501.14926
+B4,2025,COSMIC: Generalized Refusal Direction Identification in LLM Activations,https://doi.org/10.18653/v1/2025.findings-acl.1310
+B4,2026,Shaping & Monitoring Models through their Internal Representations,https://doi.org/10.48550/arxiv.2611.07071
+B4,2026,PolySAE: Modeling Feature Interactions in Sparse Autoencoders via Polynomial Decoding,https://doi.org/10.48550/arxiv.2602.01322
+B4,2026,Disentangling MLP Neuron Weights in Vocabulary Space,https://doi.org/10.52202/087202-0743
+B4,2025,Parameterized Synthetic Text Generation with SimpleStories,https://doi.org/10.52202/085713-1234
+B4,2026,When Are Two Networks the Same? Tensor Similarity for Mechanistic Interpretability,https://doi.org/10.48550/arxiv.2605.15183
+B4,2026,Explicit Fuzzy Logic in the Feed-Forward Layer: Self-Forgetting Quantifiers Discover Legible Grammatical-Licensing Detectors,https://doi.org/10.48550/arxiv.2606.31845
+B4,2026,Task complexity shapes internal representations and robustness in neural networks,https://doi.org/10.1088/2632-2153/ae5503
+B4,2026,Legible-by-Construction: Attention and End-to-End Transformers,https://doi.org/10.48550/arxiv.2607.04319
+B4,2026,Hedonic Neurons: A Mechanistic Mapping of Latent Coalitions in Transformer MLPs,https://doi.org/10.48550/arxiv.2509.23684
+B4,2026,Individual Parameters in Weight-Sparse Transformers Appear Interpretable,https://doi.org/10.48550/arxiv.2607.02964
+B4,2026,"Training, Reading, and Editing Legible Transformers",https://doi.org/10.48550/arxiv.2607.08946
+B4,2026,"Tensor Methods for Language Models: From Token Representation to Training, Adaptation, Inference, Compression, and Interpretability",https://doi.org/10.48550/arxiv.2608.30505
+B4,2026,Closed Gates Leak: Decomposing Adjacent-Layer Cancellation in Gated Language Models,https://doi.org/10.48550/arxiv.2610.39068
+B4,2026,Bilinear autoencoders find interpretable manifolds,https://doi.org/10.48550/arxiv.2605.08891
+B4,2026,Benign Loss Landscapes Can Coexist with Worst-Case Hardness,https://doi.org/10.48550/arxiv.2609.13057
+B4,2026,The Carried Reference Tunes a Switch–Multiplier Continuum in Gated (GLU) MLPs,https://doi.org/10.5281/zenodo.22813297
+B4,2026,Reading Why: Born-Measured Attention with Exact Word Evidence on Light and Qubits,https://doi.org/10.48550/arxiv.2611.05355
+B4,2026,CP-MLPs: A Tensor-Rank Theory of Tied and Untied MLP Blocks,https://doi.org/10.48550/arxiv.2611.13647
+B4,2026,Discovering Circuits by Factorizing Weight-Activation Products,https://doi.org/10.48550/arxiv.2612.13196
+B4,2026,"Certifying Neural Retrieval Decisions Without Full Execution: Minimal Evidence, Counterfactuals, and the Limits of Early Certification in a Frozen Reranker",https://doi.org/10.5281/zenodo.25421534
+B4,2025,Finding Manifolds With Bilinear Autoencoders,https://doi.org/10.48550/arxiv.2510.16820
+B4,2025,Interpretable Deep Prototype-Based Neural Networks: Can a 1 Look like a 0?,https://doi.org/10.3390/electronics14183584
+B4,2025,Converting MLPs into Polynomials in Closed Form,https://doi.org/10.48550/arxiv.2502.01032
+B4,2025,Network and Compiler Optimizations for Efficient Linear Algebra Kernels in Private Transformer Inference,https://doi.org/10.48550/arxiv.2512.11135
+B4,2024,Bilinear Convolution Decomposition for Causal RL Interpretability,https://doi.org/10.48550/arxiv.2412.00944
+B4,2025,Preserving Bilinear Weight Spectra with a Signed and Shrunk Quadratic Activation Function,https://doi.org/10.48550/arxiv.2509.01874
+B4,2025,"Connecting neural networks, automata theory and tensor network methods for sequence data learning",https://doi.org/10.71781/32647
+B4,2026,Structural Disentanglement in Bilinear MLPs via Architectural Inductive Bias,https://doi.org/10.48550/arxiv.2602.05635
+B4,2026,Private and interpretable clinical prediction with quantum-inspired tensor train models,https://doi.org/10.48550/arxiv.2602.06110
+B4,2026,On the Role of Depth in the Expressivity of RNNs,https://doi.org/10.48550/arxiv.2604.02201
+B4,2026,Sparsity Moves Computation: How FFN Architecture Reshapes Attention in Small Transformers,https://doi.org/10.48550/arxiv.2605.09403
+B4,2026,Weights Read and Write Features: Scalable Parameter Decomposition Grounded in Activation Space,https://doi.org/10.48550/arxiv.2609.37731
+B4,2026,Prime-Weighted Exponential Neurons: Traceability in Artificial Intelligence and Robotic Systems,https://doi.org/10.1109/smc63593.2026.11788608
+B4,2026,"Same Function, Same Learning Coefficient, Different Estimates",https://doi.org/10.5281/zenodo.25665051
+B5,2026,Dissecting Outlier Dynamics in LLM NVFP4 Pretraining,https://doi.org/10.48550/arxiv.2602.02047
+B5,2026,Closed Gates Leak: Decomposing Adjacent-Layer Cancellation in Gated Language Models,https://doi.org/10.48550/arxiv.2610.39068
+B5,2026,Decoupled Alignment for Robust Plug-and-Play Adaptation,https://doi.org/10.52202/087202-0138
+B5,2026,Massive Activation Gating Channel in Large Language Models,https://doi.org/10.48550/arxiv.2610.07661
+B5,2026,Inference-Time Machine Unlearning via Gated Activation Redirection,https://doi.org/10.48550/arxiv.2605.12765
+B5,2026,Beyond Outliers: A Data-Free Layer-wise Mixed-Precision Quantization Approach Driven by Numerical and Structural Dual-Sensitivity,https://doi.org/10.18653/2026.emnlp-main.1106
+B5,2026,Kurtosis-Aware Coupled Sparsity: Training-Free Activation Sparsity for Large Language Models,https://doi.org/10.18653/2026.emnlp-main.1884
+B5,2025,Understanding Post-Training Structural Changes in Large Language Models,https://doi.org/10.48550/arxiv.2509.17866
+B5,2026,"Disentangling Geometry, Performance, and Training in Language Models",https://doi.org/10.48550/arxiv.2602.20433
+B5,2024,Designing Large Foundation Models for Efficient Training and Inference: A Survey,https://doi.org/10.48550/arxiv.2409.01990
+B5,2026,GALA: Generation-Aware Cross-Modal Alignment for Text-to-Time-Series Synthesis,https://doi.org/10.48550/arxiv.2608.13741
+B5,2025,Training compute-optimal transformer encoder models,https://doi.org/10.18653/v1/2025.emnlp-main.1804
+B5,2026,"Low-Precision Training of Large Language Models: Methods, Challenges, and Opportunities",https://doi.org/10.1109/tpami.2026.3718968
+B5,2026,Dense Mixture-of-Experts as a Reparameterized Wide FFN: A Granularity Sweep at Fixed Compute,https://doi.org/10.48550/arxiv.2610.02584
+B5,2026,Rethinking Expert Trajectory Utilization in LLM Post-training for Mathematical Reasoning,https://doi.org/10.18653/v1/2026.acl-long.1528
+B5,2026,Emergent Consciousness Indicators in Large Language Models: A Longitudinal Analysis of Training Dynamics,https://doi.org/10.5281/zenodo.20100089
+B5,2026,Weakening Neurons: An Input-Output Functionality in Transformers with Outsize Influence,https://doi.org/10.18653/2026.emnlp-main.455
+B5,2026,Forward Pass Domain Adaptation (Without Cross-Layer Backpropagation),https://doi.org/10.48550/arxiv.2608.14563
+B5,2024,"Limiting factors for the continued scaling of Large Langauge Models : Data Sets, efficient systems for training, model architecture and novel hardware",https://doi.org/10.70675/f705b608z49b0z490cz88dez9f4819f93f11
+B5,2026,"The Spike, the Sparse and the Sink: Anatomy of Massive Activations and Attention Sinks",https://doi.org/10.48550/arxiv.2603.05498
+B5,2026,"Same Function, Different Edits",https://doi.org/10.48550/arxiv.2612.22004
+B5,2026,"Locate, steer, and improve: A practical survey of actionable mechanistic interpretability in large language models",https://doi.org/10.1016/j.cosrev.2026.101011
+B5,2025,Bilinear MLPs enable weight-based mechanistic interpretability,https://doi.org/10.48550/arxiv.2410.08417
+B5,2026,SANA-Video 2.0: Hybrid Linear Attention with Attention Residuals for Efficient Video Generation,https://doi.org/10.48550/arxiv.2607.21553
+B5,2026,AWM: Accurate Weight-Matrix Fingerprint for Large Language Models,https://doi.org/10.48550/arxiv.2510.06738
+B5,2026,ProteinJEPA: Latent prediction improves protein language model pretraining,https://doi.org/10.48550/arxiv.2605.07554
+B5,2026,"The Structural Origin of Attention Sink: Variance Discrepancy, Super Neurons, and Dimension Disparity",https://doi.org/10.48550/arxiv.2605.06611
+B5,2026,Deep Learning: A Case-Based Handbook,https://doi.org/10.48550/arxiv.2612.43566
+B5,2025,RiNALMo: general-purpose RNA language models can generalize well on structure prediction tasks,https://doi.org/10.1038/s41467-025-60872-5
+B5,2026,From Signal Degradation to Computation Collapse: Uncovering the Two Failure Modes of LLM Quantization,https://doi.org/10.18653/v1/2026.findings-acl.1162
+B6,2026,On Parameter Symmetries and Conservation Laws in Gradient Flow,https://doi.org/10.48550/arxiv.2609.34549
+B6,2026,EEG-ChTABNet: A Dual-Branch Channel-Wise Transformer with Gated Attention-Branch Network for EEG-Based Classification of Dementia,https://doi.org/10.3390/biomedicines14061345
+B6,2026,Reader--Writer Coupling in Transformer MLPs,https://doi.org/10.48550/arxiv.2610.29340
+B6,2026,How Do DiTs Denoise? An Aggregator-Predictor View of Attention and MLPs,https://doi.org/10.48550/arxiv.2610.29854
+B6,2026,Dual-Branch Adaptive Diffusion and Motion-Guided Temporal Alignment for Robust Invisible Video Watermarking,https://doi.org/10.21203/rs.3.rs-10313334/v1
+B6,2026,Dual-Stream MLP Is All You Need for CTR Prediction,https://doi.org/10.1145/3819238
+B6,2026,SPAFNet: Semantic Prior-Guided Progressive Alignment and Gated Bidirectional Fusion for Unaligned RGB-T Salient Object Detection,https://doi.org/10.3390/app162312135
+B6,2026,Remote Sensing Change Detection via Hierarchical Flow Alignment and Cross Scale Modeling,https://doi.org/10.1109/jstars.2026.3756433
+B6,2023,Learning Optical Flow and Scene Flow With Bidirectional Camera-LiDAR Fusion,https://doi.org/10.1109/tpami.2023.3330866
+B6,2026,"Learning as an Anisotropic Fixed Point of Gradient-Induced Geometry: Depth Coarse-Graining, Weight-Activity Duality, and Stability of the Lifted Tensor",https://doi.org/10.48550/arxiv.2612.04632
+B6,2025,Gated Fusion Networks for Multi-Modal Violence Detection,https://doi.org/10.3390/ai6100259
+B6,2025,LREGT: Local Relationship Enhanced Gated Transformer for Image Captioning,https://doi.org/10.32604/cmc.2025.065169
+B6,2023,Learning High-frequency Feature Enhancement and Alignment for Pan-sharpening,https://doi.org/10.1145/3581783.3611937
+B6,2025,Instance-Adaptive Gated Fusion Of Multi-Transform Image Representations,https://openalex.org/W7134504437
+B6,2026,Frequency-Guided Deformable Networks for Continuous Phase Alignment,https://doi.org/10.48550/arxiv.2603.21718
+B6,2026,AHPA: Adaptive Hierarchical Prior Alignment for Diffusion Transformers,https://doi.org/10.48550/arxiv.2605.03317
+B6,2026,NeuroAttnFuseNet dual branch attention fusion for brain tumor MRI classification,https://doi.org/10.1007/s44163-026-01995-6
+B6,2026,Cross-modal consistency gated fusion network for selfie-based body satisfaction prediction,https://doi.org/10.1038/s41598-026-68842-7
+B6,2026,D2G-Mamba: A Distribution-to-Geometry Alignment Paradigm for Efficient Cross-Modal Object Detection,https://doi.org/10.1109/access.2026.3701882
+B6,2026,CoAlignNet: A Robust Multimodal 3-D Object Detection Model With Collaborative Alignment and Refinement,https://doi.org/10.1109/access.2026.3706400
+B6,2026,GAAT: Geometry-Aware Alignment Transformer for Multimodal UAV Perception,https://doi.org/10.48550/arxiv.2608.27971
+B6,2023,VoLTA: Vision-Language Transformer with Weakly-Supervised Local-Feature Alignment,https://doi.org/10.48550/arxiv.2210.04135
+B6,2026,Reliability gated cross-modal attention with shear reparameterized directional reasoning for RGB-thermal salient object detection,https://doi.org/10.1038/s41598-026-72418-w
+B6,2026,SARA: Semantically Adaptive Relational Alignment for Video Diffusion Models,https://doi.org/10.48550/arxiv.2605.07800
+B6,2026,HAB-Net: Bidirectional CNN-Transformer With Hierarchical Alignment for Remote Sensing Scene Classification,https://doi.org/10.1109/jstars.2026.3670965
+B6,2026,HSANet: Hierarchical Semantic Alignment Network via Local–Global Adaptive Injection for Cropland Extraction,https://doi.org/10.1109/jstars.2026.3694422
+B6,2025,Adaptive Gradient Masking for Balancing ID and MLLM-based Representations in Recommendation,https://doi.org/10.52202/085713-0481
+B6,2026,AS-UNet: A Lightweight U-Net with Asymmetric Strip Attention and Joint Gating for RGB Optical Landslide Segmentation,https://doi.org/10.3390/s26154820
+B6,2025,GDA-RoadSeg: an improved road segmentation network with gated depthwise attention feature fusion,https://doi.org/10.1007/s40747-025-02191-2
+B6,2026,Drug-conditioned Residue Gating with Bidirectional Cross-attention for Drug-target Binding Affinity Prediction,https://doi.org/10.22266/ijies2026.1031.47
+B7,2026,"Symmetry-Compatible Principle for Optimizer Design: Embeddings, LM Heads, SwiGLU MLPs, and MoE Routers",https://doi.org/10.48550/arxiv.2605.18106
+B7,2026,Revenge of Monosemanticity: Neuron Specialization as a New Form of Feature Learning in MLPs,https://doi.org/10.48550/arxiv.2608.24007
+B7,2026,Closed Gates Leak: Decomposing Adjacent-Layer Cancellation in Gated Language Models,https://doi.org/10.48550/arxiv.2610.39068
+B7,2026,Reader--Writer Coupling in Transformer MLPs,https://doi.org/10.48550/arxiv.2610.29340
+B7,2026,Principled Reflection Separation via Nonlinear Superposition and Feature Interaction,https://doi.org/10.48550/arxiv.2606.02831
+B7,2026,Magnitude-preserving Discriminators Enable Efficient GANs,https://doi.org/10.48550/arxiv.2612.25388
+B8,2022,The implicit bias of gradient descent: from linear classifiers to deep networks,https://openalex.org/W7220828635
+B8,2020,Implicit Bias of Gradient Descent for Mean Squared Error Regression with Two-Layer Wide Neural Networks,https://doi.org/10.48550/arxiv.2006.07356
+B8,2025,Feature Averaging: An Implicit Bias of Gradient Descent Leading to Non-Robustness in Neural Networks,https://doi.org/10.48550/arxiv.2410.10322
+B8,2021,Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability,https://doi.org/10.48550/arxiv.2103.00065
+B8,2026,The Implicit Bias of Steepest Descent with Mini-batch Stochastic Gradient,https://doi.org/10.48550/arxiv.2602.11557
+B8,2019,Convergence of Gradient Descent on Separable Data,https://doi.org/10.48550/arxiv.1803.01905
+B8,2023,Implicit Bias in Leaky ReLU Networks Trained on High-Dimensional Data,https://doi.org/10.48550/arxiv.2210.07082
+B8,2026,"Quotient Dynamics, Effective Curvature, and Implicit Bias in Positive Quadratic Networks",https://doi.org/10.48550/arxiv.2607.25624
+B8,2026,Non-asymptotic implicit bias of logistic regression at early-stage gradient descent dynamics,https://doi.org/10.48550/arxiv.2608.04382
+B8,2021,Gradient Descent on Two-layer Nets: Margin Maximization and Simplicity Bias,https://doi.org/10.48550/arxiv.2110.13905
+B8,2025,Implicit Regularization for Tubal Tensor Factorizations via Gradient Descent,https://doi.org/10.48550/arxiv.2410.16247
+B8,2026,Escape dynamics and implicit bias of one-pass SGD in overparameterized quadratic networks,https://doi.org/10.1088/2632-2153/aeb5a0
+B8,2021,A Unifying View on Implicit Bias in Training Linear Neural Networks,https://doi.org/10.48550/arxiv.2010.02501
+B8,2024,Feature learning as alignment: a structural property of gradient descent in non-linear neural networks,https://doi.org/10.48550/arxiv.2402.05271
+B8,2018,Implicit Regularization in Nonconvex Statistical Estimation: Gradient Descent Converges Linearly for Phase Retrieval and Matrix Completion,https://openalex.org/W2887611796
+B8,2022,Understanding Gradient Descent on Edge of Stability in Deep Learning,https://doi.org/10.48550/arxiv.2205.09745
+B8,2023,"(S)GD over Diagonal Linear Networks: Implicit bias, Large Stepsizes and Edge of Stability",https://doi.org/10.52202/075280-1279
+B8,2026,Gradient Descent as a Perceptron Algorithm: Understanding Dynamics and Implicit Acceleration,https://doi.org/10.48550/arxiv.2512.11587
+B8,2024,On the different regimes of stochastic gradient descent,https://doi.org/10.1073/pnas.2316301121
+B8,2021,Effects of Parameter Norm Growth During Transformer Training: Inductive Bias from Gradient Descent,https://doi.org/10.18653/v1/2021.emnlp-main.133
+B8,2020,The Geometry of Sign Gradient Descent,https://doi.org/10.48550/arxiv.2002.08056
+B8,2025,Scaling Law for Stochastic Gradient Descent in Quadratically Parameterized Linear Regression,https://doi.org/10.48550/arxiv.2502.09106
+B8,2025,Gradient Alignment in Physics-informed Neural Networks: A Second-Order Optimization Perspective,https://doi.org/10.52202/085713-5615
+B8,2026,The Implicit Bias of Adam and Muon on Smooth Homogeneous Neural Networks,https://doi.org/10.48550/arxiv.2602.16340
+B8,2026,The Implicit Bias of Normalized Momentum Mirror Descent for Separable Linear Classification,https://doi.org/10.48550/arxiv.2612.14387
+B8,2023,Understanding Incremental Learning of Gradient Descent: A Fine-grained Analysis of Matrix Sensing,https://doi.org/10.48550/arxiv.2301.11500
+B8,2018,On the Optimization of Deep Networks: Implicit Acceleration by Overparameterization,https://doi.org/10.48550/arxiv.1802.06509
+B8,2020,When does gradient descent with logistic loss find interpolating two-layer networks?,https://doi.org/10.48550/arxiv.2012.02409
+B8,2023,The Double-Edged Sword of Implicit Bias: Generalization vs. Robustness in ReLU Networks,https://doi.org/10.52202/075280-0389
+B8,2024,The Implicit Bias of Adam on Separable Data,https://doi.org/10.52202/079017-0756
+B9,,SGA-Sparse: Training Native SwiGLU Gates for Activation-Sparse and Low-Bit LLMs,https://openreview.net/forum?id=9UjCKdjvkl
+B9,,Confidence-Adaptive SwiGLU for Mixture-of-Experts,https://openreview.net/forum?id=oiALWzpWr0
+B9,,Official Comment to Reviewer kvHD II,https://openreview.net/forum?id=XZf6wObHX4
+B9,,Low-NEER patterns also occur in non-SwiGLU pretraining,https://openreview.net/forum?id=c4Jb4DH2oQ
+B9,,Response to reviewer 1QzP 1/2,https://openreview.net/forum?id=E1EHO0imOb
+B9,,Response to Reviewer NayG (1/2),https://openreview.net/forum?id=CbpWPbYHuv
+B9,,Learn-to-learn on Arbitrary Textual Conditioning: A Hypernetwork-Driven Meta-gated LLM,https://openreview.net/forum?id=a7LaDjVpTC
+B9,,Response to Reviewer aNH6 (2/3),https://openreview.net/forum?id=CbpWPbYHuv
+B9,,Dual Path Attribution: Efficient Attribution for SwiGLU-Transformers through Layer-Wise Target Propagation,https://openreview.net/forum?id=MrxQAx52Fd
+B9,,Dual Path Attribution: Efficient Attribution for SwiGLU-Transformers through Layer-Wise Target Propagation,https://openreview.net/forum?id=Qmm3HEqkD7
+B9,,"Common Origins, Divergent Destinations: The Development of Cross-Layer Alignment Under GELU and SwiGLU",https://openreview.net/forum?id=8MDrWfFj6H
+B9,,Muon on the Quotient: Gauge-Equivariant Descent for Homogeneous Networks,https://openreview.net/forum?id=yHxCX7wnSJ
+B9,,ELiT: An Expressive Lite Transformer for CTR Prediction with Error-Bounded Attention Approximation,https://openreview.net/forum?id=JaSWELr3cO
+B9,,"Symmetry-Compatible Principle for Optimizer Design: Embeddings, LM Heads, SwiGLU MLPs, and MoE Routers",https://openreview.net/forum?id=CROYfMoFTK
+B9,,"We explain why our 5M to 14M scratch regime and pretrained transfer tests are scientifically valid rather than toy probes, add a 3000 step d=256 WT103 run (314.8 vs. 333.2), three seed SwiGLU baselines (582.4), an isolated SiLU gate ablation (415.9 vs. 450.3), and <=4.92M Morse Channel Split runs (399.0 PPL).",https://openreview.net/forum?id=QDEuNl8Iwr
+B9,,"We add <=4.92M Morse Channel Split runs (399.0 PPL, 1.02x total FLOPs), three seed LLaMA SwiGLU baselines (582.4 PPL), a same stack SiLU gate ablation (415.9 vs. 450.3), GPT-2 layer depth ablations (L11 vs. L8-11 vs. all 12 layers), a 3000 step d=256 run (314.8 vs. 333.2), and Muon analysis, explaining how each control isolates the asked mechanism.",https://openreview.net/forum?id=QDEuNl8Iwr
+B9,,Response to reviewer KJr6,https://openreview.net/forum?id=E1EHO0imOb
+B9,,Response to Reviewer edPW (1/2),https://openreview.net/forum?id=s9Npo5C1Sz
+B9,,[3/6] Official Comment by Authors,https://openreview.net/forum?id=g9vPJ6jT9C
+B9,,[2/4] Official Comment by Authors,https://openreview.net/forum?id=g9vPJ6jT9C
+B9,,Additional Experimental Results,https://openreview.net/forum?id=g9vPJ6jT9C
+B9,,Certified Nonlinear Computing for Scaled FP8 Datapaths,https://openreview.net/forum?id=N3WWNTcVLT
+B9,,General comment,https://openreview.net/forum?id=E1EHO0imOb
+B9,,Analytic Activation Functions,https://openreview.net/forum?id=0kHbD6ad07
+B9,,PowLU: An Activation Function for Stable Pre-Training of LLMs,https://openreview.net/forum?id=HfzlVjEnmn
+B9,,Response to reviewer 8YGg,https://openreview.net/forum?id=E1EHO0imOb
+B9,,Response to Reviewer b4c1 [Part 1/2],https://openreview.net/forum?id=gmCR6gwMUA
+B10,,Bilinear MLPs enable weight-based mechanistic interpretability,https://openreview.net/forum?id=Z8PhowTmSb
+B10,,Bilinear MLPs enable weight-based mechanistic interpretability,https://openreview.net/forum?id=gI0kPklUKS
+B10,,"Reproducibility study of ""Bilinear MLPs enable weight-based mechanistic interpretability""",https://openreview.net/forum?id=Bnx3hf3mWp
+B10,,Review,https://openreview.net/forum?id=20PchaERit
+B10,,A Reproduction Study of Weight-Based Mechanistic Interpretability in Bilinear MLPs,https://openreview.net/forum?id=6k7qRdz7rD
+B10,,Weight-based Decomposition: A Case for Bilinear MLPs,https://openreview.net/forum?id=7eWhqbxpM3
+B10,,Weight-based Decomposition: A Case for Bilinear MLPs,https://openreview.net/forum?id=F5aRMT4lTq
+B10,,Bilinear Convolution Decomposition for Causal RL Interpretability,https://openreview.net/forum?id=xtzMRyh0es
+B10,,(Bilinear → Concatenation) Ablation,https://openreview.net/forum?id=nHR0C6jP9Q
+B10,,MLPs are Hebbians: Constructing Efficient Fact-Storing MLPs for Transformers,https://openreview.net/forum?id=fZd6X8gTRw
+B10,,MLPs Learn In-Context,https://openreview.net/forum?id=pUp94vHUP0
+B10,,MLPs Compass: What is Learned When MLPs are Combined with PLMs?,https://openreview.net/forum?id=JBHcKwg5xY
+B10,,Sparse bilinear preserving projections,https://openreview.net/forum?id=xghtiwQU6D
+B10,,On the identifiability of bilinear systems,https://openreview.net/forum?id=wuLry5Qa1q
+B10,,Efficient Compact Bilinear Pooling via Kronecker Product,https://openreview.net/forum?id=LT8vp8D8sk
+B10,,Scaling MLPs: A Tale of Inductive Bias,https://openreview.net/forum?id=R45A8eKcax
+B10,,Inquiry regarding MLPs,https://openreview.net/forum?id=4xckZu4MPG
+B10,,Training MLPs on Graphs without Supervision,https://openreview.net/forum?id=sqN6oEivvA
+B10,,Hadamard Product for Low-rank Bilinear Pooling,https://openreview.net/forum?id=suLIa8WRIv
+B11,,Plurality of value pluralism and AI value alignment,https://openreview.net/forum?id=AOokh1UYLH
+B11,,"Personalization, Personas, and Forecasting in Value Alignment",https://openreview.net/forum?id=MSw1mCdoRD
+B11,,Value Alignment from Unstructured Text,https://openreview.net/forum?id=EZCsVog2ni
+B11,,Dual Mechanisms of Value Expression: Intrinsic vs. Prompted Values in Large Language Models,https://openreview.net/forum?id=EYTEzCAMQt
+B11,,Adaptive Pluralistic Alignment: a pipeline for dynamic artificial democracy,https://openreview.net/forum?id=jqbTQES01Y
+B11,,Rethinking Diversity-Preserving RL for Pluralistic Alignment: Empirical Evidence from Rubric-Grounded Moral Reasoning,https://openreview.net/forum?id=7MaX9YaGB2
+B11,,Whose Alignment? Comparing LLM Process Alignment Across Diverse Organizational Decision Contexts,https://openreview.net/forum?id=7nG7Pmmfe7
+B11,,Chain of Alignment: Integrating Public Will with Expert Intelligence for Language Model Alignment,https://openreview.net/forum?id=QOSaR4Ur0v
+B11,,Mission Impossible: Universal Moral Alignment,https://openreview.net/forum?id=Zb5dackZai
+B11,,LLM Human Response Alignment: A Multi-Sample Debiasing Framework,https://openreview.net/forum?id=WR7aKVIqym
+B11,,Can Language Models Reason about Individualistic Human Values and Preferences?,https://openreview.net/forum?id=VUq1dDJBf0
+B11,,What Does the AI Doctor Value? Auditing Pluralism in the Clinical Ethics of Language Models,https://openreview.net/forum?id=LVI76WKzLS
+B11,,Pluralistic Alignment Over Time,https://openreview.net/forum?id=BLhVcPbEo8
+B11,,Event-Driven Reinforcement Learning for Pluralistic Alignment,https://openreview.net/forum?id=EuG97FYGBQ
+B11,,The Wedge Questions: Latent Cultural Boundaries in LLMs via Persona Projection Divergence,https://openreview.net/forum?id=zHQuHMzOuD
+B11,,Deference by Design: Pluralistic Alignment Is an Interface Problem,https://openreview.net/forum?id=0xprMah6Od
+B11,,Pluralistic AI Alignment Requires Inference-Time Multi-Objective Control,https://openreview.net/forum?id=utmfkj6dOY
+B11,,Aligning to Thousands of Preferences via System Message Generalization,https://openreview.net/forum?id=29PsrhMb3a
+B11,,From Distributional to Overton Pluralism: Investigating Large Language Model Alignment,https://openreview.net/forum?id=roe8GMahZL
+B11,,Being Considerate as a Pathway Towards Pluralistic Alignment for Agentic AI,https://openreview.net/forum?id=LeSvMN1CLV
+B11,,Efficacy of the SAGE-RT Dataset for Model Safety Alignment: A Comparative Study,https://openreview.net/forum?id=wl2vBu8jX4
+B11,,Representative Social Choice: From Learning Theory to AI Alignment,https://openreview.net/forum?id=k106hee6I6
+B11,,Position: LLM alignment data should be regulated as mass media,https://openreview.net/forum?id=tzrY97Sro7
+B11,,Are Large Language Models Consistent over Value-laden Questions?,https://openreview.net/forum?id=9fzdNxSVSV
+B11,,Pluralistic Preference Alignment via Sortition-Weighted RLHF,https://openreview.net/forum?id=4KAAfjh9sk
+B11,,Separating Value Disagreement from Data Uncertainty in Pluralistic Preference Data,https://openreview.net/forum?id=0X4RqiLYQf
+B11,,Inference-Time Alignment Control for Diffusion Models with Reinforcement Learning Guidance,https://openreview.net/forum?id=YVmxn2FcRn
+B11,,"Rules, Cases, and Reasoning: Positivist Legal Theory as a Framework for Pluralistic AI Alignment",https://openreview.net/forum?id=CSkBolLl0j
+B11,,Pedagogical Games: Paths to Generalisation for Agentic Moral Alignment,https://openreview.net/forum?id=VyVxlnVp9L
+B11,,Geometry of Values: Task Vector Composition for Ethical Preference Alignment in Language Models,https://openreview.net/forum?id=2D9TjlK867
+B11,,ToolAlignBench: Investigating Alignment Conflicts in Tool-Calling Enabled LLMs,https://openreview.net/forum?id=KJTiUm8b7d
+B11,,PAL: Pluralistic Alignment Framework for Learning from Heterogeneous Preferences,https://openreview.net/forum?id=cxBLcw64xq
+B11,,"When Disagreement Matters: Friction, Pluralistic Alignment, and National-Security AI",https://openreview.net/forum?id=s4EEngPrLS
+B11,,Adaptive Alignment: Dynamic Preference Adjustments via Multi-Objective Reinforcement Learning for Pluralistic AI,https://openreview.net/forum?id=KYrPaFeAyq
+B11,,"Bottom-Up and Top-Down Analysis of Values, Agendas, and Observations in Corpora and LLMs",https://openreview.net/forum?id=TEjZDOZ63H
+B11,,Group Robust Best-of-K Decoding of Language Models for Pluralistic Alignment,https://openreview.net/forum?id=JI6j4NUGHv
+B11,,Controllable Safety Alignment: Adapting LLMs to Diverse Safety Requirements without Re-Training,https://openreview.net/forum?id=C3BXdBvFNC
+B11,,Benchmarking Pluralistic Alignment Through Persona-Conditioned Behavioral Evaluation,https://openreview.net/forum?id=Jnsh1hHxKG
+B11,,Rethinking AI Alignment: From Static Rewards to Social Reinforcement Learning,https://openreview.net/forum?id=dm2o7hw14F
+B11,,Do LLMs Acknowledge Disputed Facts? A Benchmark for Factual Pluralism in LLMs,https://openreview.net/forum?id=jTwW1zMPYw
+B11,,Review People are not their Countries: Alignment Evaluation Beyond Nationality,https://openreview.net/forum?id=mLs1WcTUCA
+B12,,An efficient Spatial-Temporal model based on gated linear units for trajectory prediction,https://openreview.net/forum?id=d5sSt8UI3L
+B12,,Masked Gated Linear Unit,https://openreview.net/forum?id=5OnejG2SQH
+B12,,Masked Gated Linear Unit,https://openreview.net/forum?id=oxbzZCfVbn
+B12,,Speech Enhancement Generative Adversarial Network Architecture with Gated Linear Units and Dual-Path Transformers,https://openreview.net/forum?id=UugeoQUzxB
+B12,,A variational approach to quantum gated recurrent units,https://openreview.net/forum?id=jOrqtIpB73
+B12,,Product Units in Gated Recurrent Units Improve Nuclear-Mass Prediction,https://openreview.net/forum?id=vuQHbmQurv
+B12,,Polyphonic audio tagging with sequentially labelled data using CRNN with learnable gated linear units,https://openreview.net/forum?id=ShXk6Fvwbj
+B12,,SinGLU: Sinusoidal Gated Linear Units Improve Classification Accuracy of Small Vision Transformers,https://openreview.net/forum?id=qq4yipldw2
+B12,,Towards Understanding Gated Linear Recurrent Neural Networks,https://openreview.net/forum?id=yLA9l9hykz
+B12,,Depth-Gated LSTM,https://openreview.net/forum?id=TfWK8qgKyM
+B12,,On the Role of Transformer Feed-Forward Layers in Nonlinear In-Context Learning,https://openreview.net/forum?id=7u3GLaafyF
+B12,,Gated Domain Units for Multi-source Domain Generalization,https://openreview.net/forum?id=V7BvYJyTmM
+B12,,ReLEx: Regularisation for Linear Extrapolation in Neural Networks with Rectified Linear Units,https://openreview.net/forum?id=y9FfROBftW
+B12,,Convolutional Gated Recurrent Units Fusion for Video Action Recognition,https://openreview.net/forum?id=dHCFNshEwp
+B12,,Behavior-Dependent Linear Recurrent Units for Efficient Sequential Recommendation,https://openreview.net/forum?id=kT901Vk27Q
+B12,,Behavior-Dependent Linear Recurrent Units for Efficient Sequential Recommendation,https://openreview.net/forum?id=JwshvdQNEi
+B12,,EIC is Invariant to Units and Linear Scaling,https://openreview.net/forum?id=RKQ2bSqJdS
+B12,,Flat Channels to Infinity in Neural Loss Landscapes,https://openreview.net/forum?id=KXfIoUMlzA
+B12,,Gated Slot Attention for Efficient Linear-Time Sequence Modeling,https://openreview.net/forum?id=ROYJRPWE74
+B12,,Gated Slot Attention for Efficient Linear-Time Sequence Modeling,https://openreview.net/forum?id=9CTi1N9iyb
+B12,,Gated Slot Attention for Efficient Linear-Time Sequence Modeling,https://openreview.net/forum?id=jY4PhQibmg
+B12,,Robust Gated Linear RNNs via a Single Linear Time-Invariant Recurrent Layer,https://openreview.net/forum?id=OQN0D8SKDd
+B12,,Linear Recurrent Units for Sequential Recommendation,https://openreview.net/forum?id=q7816utjzI
+B13,,Confidence-Adaptive SwiGLU for Mixture-of-Experts,https://openreview.net/forum?id=oiALWzpWr0
+B13,,Low-NEER patterns also occur in non-SwiGLU pretraining,https://openreview.net/forum?id=c4Jb4DH2oQ
+B13,,Regarding outliers.,https://openreview.net/forum?id=D2qMFfYlYb
+B13,,Establishing Causal Relationships Between Outliers,https://openreview.net/forum?id=rLX7Vyyzus
+B13,,Response to reviewer 8YGg,https://openreview.net/forum?id=E1EHO0imOb
+B13,,Propagation of Systematic Outliers,https://openreview.net/forum?id=rLX7Vyyzus
+B13,,Quantitative Definition of Outliers,https://openreview.net/forum?id=rLX7Vyyzus
+B13,,Quantitative Definition of Outliers,https://openreview.net/forum?id=rLX7Vyyzus
+B13,,SGA-Sparse: Training Native SwiGLU Gates for Activation-Sparse and Low-Bit LLMs,https://openreview.net/forum?id=9UjCKdjvkl
+B13,,Outliers and the Simpson's Paradox,https://openreview.net/forum?id=9rM2wr1RMX
+C1,2019-07-20,Spectral Graph Matching and Regularized Quadratic Relaxations I: The Gaussian Model,https://arxiv.org/abs/1907.08880v1
+C1,2024-09-19,Scaling FP8 training to trillion-token LLMs,https://arxiv.org/abs/2409.12517v2
+C1,2026-11-28,Towards Explainability with a Multi-Branch Gated and Cross-Attention Hybrid Rating Predictor Recommender System,https://arxiv.org/abs/2611.39145v1
+C1,2025-07-08,Low-depth quantum error correction via three-qubit gates in Rydberg atom arrays,https://arxiv.org/abs/2507.06096v2
+C1,2023-10-20,Equivariant Deep Weight Space Alignment,https://arxiv.org/abs/2310.13397v4
+C1,2021-09-18,Towards Joint Intent Detection and Slot Filling via Higher-order Attention,https://arxiv.org/abs/2109.08890v2
+C1,2023-01-28,ClusterFuG: Clustering Fully connected Graphs by Multicut,https://arxiv.org/abs/2301.12159v2
+C1,2026-08-31,End-to-End Neural Shrinkage of Indefinite Pairwise Correlation Matrices for Small-Cap-Inclusive Portfolios,https://arxiv.org/abs/2608.30446v1
+C1,2022-07-05,Critical measures on higher genus Riemann surfaces,https://arxiv.org/abs/2207.02068v1
+C1,2017-02-22,Fast Algorithms for Designing Multiple Unimodular Waveforms With Good Correlation Properties,https://arxiv.org/abs/1702.06821v1
+C1,2026-02-09,Anomalous spin transport in integrable random quantum circuits,https://arxiv.org/abs/2602.09098v1
+C1,2026-12-11,Robust Newton-Based Generalized Shannon Entropy Adaptive Filter,https://arxiv.org/abs/2612.18143v1
+C1,2025-11-26,SVEMnet: An R package for Self-Validated Elastic-Net Ensembles and Multi-Response Optimization in Small-Sample Mixture-Process Experiments,https://arxiv.org/abs/2511.20968v4
+C1,2026-08-10,Cohen's f or Mean Standardized Differences? Assessing Covariate Balance with Multivalued Treatments,https://arxiv.org/abs/2608.10266v2
+C1,2025-10-13,Variational Mixture of Graph Neural Experts for Alzheimer's Disease Recognition across Frequency Bands in EEG Brain Networks,https://arxiv.org/abs/2510.11917v4
+C1,2026-08-26,CardioFusion-AI: Robust ECG--PPG Fusion for Multimodal Physiological Monitoring Under Signal Degradation,https://arxiv.org/abs/2608.26000v1
+C1,2016-04-04,Redshift Weights for Baryon Acoustic Oscillations : Application to Mock Galaxy Catalogs,https://arxiv.org/abs/1604.01050v1
+C2,2026-11-10,CP-MLPs: A Tensor-Rank Theory of Tied and Untied MLP Blocks,https://arxiv.org/abs/2611.13647v1
+C2,2026-12-01,Identifiability of LLaMA-style decoders,https://arxiv.org/abs/2612.02679v1
+C2,2026-12-07,Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100,https://arxiv.org/abs/2612.12081v2
+C2,2023-03-27,mSPD-NN: A Geometrically Aware Neural Framework for Biomarker Discovery from Functional Connectomics Manifolds,https://arxiv.org/abs/2303.14986v1
+C2,2026-04-07,Cross-Platform Fused MoE Dispatch in Triton: Portable Expert Routing Without CUDA,https://arxiv.org/abs/2605.23911v1
+C2,2026-09-16,Weakening Neurons: An Input-Output Functionality in Transformers with Outsize Influence,https://arxiv.org/abs/2609.18612v1
+C2,2026-10-16,FuTransformer: FP8 prefill and INT4 decode for Llama-style inference on Hopper,https://arxiv.org/abs/2610.23796v1
+C2,2026-08-19,(Almost) quadruply optimal unitary designs in 1D,https://arxiv.org/abs/2608.18650v1
+C3,2026-04-20,Depth Registers Unlock W4A4 on SwiGLU: A Reader/Generator Decomposition,https://arxiv.org/abs/2604.18128v2
+C3,2026-05-18,"Symmetry-Compatible Principle for Optimizer Design: Embeddings, LM Heads, SwiGLU MLPs, and MoE Routers",https://arxiv.org/abs/2605.18106v5
+C3,2026-02-02,Dissecting Outlier Dynamics in LLM NVFP4 Pretraining,https://arxiv.org/abs/2602.02047v1
+C3,2026-05-25,PowLU: An Activation Function for Stable Pre-Training of LLMs,https://arxiv.org/abs/2605.25704v1
+C3,2026-03-23,dynActivation: A Trainable Activation Family for Adaptive Nonlinearity,https://arxiv.org/abs/2603.22154v1
+C3,2026-02-27,ReDON: Recurrent Diffractive Optical Neural Processor with Reconfigurable Self-Modulated Nonlinearity,https://arxiv.org/abs/2602.23616v3
+C3,2024-09-19,Scaling FP8 training to trillion-token LLMs,https://arxiv.org/abs/2409.12517v2
+C3,2025-01-14,Transforming Indoor Localization: Advanced Transformer Architecture for NLOS Dominated Wireless Environments with Distributed Sensors,https://arxiv.org/abs/2501.07774v2
+C3,2025-01-30,On the Role of Transformer Feed-Forward Layers in Nonlinear In-Context Learning,https://arxiv.org/abs/2501.18187v4
+C3,2026-05-03,Learn-To-Learn on Arbitrary Textual Conditioning: A Hypernetwork-Driven Meta-Gated LLM,https://arxiv.org/abs/2605.01973v4
+C3,2026-05-26,More Expressive Feedforward Layers: Part I. Token-Adaptive Mixing of Activations,https://arxiv.org/abs/2605.26647v3
+C3,2024-11-20,Deriving Activation Functions Using Integration,https://arxiv.org/abs/2411.13010v3
+C3,2026-12-18,Full Parameter Extraction on Multilayer Transformers with Discrete Token-ID Inputs,https://arxiv.org/abs/2612.30743v1
+C3,2026-11-27,Localizing and Fixing the Instability of Hadamard Rotations on 4-bit Vision Transformers,https://arxiv.org/abs/2611.37100v1
+C3,2023-09-20,BTLM-3B-8K: 7B Parameter Performance in a 3B Parameter Model,https://arxiv.org/abs/2309.11568v1
+C3,2026-12-16,MoEP+: Enhancing Modular Expert Paths for Data-Efficient Language Modeling,https://arxiv.org/abs/2612.26566v1
+C3,2026-04-15,Three-Phase Transformer,https://arxiv.org/abs/2604.14430v1
+C3,2026-02-15,Synergistic Intra and Cross-Layer Regularization Losses for MoE Expert Specialization,https://arxiv.org/abs/2602.14159v2
+C3,2026-05-15,Measuring Maximum Activations in Open Large Language Models,https://arxiv.org/abs/2605.15572v2
+C3,2026-09-27,CipherGenome: Homomorphic Inference for Genomic Mixture-of-Experts,https://arxiv.org/abs/2609.35883v2
+C3,2026-12-07,Extracting Parameters from Deep Transformers,https://arxiv.org/abs/2612.10685v1
+C3,2026-10-16,FuTransformer: FP8 prefill and INT4 decode for Llama-style inference on Hopper,https://arxiv.org/abs/2610.23796v1
+C3,2024-10-10,Bilinear MLPs enable weight-based mechanistic interpretability,https://arxiv.org/abs/2410.08417v2
+C3,2026-12-08,Variance-Restored Associative Right-Whitening for Continual Low-Rank Adaptation of Large Language Models,https://arxiv.org/abs/2612.12461v1
+C3,2025-11-17,From Black-Box to White-Box: Control-Theoretic Neural Network Interpretability,https://arxiv.org/abs/2511.12852v1
+C3,2026-12-24,Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding,https://arxiv.org/abs/2612.40254v1
+C3,2026-09-30,Awakening of the Buddha: Subspace Learning During Population-Loss Plateaus,https://arxiv.org/abs/2609.39408v1
+C3,2026-12-09,Fast Scalable Generative Surrogates for Parton-to-Reconstructed Jet Simulation on CMS Open Data,https://arxiv.org/abs/2612.44962v1
+C3,2026-12-01,Identifiability of LLaMA-style decoders,https://arxiv.org/abs/2612.02679v1
+C3,2026-12-21,When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space,https://arxiv.org/abs/2612.35476v1
+C3,2025-06-16,GLU Attention Improve Transformer,https://arxiv.org/abs/2507.00022v2
+C3,2019-05-16,Gated Convolutional Neural Networks for Domain Adaptation,https://arxiv.org/abs/1905.06906v1
+C3,2025-11-12,Mixture-of-Channels: Exploiting Sparse FFNs for Efficient LLMs Pre-Training and Inference,https://arxiv.org/abs/2511.09323v1
+C3,2026-10-23,SPA: Structure-Preserving Approximation of Gated Activations under FHE,https://arxiv.org/abs/2610.32065v1
+C3,2026-11-13,"Towards Seconds-level Video Representation: Quadratically Gated Feature Grid with Adaptive, Prediction-free Sampling",https://arxiv.org/abs/2611.17786v1
+C3,2026-06-08,RankGLU: Residual Gated Score Formation for Cross-Sectional Stock Prediction,https://arxiv.org/abs/2606.08930v1
+C3,2026-08-31,Can Video World Models Track Unobserved World States?,https://arxiv.org/abs/2608.30692v2
+C3,2020-02-12,GLU Variants Improve Transformer,https://arxiv.org/abs/2002.05202v1
+C3,2024-08-22,Modeling Time-Dependent Responses of Optical Compressors with Selective State Space Models,https://arxiv.org/abs/2408.12549v4
+C4,2026-05-18,"Symmetry-Compatible Principle for Optimizer Design: Embeddings, LM Heads, SwiGLU MLPs, and MoE Routers",https://arxiv.org/abs/2605.18106v5
+C4,2026-04-20,Depth Registers Unlock W4A4 on SwiGLU: A Reader/Generator Decomposition,https://arxiv.org/abs/2604.18128v2
+C4,2026-04-15,Three-Phase Transformer,https://arxiv.org/abs/2604.14430v1
+C4,2026-11-01,GatedV: Self-Gated Values for Transformer Language Models,https://arxiv.org/abs/2611.02145v2
+C4,2025-09-08,HAVE: Head-Adaptive Gating and ValuE Calibration for Hallucination Mitigation in Large Language Models,https://arxiv.org/abs/2509.06596v1
+C4,2026-12-11,ET$^5$: Efficient Initialization for Linearizing Vision Transformers with Test-Time Training,https://arxiv.org/abs/2612.17844v1
+C4,2026-05-25,Energy-Gated Attention and Wavelet Positional Encoding: Complementary Inductive Biases for Transformer Attention,https://arxiv.org/abs/2605.26355v1
+C4,2025-07-15,Internal Value Alignment in Large Language Models through Controlled Value Vector Activation,https://arxiv.org/abs/2507.11316v1
+C4,2026-10-23,Where Rounding Happens Matters: Rounding-Location Alignment Stabilizes LLM Reinforcement Learning,https://arxiv.org/abs/2610.32951v1
+C4,2026-12-07,Extracting Parameters from Deep Transformers,https://arxiv.org/abs/2612.10685v1
+C4,2026-12-18,Full Parameter Extraction on Multilayer Transformers with Discrete Token-ID Inputs,https://arxiv.org/abs/2612.30743v1
+C4,2026-05-21,Energy-Gated Attention: Spectral Salience as an Inductive Bias for Transformer Attention,https://arxiv.org/abs/2605.21842v1
+C4,2026-08-10,Why Post-Norm Transformers Collapse: Attention Amplification and Gradient Repair Failure,https://arxiv.org/abs/2608.09417v2
+C4,2025-11-13,Leveraging Parameter Space Symmetries for Reasoning Skill Transfer in LLMs,https://arxiv.org/abs/2511.10850v1
+C4,2026-12-08,Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M,https://arxiv.org/abs/2612.13092v2
+C4,2026-08-03,Wiring Beats Blending: Structure-Aware Compensation for Transformer Downscaling,https://arxiv.org/abs/2608.02829v5
+C4,2024-09-19,Scaling FP8 training to trillion-token LLMs,https://arxiv.org/abs/2409.12517v2
+C4,2026-06-28,Dead-Direction Conditioners: Gauge-Equivariant Preconditioning for Deep Networks,https://arxiv.org/abs/2606.29176v1
+C4,2026-12-14,"Same Function, Different Edits",https://arxiv.org/abs/2612.22004v2
+C4,2026-12-21,When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space,https://arxiv.org/abs/2612.35476v1
+C4,2026-02-15,Synergistic Intra and Cross-Layer Regularization Losses for MoE Expert Specialization,https://arxiv.org/abs/2602.14159v2
+C4,2026-05-06,Why Geometric Continuity Emerges in Deep Neural Networks: Residual Connections and Rotational Symmetry Breaking,https://arxiv.org/abs/2605.04971v2
+C4,2026-12-24,Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding,https://arxiv.org/abs/2612.40254v1
+C4,2026-12-01,Identifiability of LLaMA-style decoders,https://arxiv.org/abs/2612.02679v1
+C4,2026-09-24,Diffu-LoRA: A Novel Low-Rank Adaptation for Personalized Diffusion Models,https://arxiv.org/abs/2610.10550v1
+C4,2026-07-25,The Gate Always Closes: On Injecting Auxiliary Signals into Frozen Vision-Language Models,https://arxiv.org/abs/2607.23335v2
+C4,2026-12-29,"SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs",https://arxiv.org/abs/2612.46551v1
+C4,2022-08-09,Automated Generation of Shuttling Sequences for a Linear Segmented Ion Trap Quantum Computer,https://arxiv.org/abs/2208.04881v2
+C4,2026-11-19,A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights,https://arxiv.org/abs/2611.26450v1
+C4,2024-04-04,Hamiltonian simulation for low-energy states with optimal time dependence,https://arxiv.org/abs/2404.03644v2
+C5,2019-04-07,Compare More Nuanced:Pairwise Alignment Bilinear Network For Few-shot Fine-grained Learning,https://arxiv.org/abs/1904.03580v2
+C5,2026-12-23,"When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis",https://arxiv.org/abs/2612.39951v1
+C5,2019-08-04,Low-Rank Pairwise Alignment Bilinear Network For Few-Shot Fine-Grained Image Classification,https://arxiv.org/abs/1908.01313v3
+C5,2025-12-22,Scale-Invariant Robust Estimation of High-Dimensional Kronecker-Structured Matrices,https://arxiv.org/abs/2512.19273v1
+C5,2026-01-10,A Universal Bilinear Model for the Dependence of Void Asymmetry Distributions on $Ω_{m}$ and $σ_{8}$,https://arxiv.org/abs/2601.06589v3
+C5,2026-06-26,The effect of dark energy on the void-halo perpendicular alignments,https://arxiv.org/abs/2606.28151v2
+C5,2023-06-28,"Stochastic Methods in Variational Inequalities: Ergodicity, Bias and Refinements",https://arxiv.org/abs/2306.16502v1
+C5,2020-06-16,Cogradient Descent for Bilinear Optimization,https://arxiv.org/abs/2006.09142v1
+C5,2021-06-20,Cogradient Descent for Dependable Learning,https://arxiv.org/abs/2106.10617v1
+C5,2018-07-07,Optimistic mirror descent in saddle-point problems: Going the extra (gradient) mile,https://arxiv.org/abs/1807.02629v2
+C5,2020-03-23,"Explore Aggressively, Update Conservatively: Stochastic Extragradient Methods with Variable Stepsize Scaling",https://arxiv.org/abs/2003.10162v2
+C5,2025-10-27,How Muon's Spectral Design Benefits Generalization: A Study on Imbalanced Data,https://arxiv.org/abs/2510.22980v3
+C5,2019-07-05,Blind Image Quality Assessment Using A Deep Bilinear Convolutional Neural Network,https://arxiv.org/abs/1907.02665v1
+C5,2018-05-26,Nonlinear Inductive Matrix Completion based on One-layer Neural Networks,https://arxiv.org/abs/1805.10477v1
+C5,2024-05-06,QuadraNet V2: Efficient and Sustainable Training of High-Order Neural Networks with Quadratic Adaptation,https://arxiv.org/abs/2405.03192v2
+C5,2021-06-30,Dynamic Imaging using Deep Bi-linear Unsupervised Regularization (DEBLUR),https://arxiv.org/abs/2106.15785v1
+C5,2024-05-07,Towards a Theoretical Understanding of the 'Reversal Curse' via Training Dynamics,https://arxiv.org/abs/2405.04669v2
+C5,2026-11-26,Neural strategy of cognitive map representation informs position encoding in visual transformer,https://arxiv.org/abs/2611.35686v1
+C5,2016-11-16,Low-rank Bilinear Pooling for Fine-Grained Classification,https://arxiv.org/abs/1611.05109v2
+C5,2026-07-21,"Incompressible Navier-Stokes limit of non-bilinear kinetic equations and application to the BGK, nonlinear Fokker-Planck and Boltzmann-Fermi-Dirac equations",https://arxiv.org/abs/2607.18939v1
+C5,2021-12-13,Learning to Schedule in Parallel-Server Queues with Stochastic Bilinear Rewards,https://arxiv.org/abs/2112.06362v6
+C5,2025-05-26,Hybrid Bayesian Models for Community Detection with Application to a Colombian Conflict Network,https://arxiv.org/abs/2505.19399v2
+C5,2026-12-16,Damage Is All You Need: Mechanism-Informed Decision Optimization under Aggregate Observability in ARAM,https://arxiv.org/abs/2612.25950v1
+C5,2026-05-13,Network-Aware Bilinear Tokenization for Brain Functional Connectivity Representation Learning,https://arxiv.org/abs/2605.14048v3
+C5,2025-11-06,Signature-Based Universal Bilinear Approximations for Nonlinear Systems and Model Order Reduction,https://arxiv.org/abs/2511.04303v1
+C6,2024-10-12,Provable Acceleration of Nesterov's Accelerated Gradient for Rectangular Matrix Factorization and Linear Neural Networks,https://arxiv.org/abs/2410.09640v3
+C7,2020-11-03,Towards a Universal Gating Network for Mixtures of Experts,https://arxiv.org/abs/2011.01613v1
+C7,2026-02-05,Structural Disentanglement in Bilinear MLPs via Architectural Inductive Bias,https://arxiv.org/abs/2602.05635v1
+C7,2026-03-14,"Align Forward, Adapt Backward: Closing the Discretization Gap in Logic Gate Networks",https://arxiv.org/abs/2603.14157v1
+C7,2026-02-06,A Multiplicative Neural Network Architecture: Locality and Regularity of Approximation,https://arxiv.org/abs/2602.06374v2
+C7,2026-10-01,Overcoming Kernel Redundancy for Scaling Logic Gate Networks,https://arxiv.org/abs/2610.01069v1
+C7,2026-03-22,Federated Mixture-of-Experts Alignment on Mobile Edge Networks under Data Heterogeneity,https://arxiv.org/abs/2603.21276v2
+C7,2025-06-09,MoE-MLoRA for Multi-Domain CTR Prediction: Efficient Adaptation with Expert Specialization,https://arxiv.org/abs/2506.07563v3
+C7,2026-02-01,"Navigating Simply, Aligning Deeply: Winning Solutions for Mouse vs. AI 2025",https://arxiv.org/abs/2602.00982v1
+C7,2025-05-13,Adaptive Branch Specialization in Spectral-Spatial Graph Neural Networks for Certified Robustness,https://arxiv.org/abs/2505.08320v3
+C7,2025-10-24,Adaptive Graph Mixture of Residual Experts: Unsupervised Learning on Diverse Graphs with Heterogeneous Specialization,https://arxiv.org/abs/2510.21207v1
+C7,2025-10-30,Mixture-of-Transformers Learn Faster: A Theoretical Study on Classification Problems,https://arxiv.org/abs/2510.27004v1
+C7,2020-09-17,Cross-Modal Alignment with Mixture Experts Neural Network for Intral-City Retail Recommendation,https://arxiv.org/abs/2009.09926v1
+C7,2026-04-20,Domain-Specialized Object Detection via Model-Level Mixtures of Experts,https://arxiv.org/abs/2604.18256v1
+C7,2025-08-28,A Mixture of Experts Gating Network for Enhanced Surrogate Modeling in External Aerodynamics,https://arxiv.org/abs/2508.21249v1
+C7,2026-09-12,EI-DDLGN: Efficient Encrypted Inference with Deep Differentiable Logic Gate Networks under TFHE,https://arxiv.org/abs/2609.13636v1
+C7,2026-05-30,Dialectics of Alignment: Harnessing Unsafe Knowledge for Dynamic Safety Routing,https://arxiv.org/abs/2606.00686v3
+C7,2020-02-10,Deep Gated Networks: A framework to understand training and generalisation in deep learning,https://arxiv.org/abs/2002.03996v2
+C7,2026-10-25,DSGN: A Dual-Stream Gated Network for Scalable Simultaneous Surveillance and Containment,https://arxiv.org/abs/2610.34084v1
+C7,2026-12-23,AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection,https://arxiv.org/abs/2612.39426v1
+C7,2023-10-13,Semantics Alignment via Split Learning for Resilient Multi-User Semantic Communication,https://arxiv.org/abs/2310.09394v1
+C7,2026-02-03,Entropy-Aware Structural Alignment for Zero-Shot Handwritten Chinese Character Recognition,https://arxiv.org/abs/2602.03913v2
+C7,2026-08-30,Evolutionary Soups: Evolving Mixture-of-Experts for Multi-Objective LLM Alignment,https://arxiv.org/abs/2608.29978v1
+C7,2026-01-12,TAG-MoE: Task-Aware Gating for Unified Generative Mixture-of-Experts,https://arxiv.org/abs/2601.08881v2
+C7,2026-05-10,Sparsity Moves Computation: How FFN Architecture Reshapes Attention in Small Transformers,https://arxiv.org/abs/2605.09403v2
+C7,2011-07-18,Special section on statistics in neuroscience,https://arxiv.org/abs/1107.3382v1
+C7,2024-11-06,Flexible task abstractions emerge in linear networks with fast and bounded units,https://arxiv.org/abs/2411.03840v2
+C7,2025-11-07,SA-EMO: Structure-Aligned Encoder Mixture of Operators for Generalizable Full-waveform Inversion,https://arxiv.org/abs/2511.11627v1
+C7,2025-11-30,MoB: Mixture of Bidders,https://arxiv.org/abs/2512.10969v1
+C7,2017-12-22,Letter-Based Speech Recognition with Gated ConvNets,https://arxiv.org/abs/1712.09444v2
+C7,2026-07-30,Heterogeneous Ranking in Industrial-Scale Recommender Systems: A Case Study,https://arxiv.org/abs/2607.27577v1
+C7,2022-07-21,The Neural Race Reduction: Dynamics of Abstraction in Gated Networks,https://arxiv.org/abs/2207.10430v1
+C7,2025-05-27,Towards Interpretability Without Sacrifice: Faithful Dense Layer Decomposition with Mixture of Decoders,https://arxiv.org/abs/2505.21364v3
+C7,2026-03-10,"Model Merging in the Era of Large Language Models: Methods, Applications, and Future Directions",https://arxiv.org/abs/2603.09938v2
+C7,2025-06-17,Flat Channels to Infinity in Neural Loss Landscapes,https://arxiv.org/abs/2506.14951v4
+C7,2016-11-28,Unifying Multi-Domain Multi-Task Learning: Tensor and Neural Network Perspectives,https://arxiv.org/abs/1611.09345v1
+C7,2026-04-24,Towards Adaptive Continual Model Merging via Manifold-Aware Expert Evolution,https://arxiv.org/abs/2604.22464v1
+C7,2026-08-26,Drift-Aware Multimodal User Representation Learning via Multi-Scale Temporal Modeling and Sparse Mixture-of-Experts,https://arxiv.org/abs/2608.25773v2
+C7,2026-03-20,Mixture of Experts with Soft Nearest Neighbor Loss: Resolving Expert Collapse via Representation Disentanglement,https://arxiv.org/abs/2603.26734v1
+C7,2025-04-02,Advancing MoE Efficiency: A Collaboration-Constrained Routing (C2R) Strategy for Better Expert Parallelism Design,https://arxiv.org/abs/2504.01337v2
+C7,2026-05-19,CAT-MoEformer: Context-Aware Temporal MoE Transformer for Beam Prediction,https://arxiv.org/abs/2605.19997v1
+C7,2024-01-04,k-Winners-Take-All Ensemble Neural Network,https://arxiv.org/abs/2401.02092v1
+C7,2026-03-07,PolyGLU: State-Conditional Activation Routing in Transformer Feed-Forward Networks,https://arxiv.org/abs/2603.13347v1
+C7,2026-06-03,CoRe-MoE: Contrastive Reweighted Mixture of Experts for Multi-Terrain Humanoid Locomotion with Gait Adaptation,https://arxiv.org/abs/2606.04718v3
+C7,2026-08-17,Self-Routed Tensor Adapters for Parameter-Efficient Universal Visual Adaptation,https://arxiv.org/abs/2608.16384v1
+C7,2026-10-03,Localized Operator Learning with Adaptive Partition-of-Unity Mixture-of-Expert Networks,https://arxiv.org/abs/2610.04708v2
+C7,2025-11-10,Hybrid Autoencoders for Tabular Data: Leveraging Model-Based Augmentation in Low-Label Settings,https://arxiv.org/abs/2511.06961v1
+C7,2018-05-07,MEGAN: Mixture of Experts of Generative Adversarial Networks for Multimodal Image Generation,https://arxiv.org/abs/1805.02481v2
+C7,2025-03-16,MoECollab: Democratizing LLM Development Through Collaborative Mixture of Experts,https://arxiv.org/abs/2503.12592v1
+C7,2025-08-30,Mixture of Global and Local Experts with Diffusion Transformer for Controllable Face Generation,https://arxiv.org/abs/2509.00428v1
+C7,2026-04-29,Adaptive and Fine-grained Module-wise Expert Pruning for Efficient LoRA-MoE Fine-Tuning,https://arxiv.org/abs/2604.26340v1
+C7,2026-01-29,Rethinking Fusion: Disentangled Learning of Shared and Modality-Specific Information for Stance Detection,https://arxiv.org/abs/2601.21675v1
+C7,2026-03-20,Geometric Mixture-of-Experts with Curvature-Guided Adaptive Routing for Graph Representation Learning,https://arxiv.org/abs/2603.22317v1
+C7,2026-03-03,CMoE: Contrastive Mixture of Experts for Motion Control and Terrain Adaptation of Humanoid Robots,https://arxiv.org/abs/2603.03067v2
+C7,2025-09-16,NavMoE: Hybrid Model- and Learning-based Traversability Estimation for Local Navigation via Mixture of Experts,https://arxiv.org/abs/2509.12747v2
+C7,2026-10-06,Adaptive Mean Estimation by In-Context Learning: A Gradient-Flow Analysis,https://arxiv.org/abs/2610.07804v1
+C7,2024-05-15,M$^4$oE: A Foundation Model for Medical Multimodal Image Segmentation with Mixture of Experts,https://arxiv.org/abs/2405.09446v1
+C7,2017-11-26,SkipNet: Learning Dynamic Routing in Convolutional Networks,https://arxiv.org/abs/1711.09485v2
+C7,2024-05-16,A Foundation Model for Brain Lesion Segmentation with Mixture of Modality Experts,https://arxiv.org/abs/2405.10246v2
+C7,2025-12-19,MoE-TransMov: A Transformer-based Model for Next POI Prediction in Familiar & Unfamiliar Movements,https://arxiv.org/abs/2512.17985v1
+C7,2024-06-18,Interpretable Preferences via Multi-Objective Reward Modeling and Mixture-of-Experts,https://arxiv.org/abs/2406.12845v1
+C7,2026-01-02,HFedMoE: Resource-aware Heterogeneous Federated Learning with Mixture-of-Experts,https://arxiv.org/abs/2601.00583v1
+C7,2026-06-26,From Black-Box to Clinical Insight: A Multi-Stage Explainable Framework for Speech-Based Cognitive Impairment Detection,https://arxiv.org/abs/2606.27973v2
+C7,2026-06-10,Multi-Rate Mixture of Experts for Accelerating Liquid Neural Network Training,https://arxiv.org/abs/2606.12240v1
+C7,2023-10-04,Integrated Sensing and Communications Towards Proactive Beamforming in mmWave V2I via Multi-Modal Feature Fusion (MMFF),https://arxiv.org/abs/2310.02561v3
+C7,2025-11-02,A Framework Based on Graph Cellular Automata for Similarity Evaluation in Urban Spatial Networks,https://arxiv.org/abs/2511.00768v1
+C7,2026-02-17,ExpertWeaver: Unlocking the Inherent MoE in Dense LLMs with GLU Activation Patterns,https://arxiv.org/abs/2602.15521v1
+C7,2026-12-04,"From Dynamic Gating to Static Masks: Learned Channel Pruning for YOLO, Measured from Consumer GPUs to the Edge",https://arxiv.org/abs/2612.06692v1
+C7,2026-04-08,Q-Zoom: Query-Aware Adaptive Perception for Efficient Multimodal Large Language Models,https://arxiv.org/abs/2604.06912v1
+C7,2025-11-29,FiCoTS: Fine-to-Coarse LLM-Enhanced Hierarchical Cross-Modality Interaction for Time Series Forecasting,https://arxiv.org/abs/2512.00293v1
+C7,2024-10-14,Mixture of Experts Made Personalized: Federated Prompt Learning for Vision-Language Models,https://arxiv.org/abs/2410.10114v4
+C7,2025-05-25,Co-AttenDWG: Co-Attentive Dimension-Wise Gating and Expert Fusion for Multi-Modal Offensive Content Detection,https://arxiv.org/abs/2505.19010v2
+C7,2023-12-15,Optimal Transport Aggregation for Distributed Mixture-of-Experts,https://arxiv.org/abs/2312.09877v3
+C7,2026-09-03,Fast Polynomial Transcendentals for LLMs,https://arxiv.org/abs/2610.00049v1
+C7,2025-09-21,Fundamental Mechanisms of Human Learning: Implications for Research and Practice in Education,https://arxiv.org/abs/2509.17202v2
+C7,2025-02-20,Interpreting Adversarial Attacks and Defences using Architectures with Enhanced Interpretability,https://arxiv.org/abs/2502.15017v1
+C7,2024-09-24,Toward Mixture-of-Experts Enabled Trustworthy Semantic Communication for 6G Networks,https://arxiv.org/abs/2409.15695v1
+C7,2025-05-04,Learning Heterogeneous Mixture of Scene Experts for Large-scale Neural Radiance Fields,https://arxiv.org/abs/2505.02005v2
+C7,2024-02-15,Mixture of Experts for Network Optimization: A Large Language Model-enabled Approach,https://arxiv.org/abs/2402.09756v1
+C7,2025-04-09,FANeRV: Frequency Separation and Augmentation based Neural Representation for Video,https://arxiv.org/abs/2504.06755v4
+C7,2026-03-04,Joint Hardware-Workload Co-Optimization for In-Memory Computing Accelerators,https://arxiv.org/abs/2603.03880v1
+C7,2024-11-20,MERLOT: A Distilled LLM-based Mixture-of-Experts Framework for Scalable Encrypted Traffic Classification,https://arxiv.org/abs/2411.13004v1
+C7,2024-07-06,SAM-Med3D-MoE: Towards a Non-Forgetting Segment Anything Model via Mixture of Experts for 3D Medical Image Segmentation,https://arxiv.org/abs/2407.04938v1
+C7,2026-11-24,Centered Kernel Distance: Dimension-Free Error Bounds for Comparing Neural Representations,https://arxiv.org/abs/2611.33447v1
+C7,2025-10-19,L-MoE: End-to-End Training of a Lightweight Mixture of Low-Rank Adaptation Experts,https://arxiv.org/abs/2510.17898v2
+C7,2024-11-03,Reducing Biases in Record Matching Through Scores Calibration,https://arxiv.org/abs/2411.01685v3
+C7,2024-06-24,Theory on Mixture-of-Experts in Continual Learning,https://arxiv.org/abs/2406.16437v3
+C7,2025-11-11,OmniAID: Decoupling Semantics and Artifacts for Universal AI-Generated Image Detection in the Wild,https://arxiv.org/abs/2511.08423v4
+C7,2026-03-07,Language-Aware Distillation for Multilingual Instruction-Following Speech LLMs with ASR-Only Supervision,https://arxiv.org/abs/2603.07025v2
+C7,2026-07-27,A Cyclic Adaptation-Generalization Framework with Uncertainty-Guided Self-Paced Learning for Long-Term Brain-Machine Interfaces,https://arxiv.org/abs/2607.24031v1
+C7,2025-05-29,Can Emotion Fool Anti-spoofing?,https://arxiv.org/abs/2505.23962v1
+C8,2021-09-22,Robust Generalization of Quadratic Neural Networks via Function Identification,https://arxiv.org/abs/2109.10935v3
+C8,2023-05-25,Dendritic Integration Based Quadratic Neural Networks Outperform Traditional Aritificial Ones,https://arxiv.org/abs/2307.13609v1
+C8,2026-10-13,Over-parameterization Is Neither Robust nor Fragile in Matrix Sensing: A Geometric Theory of Solution Robustness,https://arxiv.org/abs/2610.18318v1
+C8,2019-09-26,The Implicit Bias of Depth: How Incremental Learning Drives Generalization,https://arxiv.org/abs/1909.12051v2
+C8,2021-10-12,On Expressivity and Trainability of Quadratic Networks,https://arxiv.org/abs/2110.06081v3
+C8,2025-05-23,The Nuclear Route: Sharp Asymptotics of ERM in Overparameterized Quadratic Networks,https://arxiv.org/abs/2505.17958v3
+C8,2026-10-14,Spectral Indistinguishability and Learning-Curve Identifiability in Quadratic Networks,https://arxiv.org/abs/2610.20678v2
+C8,2026-06-26,How Width and Data Shape Generalization Scaling Laws in Quadratic Neural Networks,https://arxiv.org/abs/2606.28242v1
+C8,2026-07-28,"Quotient Dynamics, Effective Curvature, and Implicit Bias in Positive Quadratic Networks",https://arxiv.org/abs/2607.25624v1
+C8,2026-04-03,Escape dynamics and implicit bias of one-pass SGD in overparameterized quadratic networks,https://arxiv.org/abs/2604.03068v1
+C8,2026-01-15,High-Dimensional Analysis of Gradient Flow for Extensive-Width Quadratic Neural Networks,https://arxiv.org/abs/2601.10483v2
+C8,2023-06-24,Quantifying the Optimization and Generalization Advantages of Graph Neural Networks Over Multilayer Perceptrons,https://arxiv.org/abs/2306.13926v3
+C8,2018-07-04,Fuzzy Logic Interpretation of Quadratic Networks,https://arxiv.org/abs/1807.03215v3
+C8,2025-01-10,Geometry and Optimization of Shallow Polynomial Networks,https://arxiv.org/abs/2501.06074v2
+C8,2026-03-17,"Learning, Misspecification, and Cognitive Arbitrage in Linear-Quadratic Network Games",https://arxiv.org/abs/2603.17157v1
+C8,2017-12-24,Mean Field Residual Networks: On the Edge of Chaos,https://arxiv.org/abs/1712.08969v1
+C8,2017-11-08,Learning Non-overlapping Convolutional Neural Networks with Multiple Kernels,https://arxiv.org/abs/1711.03440v1
+C8,2025-06-06,Alternating Gradient Flows: A Theory of Feature Learning in Two-layer Neural Networks,https://arxiv.org/abs/2506.06489v4
+C8,2023-10-04,Efficient Vectorized Backpropagation Algorithms for Training Feedforward Networks Composed of Quadratic Neurons,https://arxiv.org/abs/2310.02901v4
+C8,2022-01-11,Uniform Approximation with Quadratic Neural Networks,https://arxiv.org/abs/2201.03747v3
+C8,2023-12-20,Quadratic neural networks for solving inverse problems,https://arxiv.org/abs/2401.09445v1
+C8,2024-05-06,QuadraNet V2: Efficient and Sustainable Training of High-Order Neural Networks with Quadratic Adaptation,https://arxiv.org/abs/2405.03192v2
+C8,2021-10-07,On the Optimal Memorization Power of ReLU Neural Networks,https://arxiv.org/abs/2110.03187v1
+C8,2023-11-29,QuadraNet: Improving High-Order Neural Interaction Efficiency with Hardware-Aware Quadratic Neural Networks,https://arxiv.org/abs/2311.17956v1
+C8,2017-06-10,Recovery Guarantees for One-hidden-layer Neural Networks,https://arxiv.org/abs/1706.03175v1
+C8,2026-10-04,Quantitative Universality of Approximate Message Passing for Rank-One Quadratic Sensing,https://arxiv.org/abs/2610.05327v1
+C8,2024-06-19,"Bifurcations in planar, quadratic mass-action networks with few reactions and low molecularity",https://arxiv.org/abs/2406.13451v1
+C8,2024-07-17,Why Do You Grok? A Theoretical Analysis of Grokking Modular Addition,https://arxiv.org/abs/2407.12332v1
+C8,2025-10-07,On the Theory of Continual Learning with Gradient Descent for Neural Networks,https://arxiv.org/abs/2510.05573v2
+C8,2025-08-05,Learning quadratic neural networks in high dimensions: SGD dynamics and scaling laws,https://arxiv.org/abs/2508.03688v3
+C8,2018-10-17,Small ReLU networks are powerful memorizers: a tight analysis of memorization capacity,https://arxiv.org/abs/1810.07770v3
+C8,2023-11-07,Expressivity of ReLU-Networks under Convex Relaxations,https://arxiv.org/abs/2311.04015v1
+C8,2023-03-16,Complex dynamics in two-dimensional coupling of quadratic maps,https://arxiv.org/abs/2303.09329v4
+C8,2019-12-10,Equilibria and Systemic Risk in Saturated Networks,https://arxiv.org/abs/1912.04815v2
+C8,2022-05-19,Neural Network Architecture Beyond Width and Depth,https://arxiv.org/abs/2205.09459v4
+C8,2023-06-30,The Implicit Bias of Minima Stability in Multivariate Shallow ReLU Networks,https://arxiv.org/abs/2306.17499v1
+C8,2026-09-11,Algebraic Expressivity Certificates for Shallow Polynomial Neural Networks,https://arxiv.org/abs/2609.28500v1
+C9,2024-09-19,Scaling FP8 training to trillion-token LLMs,https://arxiv.org/abs/2409.12517v2
+C10,2026-09-30,Awakening of the Buddha: Subspace Learning During Population-Loss Plateaus,https://arxiv.org/abs/2609.39408v1
+C10,2026-11-25,Quaternion-Tucker ZigZag Networks: Halving Transformer Backbone Parameters and Enabling Exact 2D Zero-Loss Continual Scaling,https://arxiv.org/abs/2611.33983v1
+C10,2026-08-03,Wiring Beats Blending: Structure-Aware Compensation for Transformer Downscaling,https://arxiv.org/abs/2608.02829v5
+C10,2026-12-22,AutoKernel: Crossing the Opaque Custom-Call Wall via HLO-Boundary-Aware Bi-Level Optimization on Cloud TPU v7x,https://arxiv.org/abs/2612.38023v1
+C10,2026-11-19,A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights,https://arxiv.org/abs/2611.26450v1
+C11,2026-08-07,Is SwiGLU's Open Positive Tail Necessary? Evidence from Closed-Tail Gating with MemGLU,https://arxiv.org/abs/2608.07323v1
+C11,2026-05-20,The Devil is in the Condition Numbers: Why is GLU Better than non-GLU Structure?,https://arxiv.org/abs/2605.20749v2
+C11,2026-08-06,Cryptanalytic Extraction of Isolated Bias-Free GLU Feed-Forward Blocks by Antipodal Separation,https://arxiv.org/abs/2608.06631v1
+C11,2026-03-27,GLU: Global-Local-Uncertainty Fusion for Scalable Spatiotemporal Reconstruction and Forecasting,https://arxiv.org/abs/2603.26023v1
+C11,2026-02-17,ExpertWeaver: Unlocking the Inherent MoE in Dense LLMs with GLU Activation Patterns,https://arxiv.org/abs/2602.15521v1
+C11,2023-06-12,Improving Knee Joint Angle Prediction through Dynamic Contextual Focus and Gated Linear Units,https://arxiv.org/abs/2306.06900v2
+C11,2003-02-25,Gluing of completely positive maps,https://arxiv.org/abs/quant-ph/0302182v2
+C11,2026-07-30,Fairness Pruning: Locating Demographic Bias in GLU-MLP Layers via Differential Activations,https://arxiv.org/abs/2607.28319v1
+C11,2022-04-01,Gate lattices and the stabilized automorphism group,https://arxiv.org/abs/2204.00415v2
+C11,2024-02-06,ReLU$^2$ Wins: Discovering Efficient Activation Functions for Sparse LLMs,https://arxiv.org/abs/2402.03804v1
+C11,2020-03-01,Positivity and nonadditivity of quantum capacities using generalized erasure channels,https://arxiv.org/abs/2003.00583v2
+C11,2026-06-17,TriPLU: Bypassing the Gate with Direct Trilinear Product FFNs in Tiny Language Models,https://arxiv.org/abs/2608.20360v1
+C11,2026-05-03,Learn-To-Learn on Arbitrary Textual Conditioning: A Hypernetwork-Driven Meta-Gated LLM,https://arxiv.org/abs/2605.01973v4
+C11,2026-07-13,"Amplitude-Only FFN Intervention for Tool-Structured LLM Inference: Method, Gated Evaluation Protocol, and Cross-Model Empirical Results",https://arxiv.org/abs/2607.11183v5
+C11,2026-02-02,Dissecting Outlier Dynamics in LLM NVFP4 Pretraining,https://arxiv.org/abs/2602.02047v1
+C11,2026-07-17,Kolmogorov--Arnold Networks for Small Language Models,https://arxiv.org/abs/2607.15525v1
+C11,2026-12-21,On the Interaction of Tokens in a Dynamic Field,https://arxiv.org/abs/2612.34778v1
+C11,2025-11-17,From Black-Box to White-Box: Control-Theoretic Neural Network Interpretability,https://arxiv.org/abs/2511.12852v1
+C11,2026-10-01,Dense Mixture-of-Experts as a Reparameterized Wide FFN: A Granularity Sweep at Fixed Compute,https://arxiv.org/abs/2610.02584v1
+C11,2026-03-07,PolyGLU: State-Conditional Activation Routing in Transformer Feed-Forward Networks,https://arxiv.org/abs/2603.13347v1
+C11,2026-06-16,Conservation Laws for Modern Neural Architectures,https://arxiv.org/abs/2606.17816v1
+C11,2026-12-07,Extracting Parameters from Deep Transformers,https://arxiv.org/abs/2612.10685v1
+C11,2026-05-13,VectraYX-Nano: A 42M-Parameter Spanish Cybersecurity Language Model with Curriculum Learning and Native Tool Use,https://arxiv.org/abs/2605.13989v3
+C11,2012-04-27,Substrate-Enzyme Interaction in Pig Liver Esterase,https://arxiv.org/abs/1204.6186v1
+C11,2026-04-15,Three-Phase Transformer,https://arxiv.org/abs/2604.14430v1
+C11,2015-02-23,Ultrafast Dynamics Evidence of High Temperature Superconductivity in Single Unit Cell FeSe on SrTiO3,https://arxiv.org/abs/1502.06339v1
+C11,2026-11-27,Localizing and Fixing the Instability of Hadamard Rotations on 4-bit Vision Transformers,https://arxiv.org/abs/2611.37100v1
+C11,2026-12-24,"Same Function, Different Dynamics: Understanding Muon's Response to Reparameterization",https://arxiv.org/abs/2612.40446v1
+C11,2026-11-19,A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights,https://arxiv.org/abs/2611.26450v1
+C11,2026-04-07,Cross-Platform Fused MoE Dispatch in Triton: Portable Expert Routing Without CUDA,https://arxiv.org/abs/2605.23911v1
+C11,2026-12-16,Multi-Head Signed-Palette Attention: O(T * K) Decayed Linear Sequence Mixing That Outperforms RoPE + FlashAttention with Zero-Shot 8x Length Extrapolation,https://arxiv.org/abs/2612.26243v1
+C11,2026-10-06,Adaptive Mean Estimation by In-Context Learning: A Gradient-Flow Analysis,https://arxiv.org/abs/2610.07804v1
+C11,2026-03-02,Line Defects in Liouville Conformal Field Theory: Localized Cosmological Constants and Decohered Hyperbolic Geometries,https://arxiv.org/abs/2603.02166v1
+C11,2026-04-25,When Does Removing LayerNorm Help? Activation Bounding as a Regime-Dependent Implicit Regularizer,https://arxiv.org/abs/2604.23434v1
+C11,2025-11-10,A genus-2 crossing equation in $d\geq 2$,https://arxiv.org/abs/2511.07569v1
+C11,2026-10-29,Chiral superconductivity on a closed Klein bottle: a chirality wall and its Majorana seam spectrum,https://arxiv.org/abs/2610.40251v2
+C11,2026-04-23,Beyond N-gram: Data-Aware X-GRAM Extraction for Efficient Embedding Parameter Scaling,https://arxiv.org/abs/2604.21724v2
+C11,2026-09-03,Fast Polynomial Transcendentals for LLMs,https://arxiv.org/abs/2610.00049v1
+C11,2026-05-15,Measuring Maximum Activations in Open Large Language Models,https://arxiv.org/abs/2605.15572v2
+C11,2026-01-27,Introduction to Quantum Entanglement Geometry,https://arxiv.org/abs/2601.19111v1
+C11,2024-06-04,EchoMamba4Rec: Harmonizing Bidirectional State Space Models with Spectral Filtering for Advanced Sequential Recommendation,https://arxiv.org/abs/2406.02638v2
+C11,2026-06-22,Unitary Designs from Doped Matchgate Circuits,https://arxiv.org/abs/2606.23800v1
+C11,2023-12-29,MosaicBERT: A Bidirectional Encoder Optimized for Fast Pretraining,https://arxiv.org/abs/2312.17482v2
+C11,2020-11-09,BERT-JAM: Boosting BERT-Enhanced Neural Machine Translation with Joint Attention,https://arxiv.org/abs/2011.04266v1
+C11,2026-02-27,ReDON: Recurrent Diffractive Optical Neural Processor with Reconfigurable Self-Modulated Nonlinearity,https://arxiv.org/abs/2602.23616v3
+C11,2026-07-08,Quantization of Gravity on Null Hypersurfaces,https://arxiv.org/abs/2607.07785v1
+C11,2021-09-29,Multispectral CCD-in-CMOS Time Delay Integration imager for high resolution Earth observation,https://arxiv.org/abs/2109.14532v1
+C11,2026-12-22,Integrability Does Not Melt: Conformal Blocks at Finite Temperature and Beyond,https://arxiv.org/abs/2612.37791v1
+C11,2026-07-24,MTF-Net: Multi-Modal Temporal Feature Fusion Network for Pedestrian Intention Prediction,https://arxiv.org/abs/2609.20178v1
+C11,2026-01-23,Universality of Dissipation across Holographic Interfaces,https://arxiv.org/abs/2601.16888v3
+C11,2026-08-13,Strong unitary designs in optimal depth and space,https://arxiv.org/abs/2608.13491v1
+C11,2026-12-22,Maslov dequantization of the Bogomolny equations,https://arxiv.org/abs/2612.36619v1
+C11,2024-03-28,2-Morita Equivalent Condensable Algebras and Domain Walls in 2+1D Topological Orders,https://arxiv.org/abs/2403.19779v3
+C11,2026-08-24,Deuterium Production in an Effective Field Theory Constructed from On-Shell Amplitudes,https://arxiv.org/abs/2608.23699v1
+C11,2026-10-01,Function-like pseudorandom unitaries generate pseudorandom quantum processes,https://arxiv.org/abs/2610.01038v1
+D1,2024,DeepSeek-V3 Technical Report,https://doi.org/10.48550/arxiv.2412.19437
+D1,2025,NVILA: Efficient Frontier Visual Language Models,https://doi.org/10.1109/cvpr52734.2025.00390
+D1,2025,A Survey on Small Language Models,https://doi.org/10.26615/978-954-452-098-4-093
+D1,2025,Command A: An Enterprise-Ready Large Language Model,https://doi.org/10.48550/arxiv.2504.00698
+D1,2025,Optimizing Large Language Model Training Using FP4 Quantization,https://doi.org/10.48550/arxiv.2501.17116
+D1,2025,FP4 All the Way: Fully Quantized Training of Large Language Models,https://doi.org/10.52202/085713-3049
+D1,2025,DeepSeek: Paradigm Shifts and Technical Evolution in Large AI Models,https://doi.org/10.1109/jas.2025.125495
+D1,2025,QuantSpec: Self-Speculative Decoding with Hierarchical Quantized KV Cache,https://doi.org/10.48550/arxiv.2502.10424
+D1,2026,Evolution Strategies at the Hyperscale,https://doi.org/10.48550/arxiv.2511.16652
+D1,2025,Peri-LN: Revisiting Normalization Layer in the Transformer Architecture,https://doi.org/10.48550/arxiv.2502.02732
+D1,2026,A Survey of Model Architectures in Information Retrieval,https://doi.org/10.48550/arxiv.2502.14822
+D1,2025,Quartet: Native FP4 Training Can Be Optimal for Large Language Models,https://doi.org/10.52202/085713-1449
+D1,2025,FP64 is All You Need: Rethinking Failure Modes in Physics-Informed Neural Networks,https://doi.org/10.52202/085713-4785
+D1,2026,"The Spike, the Sparse and the Sink: Anatomy of Massive Activations and Attention Sinks",https://doi.org/10.48550/arxiv.2603.05498
+D1,2025,COAT: Compressing Optimizer states and Activation for Memory-Efficient FP8 Training,https://doi.org/10.48550/arxiv.2410.19313
+D1,2026,Scalable Training of Mixture-of-Experts Models with Megatron Core,https://doi.org/10.48550/arxiv.2603.07685
+D1,2026,"Softpick: No Attention Sink, No Massive Activations with Rectified Softmax",https://doi.org/10.18653/v1/2026.findings-acl.905
+D1,2026,Generative Recommendation for Large-Scale Advertising,https://doi.org/10.1145/3770855.3818424
+D1,2026,Jet-RL: Enabling On-Policy FP8 Reinforcement Learning with Unified Training and Rollout Precision Flow,https://doi.org/10.48550/arxiv.2601.14243
+D1,2026,Scaling Law for Quantization-Aware Training,https://doi.org/10.48550/arxiv.2505.14302
+D1,2026,"Low-Precision Training of Large Language Models: Methods, Challenges, and Opportunities",https://doi.org/10.1109/tpami.2026.3718968
+D1,2026,Why Low-Precision Transformer Training Fails: An Analysis on Flash Attention,https://doi.org/10.48550/arxiv.2510.04212
+D1,2026,Attn-QAT: 4-Bit Attention With Quantization-Aware Training,https://doi.org/10.48550/arxiv.2603.00040
+D1,2026,ECO: Quantized Training without Full-Precision Master Weights,https://doi.org/10.48550/arxiv.2601.22101
+D1,2026,Achieving Cloud-Grade SLOs for Local Mixture-of-Experts Inference through CPU-GPU Hybrid Design,https://doi.org/10.48550/arxiv.2606.10493
+D1,2026,FlashOptim: Optimizers for Memory-Efficient Training,https://doi.org/10.48550/arxiv.2602.23349
+D1,2026,A Convergence Analysis of Adaptive Optimizers under Floating-point Quantization,https://doi.org/10.48550/arxiv.2510.21314
+D1,2026,StoSignSGD: Unbiased Structural Stochasticity Fixes SignSGD for Training Large Language Models,https://doi.org/10.48550/arxiv.2604.15416
+D1,2026,ReQAT: Achieving Full-Precision Reasoning Accuracy with 4-bit Floating-Point Quantization-Aware Training,https://doi.org/10.48550/arxiv.2606.15682
+D1,2026,Understanding Quantization of Optimizer States in LLM Pre-training: Dynamics of State Staleness and Effectiveness of State Resets,https://doi.org/10.18653/2026.emnlp-main.2526
+D1,2026,"Full-Stack FP4: Stable LLM Pretraining with Quantized Projections, Optimizers, and Attention",https://doi.org/10.48550/arxiv.2607.04422
+D1,2025,Recipes for Pre-training LLMs with MXFP8,https://doi.org/10.48550/arxiv.2506.08027
+D1,2025,A Review of DeepSeek Models' Key Innovative Techniques,https://doi.org/10.48550/arxiv.2503.11486
+D1,2025,AMXFP4: Taming Activation Outliers with Asymmetric Microscaling Floating-Point for 4-bit LLM Inference,https://doi.org/10.18653/v1/2025.findings-acl.776
+D1,2025,Kanana: Compute-efficient Bilingual Language Models,https://doi.org/10.48550/arxiv.2502.18934
+D1,2025,Accurate INT8 Training Through Dynamic Block-Level Fallback,https://doi.org/10.48550/arxiv.2503.08040
+D1,2025,HALO: Hadamard-Assisted Lower-Precision Optimization for LLMs,https://doi.org/10.52202/085713-3966
+D1,2026,Characterization and Mitigation of Training Instabilities in Microscaling Formats,https://doi.org/10.48550/arxiv.2506.20752
+D1,2026,TWEO: Transformers Without Extreme Outliers Enables FP8 Training And Quantization For Dummies,https://doi.org/10.1109/cvpr54509.2026.00572
+D1,2026,Dissecting Outlier Dynamics in LLM NVFP4 Pretraining,https://doi.org/10.48550/arxiv.2602.02047
+D1,2026,MOSS: Efficient and Accurate FP8 LLM Training with Microscaling and Automatic Scaling,https://doi.org/10.48550/arxiv.2511.05811
+D1,2026,Scaling Laws for Precision in High-Dimensional Linear Regression,https://doi.org/10.48550/arxiv.2602.19241
+D1,2026,DynamiQ: Accelerating Gradient Synchronization using Compressed Multi-hop All-reduce,https://doi.org/10.1145/3789240.3829148
+D1,2026,Broken Symmetry in BF16 Attention: Why FlashAttention Gradients Blow Up Late in Training,https://doi.org/10.48550/arxiv.2609.34272
+D1,2024,To FP8 and Back Again: Quantifying Reduced Precision Effects on LLM Training Stability,https://doi.org/10.48550/arxiv.2405.18710
+D1,2024,Understanding and Minimising Outlier Features in Transformer Training,https://doi.org/10.52202/079017-2664
+D1,2025,Towards Fully FP8 GEMM LLM Training at Scale,https://doi.org/10.52202/085713-1896
+D1,2025,Towards Efficient Pre-training: Exploring FP4 Precision in Large Language Models,https://doi.org/10.48550/arxiv.2502.11458
+D1,2026,M+Adam: Low-Precision Training via Additive-Multiplicative Optimization,https://doi.org/10.48550/arxiv.2607.10611
+D1,2026,Towards Full Pipeline FP8 Reinforcement Learning for LLMs,https://doi.org/10.52202/087202-0530
+D1,2026,From Detection to Recovery: Operational Analysis on LLM Pre-training with 504 GPUs,https://doi.org/10.48550/arxiv.2605.09370
+D1,2026,LoKA: Low-Precision Kernel Applications for Recommendation Models at Scale,https://doi.org/10.1109/isca66397.2026.00103
+D1,2026,"One QK Channel, Many Sources: Tracing Low-Precision Attention Collapse",https://doi.org/10.48550/arxiv.2608.02091
+D1,2026,Mixed Precision Scaling Laws for Quantized Pretraining,https://doi.org/10.48550/arxiv.2610.17637
+D1,2026,Efficient Quantization Training with Stochastic Rounding via Structured Subspace Randomness,https://doi.org/10.48550/arxiv.2610.36587
+D1,2026,LLMQ: Efficient Lower-Precision LLM Training for Consumer GPUs,https://openalex.org/W7238658402
+D1,2025,An Empirical Study of Microscaling Formats for Low-Precision LLM Training,https://doi.org/10.1109/arith64983.2025.00011
+D1,2026,On the Convergence of Stochastic Gradient Descent with Perturbed Forward-Backward Passes,https://doi.org/10.48550/arxiv.2602.20646
+D1,2026,"Expand More, Shrink Less: Shaping Effective-Rank Dynamics for Dense Scaling in Recommendation",https://doi.org/10.1145/3770855.3818049
+D1,2026,"The Hidden Ratio in Adam: Stable Structure, Compression, and Sign Dynamics",https://doi.org/10.48550/arxiv.2609.35392
+D1,2024,Understanding and Minimising Outlier Features in Neural Network Training,https://doi.org/10.48550/arxiv.2405.19279
+D1,2026,An Empirical Study on Noisy Data and LLM Pretraining Loss Divergence,https://doi.org/10.48550/arxiv.2602.02400
+D1,2026,"Decomposing MXFP4 quantization error for LLM reinforcement learning: reducible bias, recoverable deadzone, and an irreducible floor",https://doi.org/10.48550/arxiv.2605.20402
+D1,2026,Towards Scalable Customization and Deployment of Multi-Agent Systems for Enterprise Applications,https://doi.org/10.48550/arxiv.2606.18502
+D1,2026,What the Loss Curve Misses: FP4 Pretraining Slows the Acquisition of Rare Facts,https://doi.org/10.48550/arxiv.2611.12832
+D1,2024,I've Got 99 Problems But FLOPS Ain't One,https://doi.org/10.1145/3696348.3696893
+D1,2026,K-EXAONE 2.0 Technical Report,https://doi.org/10.48550/arxiv.2608.04505
+D1,2026,A Target-Centric Survey of Quantization-Aware Training,https://doi.org/10.18653/2026.emnlp-main.1401
+D1,2025,Elucidating the Design Space of FP4 training,https://doi.org/10.48550/arxiv.2509.17791
+D1,2025,MXBLAS: Accelerating 8-bit Deep Learning with a Unified Micro-Scaled GEMM Library,https://doi.org/10.1145/3712285.3759809
+D1,2024,Deriving Activation Functions Using Integration,https://doi.org/10.48550/arxiv.2411.13010
+D1,2025,Faster Inference of LLMs using FP8 on the Intel Gaudi,https://doi.org/10.48550/arxiv.2503.09975
+D1,2025,FALQON: Accelerating LoRA Fine-tuning with Low-Bit Floating-Point Arithmetic,https://doi.org/10.52202/085713-4110
+D1,2025,Spectral Alignment as Predictor of Loss Explosion in Neural Network Training,https://doi.org/10.48550/arxiv.2510.04202
+D1,2025,Thunder-LLM: Efficiently Adapting LLMs to Korean with Minimal Resources,https://doi.org/10.48550/arxiv.2506.21595
+D1,2025,"Gaussian Weight Sampling for Scalable, Efficient and Stable Pseudo-Quantization Training",https://doi.org/10.48550/arxiv.2505.11170
+D1,2025,MoR: Mixture Of Representations For Mixed-Precision Training,https://doi.org/10.48550/arxiv.2512.22804
+D1,2025,LLMQ: Efficient Lower-Precision Pretraining for Consumer GPUs,https://doi.org/10.48550/arxiv.2512.15306
+D1,2025,Reimagining Efficiency in Vision-Language Models Through Low-Precision Training Across Modalities and Architectures,https://doi.org/10.31224/5001
+D1,2025,Understanding the Role of Mixed Precision in Building and Optimizing Next-Generation Vision and Language Models at Scale,https://doi.org/10.2139/ssrn.5377268
+D1,2025,The Case for Training Large Models in Low Precision,https://doi.org/10.36227/techrxiv.175493457.73187131/v1
+D1,2025,Convergence for Discrete Parameter Update Schemes,https://doi.org/10.48550/arxiv.2512.04051
+D1,2025,Hardware arithmetic acceleration for machine learning and scientific computing,https://doi.org/10.70675/dbefe29cz45f3z4351z9ba7zb2edfa9e6d93
+D1,2026,Leveraging transprecision computing techniques for Ultra-Low-Power IoT devices,https://doi.org/10.48676/unibo/amsdottorato/12717
+D1,2026,Is SwiGLU's Open Positive Tail Necessary? Evidence from Closed-Tail Gating with MemGLU,https://doi.org/10.48550/arxiv.2608.07323
+D1,2026,Residual Sparsification via Output Importance for Compressing Mixture-of-Experts LLMs,https://doi.org/10.18653/2026.emnlp-main.2601
+D1,2026,Backward-State Policy Is Part of the Learning Algorithm,https://doi.org/10.48550/arxiv.2609.39813
+D1,2026,Structure-Aware Numerical Stabilization for Half-Precision Proximal Policy Optimization,https://doi.org/10.48550/arxiv.2610.13306
+D1,2026,"ANNI: A Transformer Language-Model Training System Written from Scratch in C and CUDA, and What Building It Taught",https://doi.org/10.5281/zenodo.24226037
+D1,2026,Reducing Memory Traffic in FP4 LLM Training,https://doi.org/10.48550/arxiv.2611.39032
+D1,2026,FacetMoE: Rethinking MoE Training for Fine-Grained Experts,https://doi.org/10.48550/arxiv.2612.12992
+D1,2026,Incoherent Feedback: Eliminating Massive Activations at Softmax Boundaries,https://doi.org/10.48550/arxiv.2612.31016
+D1,2026,Demystifying Maximum Attention-Logit Dynamics in Muon Training,https://doi.org/10.48550/arxiv.2612.46356
+D2,2026,"Full-Stack FP4: Stable LLM Pretraining with Quantized Projections, Optimizers, and Attention",https://doi.org/10.48550/arxiv.2607.04422
+D2,2026,"One QK Channel, Many Sources: Tracing Low-Precision Attention Collapse",https://doi.org/10.48550/arxiv.2608.02091
+D2,2026,TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving,https://doi.org/10.1145/3828523.3857032
+D2,2026,Format-Aware Fusion for Fast FP4 Pretraining,https://doi.org/10.48550/arxiv.2610.00053
+D2,2026,LayerRoPE: Dynamic Depth-wise Magnitude & Angular Superposition,https://doi.org/10.48550/arxiv.2610.09179
+D2,2026,TetraBack: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training,https://doi.org/10.48550/arxiv.2612.45839
+D3,2026,Nearest Neighbor at Every Length: Rank-One Softmax and Hardmax Transformers,https://doi.org/10.5281/zenodo.21698620
+D5,2026,Partial Gating Improves Language Modeling in MoE Transformers,https://doi.org/10.48550/arxiv.2611.20663
+E1,2025,Leveraging Parameter Space Symmetries for Reasoning Skill Transfer in LLMs,https://doi.org/10.48550/arxiv.2511.10850
+E1,2026,Dissecting Outlier Dynamics in LLM NVFP4 Pretraining,https://doi.org/10.48550/arxiv.2602.02047
+E1,2026,A Transformer Is All You Need,https://doi.org/10.5281/zenodo.20906442
+E1,2025,Scaling FP8 training to trillion-token LLMs,https://doi.org/10.48550/arxiv.2409.12517
+E1,2026,Communication Before Computation: The Development of Communicative Structure in Transformer Learning,https://doi.org/10.5281/zenodo.19337846
+E1,2026,Privacy from Symmetry: Orthogonally Equivariant Transformers for LLM Inference,https://doi.org/10.48550/arxiv.2606.16461
+E1,2026,Data Predictability Shapes Weibull Weight-Scale Growth in Transformer Training,https://doi.org/10.48550/arxiv.2608.23573
+E1,2026,"The Spike, the Sparse and the Sink: Anatomy of Massive Activations and Attention Sinks",https://doi.org/10.48550/arxiv.2603.05498
+E1,2026,Characterization and Mitigation of Training Instabilities in Microscaling Formats,https://doi.org/10.48550/arxiv.2506.20752
+E1,2024,Chameleon: Mixed-Modal Early-Fusion Foundation Models,https://doi.org/10.48550/arxiv.2405.09818
+E1,2025,Make LoRA Great Again: Boosting LoRA with Adaptive Singular Values and Mixture-of-Experts Optimization Alignment,https://doi.org/10.48550/arxiv.2502.16894
+E1,2026,IMU-1: Sample-Efficient Pre-training of Small Language Models,https://doi.org/10.48550/arxiv.2602.02522
+E1,2026,"ORCA: The Annealed Spectral Conditioning Optimizer for Faster, Better LLM Training",https://doi.org/10.48550/arxiv.2610.06116
+E1,2026,LingSante-Pulse: Unified Physiological Pretraining through Random-Feature Prediction and Cross-Modal Alignment,https://doi.org/10.48550/arxiv.2611.27206
+E1,2025,"Train Small, Infer Large: Memory-Efficient LoRA Training for Large Language Models",https://doi.org/10.48550/arxiv.2502.13533
+E1,2026,On Balanced Representation Learning in Neural Networks,https://doi.org/10.5075/epfl-thesis-11500
+E1,2026,Static Bootstrap Placement for Encrypted Language Model Decoding,https://doi.org/10.48550/arxiv.2610.04912
+E1,2025,Advancing Geometric Deep Learning: Deep Architectures and Latent Geometry,https://doi.org/10.17638/03195589
+E4,2026,Can an MLP Absorb Its Own Skip Connection Exactly?,https://doi.org/10.48550/arxiv.2604.23705
+E4,2026,Pushforward Orthogonal Neuromodulation: Resolving Inter-Layer Subspace Rotation and the Unlearning-Reasoning Trade-Off in Personal Language Agents,https://doi.org/10.5281/zenodo.24691752
+E4,2026,CP-MLPs: A Tensor-Rank Theory of Tied and Untied MLP Blocks,https://doi.org/10.48550/arxiv.2611.13647
+E4,2026,When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space,https://doi.org/10.48550/arxiv.2612.35476
+E4,2026,"Same Function, Different Edits",https://doi.org/10.48550/arxiv.2612.22004
+E4,2026,Cryptanalytic Extraction on a Single Full Transformer Block with Arbitrary Precision,https://doi.org/10.48550/arxiv.2611.39341
+E4,2026,Tokens-per-Parameter Coverage Is Critical for Robust LLM Scaling Law Extrapolation,https://doi.org/10.48550/arxiv.2605.08541
+E4,2026,Flexible Isometric Expansion of Compact Language Models: Preserving Old Knowledge While Enabling New Knowledge Growth,https://doi.org/10.5281/zenodo.24577757
+E4,2026,Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding,https://doi.org/10.48550/arxiv.2612.40254
+E4,2026,Surface Keypoint Representation for Multi-Object and Articulated Human-Object Interaction Generation,https://doi.org/10.1145/3829340.3842328
+E4,2026,Covariance-Guided Activation Selection with Adaptive Compensation for Efficient Neural Network Pruning,https://doi.org/10.2139/ssrn.7529218
+E4,2026,Morpho-Spectral Projection Analysis (MSPA) for Plant Spectroscopy,https://doi.org/10.48550/arxiv.2611.24599
+E4,2026,"The Spike, the Sparse and the Sink: Anatomy of Massive Activations and Attention Sinks",https://doi.org/10.48550/arxiv.2603.05498
+E4,2026,Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin,https://doi.org/10.48550/arxiv.2612.23081
+E4,2026,Weakening Neurons: An Input-Output Functionality in Transformers with Outsize Influence,https://doi.org/10.18653/2026.emnlp-main.455
+E4,2026,REACTOR: Training a Transformer in O(N) Time With Zero Gradient Steps — The Manish Principle (48 Proven Laws of Linear Structure in Neural Networks),https://doi.org/10.5281/zenodo.18992517
+E4,2026,Cryptanalytic Extraction of Isolated Bias-Free GLU Feed-Forward Blocks by Antipodal Separation,https://doi.org/10.48550/arxiv.2608.06631
+E4,2026,Zero-Shot Algebraic Transpilation of Pretrained Large Language Models into Digital KAN–DAM Architectures,https://doi.org/10.5281/zenodo.24541342
+E4,2026,RankUp: Towards High-rank Representations for Large Scale Advertising Recommender Systems,https://doi.org/10.48550/arxiv.2604.17878
+E4,2026,Tacitor: Linear Sequence and 3D World Modeling via Real Polar-Decomposition Working Cores and Channel-Polarized Bounded Episodic Memory,https://doi.org/10.5281/zenodo.25648105
+E4,2026,Hermetic GeGLU Airlocks and Domain-Adaptive Context Distillation: Exact Zero-Crosstalk Multi-Domain Function Embedding in Quantized GGUF Foundation Models,https://doi.org/10.5281/zenodo.24128861
+E4,2026,"Certifying Neural Retrieval Decisions Without Full Execution: Minimal Evidence, Counterfactuals, and the Limits of Early Certification in a Frozen Reranker",https://doi.org/10.5281/zenodo.25421534
+E4,2026,Demystifying Manifold Constraints in LLM Pre-training,https://doi.org/10.48550/arxiv.2605.04418
+E4,2026,FoundCause: A Foundation Model for Causal Discovery with Latent Confounders from Observational Data,https://doi.org/10.48550/arxiv.2606.17516
+E4,2025,MAGI-1: Autoregressive Video Generation at Scale,https://doi.org/10.48550/arxiv.2505.13211
+E4,2026,Constellation-Indexed Model Composition: Query-Driven Parameter Mixing via Activation Fingerprints,https://doi.org/10.5281/zenodo.18828413
+E4,2026,Pressure-transferable universal machine-learning potentials: the WBM-MatPES benchmark and Tuga-FF,https://doi.org/10.48550/arxiv.2610.14891
+E4,2026,AI/ML QSAR Modeling and Virtual Screening of p38α Kinase (MAPK14) Inhibitors Using a Leakage-Free 100-Model Ensemble,https://doi.org/10.21203/rs.3.rs-11748308/v1
+E4,2026,Neither Tokens Nor Attention: Exact Geodesic Language Modeling on Continuous Riemannian Manifolds,https://doi.org/10.5281/zenodo.23656969
+E4,2026,Diffusing in the Right Space: A Systematic Study of Latent Diffusability,https://doi.org/10.48550/arxiv.2606.03578
+E6,2024-09-19,Scaling FP8 training to trillion-token LLMs,https://arxiv.org/abs/2409.12517v2
+E7,2026-10-21,Silent Alignment in Two-Layer Linear Networks: A High-Dimensional Perspective,https://arxiv.org/abs/2610.29864v1
+E7,2018-09-25,Nonconvex Optimization Meets Low-Rank Matrix Factorization: An Overview,https://arxiv.org/abs/1809.09573v3
+E7,2025-06-06,Alternating Gradient Flows: A Theory of Feature Learning in Two-layer Neural Networks,https://arxiv.org/abs/2506.06489v4
+E7,2026-01-11,The Impact of Anisotropic Covariance Structure on the Training Dynamics and Generalization Error of Linear Networks,https://arxiv.org/abs/2601.06961v2
+G1,,linkedin/Liger-Kernel,https://github.com/linkedin/Liger-Kernel
+G1,,whwangovo/pyre-code,https://github.com/whwangovo/pyre-code
+G1,,chunhuizhang/personal_chatgpt,https://github.com/chunhuizhang/personal_chatgpt
+G1,,vivekkalyanarangan30/llm_from_scratch,https://github.com/vivekkalyanarangan30/llm_from_scratch
+G1,,anadim/AdderBoard,https://github.com/anadim/AdderBoard
+G1,,duoan/TorchCode,https://github.com/duoan/TorchCode
+G1,,deepseek-ai/DeepGEMM-Ascend,https://github.com/deepseek-ai/DeepGEMM-Ascend
+G1,,walkinglabs/modern-llm-notebook,https://github.com/walkinglabs/modern-llm-notebook
+G1,,Devinterview-io/llms-interview-questions,https://github.com/Devinterview-io/llms-interview-questions
+G1,,meta-pytorch/dist_moe,https://github.com/meta-pytorch/dist_moe
+G1,,JustVugg/nanoeuler,https://github.com/JustVugg/nanoeuler
+G1,,fangpin/llm-from-scratch,https://github.com/fangpin/llm-from-scratch
+G1,,hw-native-sys/pypto-lib,https://github.com/hw-native-sys/pypto-lib
+G1,,bcefghj/learn-cs336,https://github.com/bcefghj/learn-cs336
+G1,,datawhalechina/diy-llm,https://github.com/datawhalechina/diy-llm
+G1,,pallavi-shekhar/ai-engineering-interview-questions-company-wise,https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise
+G1,,SandAI-org/MAGI-1,https://github.com/SandAI-org/MAGI-1
+G1,,Mungeryang/CS336-From-Scratch-Spring2026,https://github.com/Mungeryang/CS336-From-Scratch-Spring2026
+G1,,OpenBMB/ForgeTrain,https://github.com/OpenBMB/ForgeTrain
+G1,,t-head/DeepGEMM-for-sail,https://github.com/t-head/DeepGEMM-for-sail
+G2,,HamzA-1729/modern_decoder_llm,https://github.com/HamzA-1729/modern_decoder_llm
+G2,,Boom5426/Awesome-Weight-Space-Programming,https://github.com/Boom5426/Awesome-Weight-Space-Programming
+G2,,FireBurn/Qwen38,https://github.com/FireBurn/Qwen38
+G2,,vedant1711/nanoscale-lm,https://github.com/vedant1711/nanoscale-lm
+G2,,OceansStill/llm-phenomena-atlas,https://github.com/OceansStill/llm-phenomena-atlas
+G2,,rudy-07/QaptaanLM-0.75B,https://github.com/rudy-07/QaptaanLM-0.75B
+G2,,ElderOrb/ROCmFPX-Engine,https://github.com/ElderOrb/ROCmFPX-Engine
+G2,,DucNguyen216207/Awesome-Weight-Space-Programming,https://github.com/DucNguyen216207/Awesome-Weight-Space-Programming
+G2,,Mohammed-Darrige/Awesome-Weight-Space-Programming,https://github.com/Mohammed-Darrige/Awesome-Weight-Space-Programming
+G3,,unprofessional-dev/transformer_explorer_v2,https://github.com/unprofessional-dev/transformer_explorer_v2
+G3,,just-for-dream-0x10/Transformer_explorer,https://github.com/just-for-dream-0x10/Transformer_explorer
+G3,,Timwood0x10/Transformer_explorer,https://github.com/Timwood0x10/Transformer_explorer
+G3,,FloorIsGround/weight-ntc,https://github.com/FloorIsGround/weight-ntc
+G3,,watchowski/AmaFloat,https://github.com/watchowski/AmaFloat
+G3,,compwiz21/AmaFloat,https://github.com/compwiz21/AmaFloat
+G3,,SirWaffle/custom-AmaFloat,https://github.com/SirWaffle/custom-AmaFloat
+G3,,matthewdcage/amafloat,https://github.com/matthewdcage/amafloat
+G3,,samirmax2222/AmaFloat,https://github.com/samirmax2222/AmaFloat
+G3,,anr2me/AmaFloat,https://github.com/anr2me/AmaFloat
+G3,,DeFluxStudios/AmaFloat,https://github.com/DeFluxStudios/AmaFloat
+G3,,ComfyNodePRs/PR-AmaFloat-d14ba3bd,https://github.com/ComfyNodePRs/PR-AmaFloat-d14ba3bd
+G3,,JiwenJ/Awesome-Optimizers,https://github.com/JiwenJ/Awesome-Optimizers
+G4,,veer-e/lazarus-replication,https://github.com/veer-e/lazarus-replication
+G4,,gangjig/trojan-neuron-scan,https://github.com/gangjig/trojan-neuron-scan
+G4,,P2ppyJack/Staydown-Lazarus,https://github.com/P2ppyJack/Staydown-Lazarus
+G4,,maxsloef/owl-persona-neurons,https://github.com/maxsloef/owl-persona-neurons
+G4,,Atlas3DSS/muse-glimmer-1p5-30b-platos-key-audit,https://github.com/Atlas3DSS/muse-glimmer-1p5-30b-platos-key-audit
+G5,,gao-1/Towards-Intrinsic-Interpretability-of-Large-Language-Models,https://github.com/gao-1/Towards-Intrinsic-Interpretability-of-Large-Language-Models
+G5,,AI-in-Transportation-Lab/awesome-mechanistic-interpretability,https://github.com/AI-in-Transportation-Lab/awesome-mechanistic-interpretability
+G5,,yinizhilian/ICLR2025-Papers-with-Code,https://github.com/yinizhilian/ICLR2025-Papers-with-Code
+G5,,PKU-PILLAR-Group/Survey-Intrinsic-Interpretability-of-LLMs,https://github.com/PKU-PILLAR-Group/Survey-Intrinsic-Interpretability-of-LLMs
+G5,,kaustubh202/inside_llms,https://github.com/kaustubh202/inside_llms
+G5,,aniket-desh/bilinear-param-decomp,https://github.com/aniket-desh/bilinear-param-decomp
+G5,,ipantelidis/bilinear-mlp-repro,https://github.com/ipantelidis/bilinear-mlp-repro
+G5,,PKU-PILLAR-Group/Towards-Intrinsic-Interpretability-of-Large-Language-Models-Survey-,https://github.com/PKU-PILLAR-Group/Towards-Intrinsic-Interpretability-of-Large-Language-Models-Survey-
+G5,,aussie-bzhang/neural-graph-operator,https://github.com/aussie-bzhang/neural-graph-operator
+G5,,safff0/learned-similarity-retrieval,https://github.com/safff0/learned-similarity-retrieval
+G5,,TheoHLong/reading-the-weights,https://github.com/TheoHLong/reading-the-weights
+G5,,opm06/awesome-mech-interp,https://github.com/opm06/awesome-mech-interp
+G5,,QLMeng2025/Towards-Intrinsic-Interpretability-of-Large-Language-Models,https://github.com/QLMeng2025/Towards-Intrinsic-Interpretability-of-Large-Language-Models
+G5,,caixuehe/Survey-Intrinsic-Interpretability-of-LLMs,https://github.com/caixuehe/Survey-Intrinsic-Interpretability-of-LLMs
+G5,,z0u/Towards-Intrinsic-Interpretability-of-Large-Language-Models,https://github.com/z0u/Towards-Intrinsic-Interpretability-of-Large-Language-Models
+G5,,Mondrianxx/awesome-iclr-2025-artist,https://github.com/Mondrianxx/awesome-iclr-2025-artist
+G5,,amichae2/SSM-Phylo,https://github.com/amichae2/SSM-Phylo
+G5,,eladb3/awesome-weight-space-programming,https://github.com/eladb3/awesome-weight-space-programming
+G5,,manchitro/awesome-mechanistic-interpretability,https://github.com/manchitro/awesome-mechanistic-interpretability
+G5,,cameronduff/arbiter-omni,https://github.com/cameronduff/arbiter-omni
+G7,,mkurman/llama-pruning,https://github.com/mkurman/llama-pruning
+G7,,deng-cn/MiniYuanYuan,https://github.com/deng-cn/MiniYuanYuan
+G7,,merterbak/llm-from-scratch,https://github.com/merterbak/llm-from-scratch
+G7,,bdzwillo/llama_walkthrough,https://github.com/bdzwillo/llama_walkthrough
+G7,,Lawrence-Godfrey/Qwen3-VL-Embedding-Flax,https://github.com/Lawrence-Godfrey/Qwen3-VL-Embedding-Flax
+G7,,arcangelofranco/GQA-MoE,https://github.com/arcangelofranco/GQA-MoE
+G7,,hivaze/dl-experiments,https://github.com/hivaze/dl-experiments
+G7,,anishesg/sparse-ffn,https://github.com/anishesg/sparse-ffn
+G7,,longyaoyoudu/LLaMA2_Tiny,https://github.com/longyaoyoudu/LLaMA2_Tiny
+G7,,VABISMO/APN,https://github.com/VABISMO/APN
+G7,,aidendorian/Marcella-66M-SLM,https://github.com/aidendorian/Marcella-66M-SLM
+G7,,aryansrao/mimakiwa,https://github.com/aryansrao/mimakiwa
+G7,,shlok191/mini-llama-3,https://github.com/shlok191/mini-llama-3
+G7,,MatN23/AdaptiveTrainingSystem,https://github.com/MatN23/AdaptiveTrainingSystem
+G7,,pragsyy1729/SmolLM135-Retrained-with-suits,https://github.com/pragsyy1729/SmolLM135-Retrained-with-suits
+G7,,Tusharvimal/tinyllama-from-scratch,https://github.com/Tusharvimal/tinyllama-from-scratch
+G7,,rashedulalbab253/Build_Qwen3_from_scratch,https://github.com/rashedulalbab253/Build_Qwen3_from_scratch
+G7,,adnsalman01-sys/ai-agent-,https://github.com/adnsalman01-sys/ai-agent-
+G7,,SergiioB/vllm-hf-int4-g16-xpu,https://github.com/SergiioB/vllm-hf-int4-g16-xpu
+G7,,eugenehp/neurojepa-rs,https://github.com/eugenehp/neurojepa-rs
