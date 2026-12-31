@@ -1,0 +1,35 @@
+[
+  {
+    "id": "HuggingFaceTB/SmolLM2-135M",
+    "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+    "license": "apache-2.0",
+    "weights_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "size": 269060552,
+    "config_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+    "layers": 30,
+    "d": 576,
+    "m": 1536
+  },
+  {
+    "id": "PleIAs/Pleias-350m-Preview",
+    "revision": "f175e52d0411f2c5273b5de549ddc98ce7f3f5d6",
+    "license": "apache-2.0",
+    "weights_sha256": "a79dd202fd3597d67af4c44d3e5203016ba86737d53963491bab2a59f644e6b0",
+    "size": 706875632,
+    "config_sha256": "96d4cd79a822447be6dc70c3dd979f9b4f64a58e9ebb764d50fefac20175ee94",
+    "layers": 26,
+    "d": 1024,
+    "m": 2560
+  },
+  {
+    "id": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "license": "apache-2.0",
+    "weights_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "size": 988097824,
+    "config_sha256": "479dcf0c5286339e41ad3992cd08ae88a467c4187587936248e2b7c96283484b",
+    "layers": 24,
+    "d": 896,
+    "m": 4864
+  }
+]
