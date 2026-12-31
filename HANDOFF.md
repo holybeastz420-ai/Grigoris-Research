@@ -1,6 +1,21 @@
 # Spring 2027 independent study
 
-**Phase 2 update.** The student selected E. Start with the [weight-sharing derivation](phase2/01-weight-sharing.md), [motivation](phase2/01-source-audit.md) and [circle calculation](phase2/01-circle.md). The current authorization ends after the kernel checks, trained-network comparison, results report and a single whiteboard page. Wait again before drafting a paper.
+**Phase 2, choice E · Stop for the student's decision.** The requested work through the finite-width comparison is complete. The paper has not been started. Keep the focus on **how weight sharing changes what product networks can learn exactly**.
+
+[One-page whiteboard explanation](output/pdf/whiteboard.pdf) · [Training report](phase2/04-training-results.md) · [Reproduction command](code/README.md) · [Run ledger](phase2/run-log.md)
+
+On a paired design that determines a quadratic, the shared model's average on opposite inputs is guaranteed to recover it given exact training fit. The raw finite network can retain an odd error. Ordinary-start test RMSE in the prespecified dimension-5, width-1,024 comparison was **0.3275 independent versus 0.1377 shared**, a paired gap of **0.1897 [0.1292, 0.2502]** over five seeds. The gap persisted across the width sweep. It was inconclusive with dense disk samples, and sharing prevented fitting a fourth-power target. The circle rate follows from known results.
+
+| Checkpoint on main | Evidence |
+|---|---|
+| 1 · 74101f2 | [Kernels, finite-span proofs and trained parity](phase2/01-weight-sharing.md), [circle proof](phase2/01-circle.md), [Theorem 6 assumptions](phase2/01-source-audit.md) |
+| 2 · b5091ed | [The known rate and the actual priority risk](phase2/02-rate-prior-work.md), [follow-up literature](novelty.md) |
+| Before any trials · fe7d6d2 | [Hypotheses, stopping rules and controls](phase2/protocol.md), [configuration](code/config.json) |
+| 3 · d29ce16 | [Kernel reproduction](phase2/03-kernel-results.md), including a numerical failure and its resolution |
+| 4 · 1cdce3b | [435 distinct trained runs](phase2/04-training-results.md), [why the residual survives](phase2/04-mechanism.md), [data and figures](code/results/) |
+| 5 · Decision point | [One-page explanation](output/pdf/whiteboard.pdf) and [editable source](code/whiteboard.py). Wait for further instructions before any paper, pitch or reviews. |
+
+The 31 result files reproduced byte for byte from a fresh directory on four CPU equivalents and 16 GiB RAM without a GPU. The underlying claims are narrow. The circle rate, rectified-power identity, symmetry projection and initialization decomposition have precedent. A credible contribution would have to rest on the exact paired-input characterization and the evidence about single trained models. The original author and idea surveys below are historical.
 
 ## Phase 1 archive
 

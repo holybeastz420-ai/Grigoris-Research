@@ -52,3 +52,7 @@ PY
 ~~~
 
 [Interpreting the test](../phase2/04-training-results.md) · [Explanations and limits](../phase2/04-mechanism.md)
+
+## Whiteboard sheet
+
+The [one-page PDF](../output/pdf/whiteboard.pdf) is a separate handout. Its [source](whiteboard.py) reads the primary contrast and draws the diagram with embedded fonts. To rebuild it here use `python3 code/whiteboard.py`. This optional step uses ReportLab 4.4.9 and the system Open Sans and DejaVu TrueType fonts. Neither is needed to run the experiments.
