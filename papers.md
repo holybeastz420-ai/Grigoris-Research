@@ -220,42 +220,42 @@ Numbers below are reported by the papers. The last column records interpretation
 
 For the extrapolation paper I also checked the relevant statements in the [NeurIPS proceedings](https://proceedings.neurips.cc/paper_files/paper/2022/file/acb3565a58dea4c39c84af35d4225d97-Paper-Conference.pdf) and [supplement](https://proceedings.neurips.cc/paper_files/paper/2022/file/acb3565a58dea4c39c84af35d4225d97-Supplemental-Conference.pdf). This was a targeted comparison.
 
-## External prior work and screening queue
+## External prior work and access notes
 
-This table collects the leads that arose in the notes and the Scholar checks. It is a reading queue. **Unread** may include a title or snippet. An abstract check is explicitly marked. The links come from saved metadata or displayed results. Some have yet to be opened. Candidate letters are defined in [ideas.md](ideas.md).
+This table records the original leads. [The five comparisons](novelty.md) add the follow-up papers, reading depth, citation trails and exact differences. Targeted checks are partial. **Unread** may include a title or snippet. An abstract check is explicitly marked. The links come from saved metadata or displayed results. Some have yet to be opened. Candidate letters are defined in [ideas.md](ideas.md).
 
 | Topic | Work | Reading status |
 |---|---|---|
 | M | [Low-Rank Adaptation in Multilinear Operator Networks for Security-Preserving Incremental Learning](https://doi.org/10.1109/CVPR52734.2025.02267) · [CVF](https://openaccess.thecvf.com/content/CVPR2025/papers/Ta_Low-Rank_Adaptation_in_Multilinear_Operator_Networks_for_Security-Preserving_Incremental_Learning_CVPR_2025_paper.pdf) | Unread, abstract checked |
-| M | [Identifiability of Deep Polynomial Neural Networks](https://arxiv.org/abs/2506.17093) | Unread, abstract checked |
-| M | [From independent sets and vertex colorings to isotropic spaces and isotropic decompositions](https://arxiv.org/abs/1904.03950v2) | Unread · important algebraic lead from M2/M3 |
-| M | [Polynomial Vision Networks: Architecture and the Limits of Block-Recurrent Compression](https://minds.wisc.edu/items/531bdb12-2f20-4a5f-bee6-a79d9aec6f24) · UW thesis | Unread |
-| M | [A Tensor Decomposition Perspective on Second-order RNNs](https://arxiv.org/abs/2406.05045) | Unread |
-| M | [Deep Tree Tensor Networks](https://arxiv.org/abs/2502.09928) | Unread |
+| M | [Identifiability of Deep Polynomial Neural Networks](https://arxiv.org/abs/2506.17093) | Abstract · generic identifiability |
+| M | [From independent sets and vertex colorings to isotropic spaces and isotropic decompositions](https://arxiv.org/abs/1904.03950v2) | Targeted · Thm. 3 on alternating spaces |
+| M | [Polynomial Vision Networks: Architecture and the Limits of Block-Recurrent Compression](https://minds.wisc.edu/items/531bdb12-2f20-4a5f-bee6-a79d9aec6f24) · UW thesis | Targeted · ch. 4 and discussion on block tying |
+| M | [A Tensor Decomposition Perspective on Second-order RNNs](https://arxiv.org/abs/2406.05045) | Abstract · CP recurrent tensors |
+| M | [Deep Tree Tensor Networks](https://arxiv.org/abs/2502.09928) | Abstract · tree sharing |
 | M | [Recompression of Hadamard Products of Tensors in Tucker Format](https://doi.org/10.1137/16M1093896) | Unread |
-| M | [Bilinear MLPs Enable Weight-Based Mechanistic Interpretability](https://arxiv.org/abs/2410.08417) | Unread |
-| M | [Structural Disentanglement in Bilinear MLPs via Architectural Inductive Bias](https://arxiv.org/abs/2602.05635) | Unread |
-| M | [Neural Quadratic Forms: A Unified Minimal Model for Sudden Learning and Scaling Laws](https://arxiv.org/abs/2608.13335) | Unread |
-| M | [Compositionality Unlocks Deep Interpretable Models](https://arxiv.org/abs/2504.02667) | Unread |
-| M | [On the Architectural Complexity of Neural Networks](https://arxiv.org/abs/2605.04325) | Unread |
-| E, S | [Extrapolation of Polynomial Nets and Their Generalization Guarantees](https://diva-portal.org/smash/get/diva2:1698082/FULLTEXT01.pdf) · Wu thesis | Unread |
-| E | [How Neural Networks Extrapolate: From Feedforward to Graph Neural Networks](https://arxiv.org/abs/2009.11848) | Unread |
-| E | [On Interpolation Formulas Describing Neural Network Generalization](https://arxiv.org/abs/2603.13872) | Unread |
-| E | [Exactness at Inference: A Representational Criterion for Out-of-Distribution Generalization](https://arxiv.org/abs/2609.24942) | Unread |
-| S | [Random Polynomial Neural Networks: Analysis and Design](https://doi.org/10.1109/TNNLS.2023.3288577) | Unread |
-| S | [Multiplicative Structures in Deep Learning: A Rigorous Study of the Schur Product and Its Applications](https://hal.science/hal-05047767/) | Unread |
-| C | [Fast Structured Matrix Computations: Tensor Rank and Cohn–Umans Method](https://arxiv.org/abs/1601.00292v2) | Unread · major overlap risk |
-| C | [Algorithms for Structured Matrix-Vector Product of Optimal Bilinear Complexity](https://arxiv.org/abs/1603.06658v1) | Unread · major overlap risk |
-| C | [Kernelized Linear Attention: Breaking the Capacity Wall with Symmetric Cones](https://arxiv.org/abs/2607.17419) | Unread |
+| M | [Bilinear MLPs Enable Weight-Based Mechanistic Interpretability](https://arxiv.org/abs/2410.08417) | Targeted · §§3.2–3.3, eigenanalysis and HOSVD |
+| M | [Structural Disentanglement in Bilinear MLPs via Architectural Inductive Bias](https://arxiv.org/abs/2602.05635) | Abstract · disentanglement and extrapolation |
+| M | [Neural Quadratic Forms: A Unified Minimal Model for Sudden Learning and Scaling Laws](https://arxiv.org/abs/2608.13335) | Abstract · training dynamics |
+| M | [Compositionality Unlocks Deep Interpretable Models](https://arxiv.org/abs/2504.02667) | Abstract · interpretable tensor networks |
+| M | [On the Architectural Complexity of Neural Networks](https://arxiv.org/abs/2605.04325) | Abstract · complexity of tensor operations |
+| E, S | [Extrapolation of Polynomial Nets and Their Generalization Guarantees](https://diva-portal.org/smash/get/diva2:1698082/FULLTEXT01.pdf) · Wu thesis | Unread · 503 on two hosts |
+| E | [How Neural Networks Extrapolate: From Feedforward to Graph Neural Networks](https://arxiv.org/abs/2009.11848) | Targeted · Thms. 1–2 |
+| E | [On Interpolation Formulas Describing Neural Network Generalization](https://arxiv.org/abs/2603.13872) | Targeted · §3, optimizer path kernels |
+| E | [Exactness at Inference: A Representational Criterion for Out-of-Distribution Generalization](https://arxiv.org/abs/2609.24942) | Abstract · structural equivalence |
+| S | [Random Polynomial Neural Networks: Analysis and Design](https://doi.org/10.1109/TNNLS.2023.3288577) | Abstract · random forests |
+| S | [Multiplicative Structures in Deep Learning: A Rigorous Study of the Schur Product and Its Applications](https://hal.science/hal-05047767/) | Abstract · survey, PDF blocked |
+| C | [Fast Structured Matrix Computations: Tensor Rank and Cohn–Umans Method](https://arxiv.org/abs/1601.00292v2) | Targeted · Thm. 14.1 |
+| C | [Algorithms for Structured Matrix-Vector Product of Optimal Bilinear Complexity](https://arxiv.org/abs/1603.06658v1) | Targeted · Algorithm 4 |
+| C | [Kernelized Linear Attention: Breaking the Capacity Wall with Symmetric Cones](https://arxiv.org/abs/2607.17419) | Targeted · Thm. 4 on packing |
 | C | [The Key to State Reduction in Linear Attention: A Rank-based Perspective](https://openreview.net/forum?id=GfjoMXfaXq) | Unread |
-| C | [On State Reduction in Linear Attention](https://arxiv.org/abs/2602.04852v3) | Unread |
-| C | [Linear Transformers Are Secretly Fast Weight Programmers](https://arxiv.org/abs/2102.11174v3) | Unread |
-| A | [A Theoretical Analysis of Hallucinations in ODE and SDE Diffusion Inference Procedures](https://minds.wisc.edu/items/7bcc114c-9ac4-4419-91da-4425e4bd7e46) · UW thesis | Unread |
-| A | [Counting Hallucinations in Diffusion Models](https://arxiv.org/abs/2510.13080) | Unread |
-| A | [Convergence of Deterministic and Stochastic Diffusion-Model Samplers: A Simple Analysis in Wasserstein Distance](https://arxiv.org/abs/2508.03210) | Unread |
-| A | [First-Order Stationarity of Reverse Diffusions](https://arxiv.org/abs/2609.31612) | Unread |
+| C | [On State Reduction in Linear Attention](https://arxiv.org/abs/2602.04852v3) | Targeted · Prop. B.1 |
+| C | [Linear Transformers Are Secretly Fast Weight Programmers](https://arxiv.org/abs/2102.11174v3) | Abstract · fast weights |
+| A | [A Theoretical Analysis of Hallucinations in ODE and SDE Diffusion Inference Procedures](https://minds.wisc.edu/items/7bcc114c-9ac4-4419-91da-4425e4bd7e46) · UW thesis | Targeted · App. C, conditional dynamics |
+| A | [Counting Hallucinations in Diffusion Models](https://arxiv.org/abs/2510.13080) | Abstract · counting errors |
+| A | [Convergence of Deterministic and Stochastic Diffusion-Model Samplers: A Simple Analysis in Wasserstein Distance](https://arxiv.org/abs/2508.03210) | Targeted · initialization bounds |
+| A | [First-Order Stationarity of Reverse Diffusions](https://arxiv.org/abs/2609.31612) | Targeted · Prop. 2.3 |
 | A | [The Accumulation of Score Estimation Error in Diffusion Models](https://openreview.net/forum?id=YoGDpLRqN8) | Unread |
-| A | [On the Error-Correcting Effects of Stochasticity in Discrete Diffusion](https://arxiv.org/abs/2605.26582v2) | Unread |
+| A | [On the Error-Correcting Effects of Stochasticity in Discrete Diffusion](https://arxiv.org/abs/2605.26582v2) | Abstract · discrete transitions |
 
 ### Full saved metadata
 
@@ -265,3 +265,4 @@ The following tables are part of the ledger. They preserve the long tail of resu
 - [arXiv and OpenReview hits](.phase1/search-hits.csv) · 950 arXiv and 1,226 titled top-level OpenReview rows. OpenReview creation dates can differ from publication dates.
 - [Incoming and outgoing citation records](.phase1/citation-hits.csv) · 1,409 rows. [Coverage by source](.phase1/citation-log.csv) records empty results and missing data.
 - [Exact search strings](.phase1/search-log.csv) and [GitHub matches](.phase1/github-results.csv). The repository list includes loose matches and reading lists.
+- [Additional arXiv queries](.phase1/additional-searches.csv) and [319 additional hits](.phase1/additional-hits.csv). The 37 follow-ups test different terminology and newly identified mathematical overlaps.
