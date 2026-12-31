@@ -1,4 +1,8 @@
-# Spring 2027 independent study · Phase 1 decision
+# Spring 2027 independent study
+
+**Phase 2 update.** The student selected E. Start with the [weight-sharing derivation](phase2/01-weight-sharing.md), [motivation](phase2/01-source-audit.md) and [circle calculation](phase2/01-circle.md). The current authorization ends after the kernel checks, trained-network comparison, results report and a single whiteboard page. Wait again before drafting a paper.
+
+## Phase 1 archive
 
 **Stopped for the student's choice, 31 December 2026.** Work resumed from main at `e6ee471`, beginning with [Corrective Diffusion Language Models, v3](https://arxiv.org/abs/2512.15596v3). The Phase 1 comparison is finished with the access gaps below. No idea has been selected. No training, numerical research experiment or baseline reproduction has run.
 
