@@ -1,8 +1,9 @@
 """Independent finite-difference and Hessian check of 01-stationarity.md."""
 import csv
-from pathlib import Path
 
 import mpmath as mp
+
+from common import RESULTS
 
 
 def check(t):
@@ -51,4 +52,4 @@ def main(path):
 
 
 if __name__ == "__main__":
-    main(Path(__file__).resolve().parents[1] / "results" / "stationary.csv")
+    main(RESULTS / "stationary.csv")

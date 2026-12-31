@@ -1,6 +1,5 @@
 """Parameter-free population prediction. This file never samples or fits a network."""
 import math
-from pathlib import Path
 
 import numpy as np
 from scipy.integrate import quad

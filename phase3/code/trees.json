@@ -1,0 +1,13 @@
+{
+  "dimensions": [8, 12],
+  "gates": ["bilinear", "reglu", "swiglu"],
+  "trees": ["path", "star"],
+  "seeds": [6201, 6202, 6203, 6204, 6205],
+  "train": 2048,
+  "test": 8192,
+  "width": 512,
+  "low": 0.5,
+  "high": 0.9,
+  "regimes": ["free", "frozen"],
+  "variants": ["low", "high", "common_high"]
+}

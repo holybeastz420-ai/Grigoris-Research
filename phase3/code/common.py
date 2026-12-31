@@ -2,12 +2,13 @@
 import csv
 import gzip
 import io
+import os
 from contextlib import contextmanager
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-RESULTS = ROOT / "results"
+RESULTS = Path(os.environ.get("PHASE3_RESULTS", ROOT / "results"))
 
 
 @contextmanager
