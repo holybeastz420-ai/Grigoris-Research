@@ -117,7 +117,10 @@ def run(task, check=False):
         fn, replace = gray.methods(src, arm)
         guide = (condition(clfs[cid], float(w)) if obj == "source" else
                  gray.pilot_gradient(float(w)) if obj == "pilot" else None)
-        native = (arm in ("source", "coord") and w in (0, 30))
+        native = (arm in ("source", "coord") and
+                  ((w == 0 and obj == "none") or (w == 30 and obj == "source")))
+        if native:
+            assert (w == 0 and cid == -1) or (w == 30 and cid in (0, 1, 2))
         if not file.exists():
             imgs = []
             for b in range(REPS if check else 0, REPS*2 if check else REPS):

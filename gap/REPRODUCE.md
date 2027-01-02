@@ -66,3 +66,11 @@ python gap/orbit.py
 python gap/source_report.py
 python gap/sym_report.py
 ```
+## Fixed-sampler swaps
+
+```bash
+python gap/swap.py both
+python gap/swap.py both --check
+```
+
+[Swap protocol](SWAP_PLAN.md). The source/source and coordinate/source first batches in each half are regenerated and checked byte-for-byte against bridge.py at zero and, for the primary half, 30. Reuse the other identical reference batches. A first attempt stopped at the first length weight-30 hybrid because the check identified an arm by weight and denoiser only. This incorrectly compared a source denoiser with a pilot classifier against the unguided archive (both had classifier ID −1). The assertion failed before saving any weight-30 output. Added the classifier family to the match and verified the 37 existing settings were all at other coefficients. Resumed and regenerated the interrupted batch with the same seed. No output from the interrupted batch was analyzed.
