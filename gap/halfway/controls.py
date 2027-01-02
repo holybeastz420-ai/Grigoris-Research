@@ -25,7 +25,7 @@ def displaced(task, x):
     return y
 
 
-def calibrate(task):
+def calibration_images(task):
     """Held-out nuisance and z. No trained model, no reverse process."""
     rng = np.random.default_rng(8675309)
     n = 256
@@ -43,6 +43,12 @@ def calibrate(task):
                 second = data.bar(5+dx, 8+dy, 8, 2.5, np.pi/2)
                 forms.append(2*data.down(np.maximum(first, second)*1.)-1)
         cases["elbow"] = np.array(forms, dtype="f4")
+    return cases
+
+
+def calibrate(task):
+    cases = calibration_images(task)
+    c = cases["middle"]
     strict, shift = libraries(task)
     for lib in (strict, shift):
         sub = c[:5]
