@@ -30,3 +30,15 @@ python gap/trajectory.py
 ```
 
 `fit.py` calls the uploaded training function. `conflict.py` calls its classifier-guidance function and scores the original guidance modes. Learned denoiser trajectories are verified to reproduce the primary saved batch before reporting branch diagnostics. In the analytical control, the training images are treated as a uniform empirical prior. No assumption that this is the learned prior is required.
+## Diagnosis after the first pilot fit
+
+```bash
+python gap/switch.py
+python gap/fig_trace.py
+python gap/bridge.py check
+python gap/bridge.py position
+python gap/bridge.py length
+python gap/source_report.py
+```
+
+The switch experiment reuses any constant-weight outputs already in the cache. The 16-pixel bridge fits fresh source models on the pilot images. No pilot labels enter the source denoiser. In its coordinate variant, the first layer gains one zero-initialized, learned horizontal ramp coefficient per feature channel. The test confirms identical initial first-layer responses and nonzero response to a manually changed coefficient in a copy. The sampling code uses the same source procedure on both. The local pilot classifier routine sets the thread count on import, after which the adapter sets it back to one.

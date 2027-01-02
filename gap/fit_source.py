@@ -15,7 +15,7 @@ from guided_diffusion.nn import update_ema
 from guided_diffusion.resample import UniformSampler
 
 
-def train(kind, seed, width, depth, batch, group):
+def train(kind, seed, width, depth, batch, group, data_fn=None, factory=create):
     out = ROOT / "gap/results" / group
     folder = CACHE / "ck" / group
     for p in (out, folder):
@@ -27,15 +27,18 @@ def train(kind, seed, width, depth, batch, group):
         print("Already trained", stop)
         return
 
-    x, y = dataset()
-    assert tuple(x.shape) == (1200, 3, 64, 64)
-    dot = (x[:, 0] > 0).float()
-    assert (dot.sum((1, 2)) == 21).all()
-    coords = (dot.sum(1) @ th.arange(64).float()) / 21
-    assert th.equal((coords > 31).long(), y)
-    assert ((coords <= 11) | (coords >= 52)).all()
+    if data_fn is None:
+        x, y = dataset()
+        assert tuple(x.shape) == (1200, 3, 64, 64)
+        dot = (x[:, 0] > 0).float()
+        assert (dot.sum((1, 2)) == 21).all()
+        coords = (dot.sum(1) @ th.arange(64).float()) / 21
+        assert th.equal((coords > 31).long(), y)
+        assert ((coords <= 11) | (coords >= 52)).all()
+    else:
+        x, y = data_fn()
     ut.seed_everything(seed)
-    model, diffusion, cfg = create(kind, width, depth)
+    model, diffusion, cfg = factory(kind, width, depth)
     ddpm = kind == "ddpm"
     batch = batch or (8 if ddpm else 16)
     params = dict(kind=kind, seed=seed, width=width, depth=depth, batch=batch,
