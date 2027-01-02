@@ -1,0 +1,8 @@
+{
+  "kind": "ddpm",
+  "seed": 0,
+  "width": 16,
+  "depth": 1,
+  "batch": 8,
+  "npar": 993046
+}
