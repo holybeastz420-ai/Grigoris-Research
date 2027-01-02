@@ -15,7 +15,8 @@ from guided_diffusion.nn import update_ema
 from guided_diffusion.resample import UniformSampler
 
 
-def train(kind, seed, width, depth, batch, group, data_fn=None, factory=create):
+def train(kind, seed, width, depth, batch, group, data_fn=None, factory=create,
+          *, flip_dims=(3,), n_classes=2):
     out = ROOT / "gap/results" / group
     folder = CACHE / "ck" / group
     for p in (out, folder):
@@ -43,6 +44,10 @@ def train(kind, seed, width, depth, batch, group, data_fn=None, factory=create):
     batch = batch or (8 if ddpm else 16)
     params = dict(kind=kind, seed=seed, width=width, depth=depth, batch=batch,
                   npar=sum(p.numel() for p in model.parameters()))
+    if ddpm and flip_dims != (3,):
+        params["flip_dims"] = list(flip_dims)
+    if not ddpm and n_classes != 2:
+        params["n_classes"] = n_classes
     print(params, flush=True)
     (out / f"{name}.json").write_text(json.dumps(params, indent=2) + "\n")
     opt = th.optim.AdamW(model.parameters(), lr=cfg["lr"], weight_decay=cfg["weight_decay"])
@@ -79,7 +84,7 @@ def train(kind, seed, width, depth, batch, group, data_fn=None, factory=create):
         img = x[i]
         if ddpm:
             flip = th.rand(batch) < .5
-            img[flip] = img[flip].flip(3)
+            img[flip] = img[flip].flip(flip_dims)
         img = img.contiguous(memory_format=th.channels_last)
         t, w = sched.sample(batch, "cpu")
         opt.zero_grad(set_to_none=True)
@@ -90,7 +95,7 @@ def train(kind, seed, width, depth, batch, group, data_fn=None, factory=create):
         else:
             logits = model(diffusion.q_sample(img, t), timesteps=t)
             loss = F.cross_entropy(logits, y[i])
-            aux = (logits[:, :2].argmax(1) == y[i]).float().mean().item()
+            aux = (logits[:, :n_classes].argmax(1) == y[i]).float().mean().item()
         if not th.isfinite(loss):
             raise RuntimeError(f"Nonfinite loss at {step}")
         loss.backward()
@@ -104,7 +109,7 @@ def train(kind, seed, width, depth, batch, group, data_fn=None, factory=create):
             log.append(row)
             with (out / f"{name}.csv").open("w") as f:
                 writer = csv.writer(f, lineterminator="\n")
-                writer.writerow(["step", "loss", "mse" if ddpm else "acc2"])
+                writer.writerow(["step", "loss", "mse" if ddpm else f"acc{n_classes}"])
                 writer.writerows(log)
             accum = []
         if n == start+10 or n % 100 == 0:
