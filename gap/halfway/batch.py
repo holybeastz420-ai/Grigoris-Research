@@ -7,7 +7,7 @@ import time
 
 from halfway.protocol import CACHE, DEV, EXTRA, ROOT, SEEDS, SOURCE
 
-ACTIONS = ("calibrate", "fit", "audit", "sample", "score", "probe", "forecast")
+ACTIONS = ("calibrate", "fit", "audit", "sample", "score", "probe", "forecast", "ties")
 
 
 def tasks(stage):
@@ -32,6 +32,9 @@ def block(method, task, seed, actions):
             controls.evaluate(method, task, seed)
         elif action == "probe":
             probe.probe(method, task, seed)
+        elif action == "ties":
+            from halfway.ties import measure
+            measure(method, task, seed)
         elif action == "forecast":
             from halfway.forecast import probe_model
             probe_model(method, task, seed)
