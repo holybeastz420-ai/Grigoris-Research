@@ -16,3 +16,6 @@ For the six original tasks only, report how many hits violate simple necessary g
 * For intensity just check component count in these additional diagnostics. Retain the analytic faded-image audit of the training labels. None of these task-specific checks is a forecast for unseen attributes.
 
 [Implementation](physical.py). Also compare the flags on the exact same known calibration images as before. No further revisions in response to those checks.
+## Result of the added checks
+
+[Counts](results/dev/physical_controls.csv). They left all 1,536 true central renders unflagged. They flagged 119/119 of the original scored bar averages, 46/47 of the spacing averages and 0/256 of the true brightness averages. The joint width and strip check flagged all nine synthetic elbows and no intact central rotation. These are in-sample calibration checks. Thresholds, diagnostics and reporting order are now fixed. No generated sample was inspected for this decision.

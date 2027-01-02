@@ -8,6 +8,8 @@ workers=${WORKERS:-4}
 python -m halfway.check
 python -m halfway.batch dev calibrate --workers "$workers"
 python -m halfway.batch dev fit --workers "$workers"
+python -m halfway.forecast
+python -m halfway.batch dev forecast --workers "$workers"
 python -m halfway.batch dev audit,sample,score,probe --workers "$workers"
 python -m halfway.tables dev
 python -m halfway.gallery dev
