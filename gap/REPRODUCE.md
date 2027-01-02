@@ -42,3 +42,14 @@ python gap/source_report.py
 ```
 
 The switch experiment reuses any constant-weight outputs already in the cache. The 16-pixel bridge fits fresh source models on the pilot images. No pilot labels enter the source denoiser. In its coordinate variant, the first layer gains one zero-initialized, learned horizontal ramp coefficient per feature channel. The test confirms identical initial first-layer responses and nonzero response to a manually changed coefficient in a copy. The sampling code uses the same source procedure on both. The local pilot classifier routine sets the thread count on import, after which the adapter sets it back to one.
+## Independent checks
+
+```bash
+python gap/guidance_probe.py
+python gap/source_probe.py
+python gap/orbit.py
+```
+
+The classifier preference check measures the excess of −log p(left) − log p(right) above log 4. Zero is the objective's optimum. It does not check whether an image contains an object. For the pilot use 256 fresh paired nuisance and noise draws per condition and average log objectives over its three classifiers. For source probes vary y over all 60 rows per condition and sample the closest available noise levels. These are diagnostic comparisons of preferences, not causal evidence about trajectories on their own.
+
+For each length draw the independent alignment check takes the angle of the first circular moment of columns (weighted by intensity above half white). It rolls by the nearest integer shift to place that center at x = 8, without using length, the template error, or a target z. It then uses the original pilot judge once. The orbit baseline averages the same sample's score over every integer x shift. Calibration uses exact renderings with z uniform on [.35, .65]. Orbit scores for position measure chance success associated with arbitrary placement.
