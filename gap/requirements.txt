@@ -1,0 +1,9 @@
+# Install torch separately from the CPU wheel index. Python 3.12 used.
+numpy==2.3.5
+pandas==2.2.3
+opencv-python-headless==4.13.0.92
+tqdm==4.70.2
+scipy==1.17.0
+matplotlib==3.10.8
+Pillow==13.0.0
+PyYAML==6.0.3

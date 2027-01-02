@@ -90,7 +90,7 @@ def generate(group, seed, classifier_seed, n, batch, field):
             with th.no_grad():
                 x = diffusion.p_sample_loop(
                     model, (batch, 3, 64, 64), clip_denoised=cfg["clip_denoised"],
-                    cond_fn=guide, device="cpu")
+                    cond_fn=guide, model_kwargs={}, device="cpu")
             if not th.isfinite(x).all():
                 raise RuntimeError(f"nonfinite {key} {i}")
             arr = ((x+1)*127.5).clamp(0, 255).to(th.uint8).permute(0, 2, 3, 1).contiguous().numpy()

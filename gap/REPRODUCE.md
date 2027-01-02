@@ -1,0 +1,32 @@
+# Reproducing the gap experiments
+
+Run from the repository root using a fresh Python 3.12 environment. CPU only. No model downloads. The setup script installs the pinned wheels, clones the original research implementation into the ignored cache, verifies the released dataset and sampler, checks the architecture, and tests the detectors. The archived pilot is unpacked under `tmp/gap/upload` after a digest check. The source code loader requires [this commit](https://github.com/jdeschena/ddpm-zero-shot-interpolation/tree/823c20d153f0349e22b792e8eff13b3817b23369).
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+bash gap/setup.sh
+source gap/env.sh
+```
+
+Local checkpoints and generated images are kept in `tmp/gap`. The scripts reuse them on reruns. Use a fresh clone for an independent clean run. Each process uses one CPU thread. Parallelize disjoint jobs only. Run the pilot imports once via setup before starting parallel sessions.
+
+## Source replication
+
+```bash
+python gap/fit_source.py ddpm 0
+python gap/fit_source.py clf 0,1,2,3,4,5,6,7,8,9
+python gap/sample_source.py
+```
+
+Fit histories log the previous 100 updates. Fields `mse` and `acc2` are the DDPM's noise loss and classifier accuracy on the training batch using its first two logits, respectively. All classifier training losses use 1,000 logits. The sampler passes an empty kwargs dict instead of dummy class labels because the paper wrapper ignores the dummy y. A preflight check without the required dict failed, then passed with this fix. It also verifies the function against the derivative of the log-sigmoid margin. SDPA replaces legacy dot-product attention with equivalent operations. In the unit test on three attention shapes, maximum forward and backward differences were below 1e-6. FP32 is used throughout. The local loader samples shuffled epochs and uses the source dataset in memory, with the same cropping (identity), scaling and horizontal flip policy. Random number consumption differs from the MPI script.
+
+## Initial conflict and controls
+
+```bash
+python gap/fit.py pilot,nomix,torus,coord position,length 0
+python gap/conflict.py pilot,nomix,torus,coord position,length 0
+python gap/trajectory.py
+```
+
+`fit.py` calls the uploaded training function. `conflict.py` calls its classifier-guidance function and scores the original guidance modes. Learned denoiser trajectories are verified to reproduce the primary saved batch before reporting branch diagnostics. In the analytical control, the training images are treated as a uniform empirical prior. No assumption that this is the learned prior is required.
