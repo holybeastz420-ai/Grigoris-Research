@@ -15,8 +15,12 @@ def toggle(m, where, threshold):
 
     def intervene(n, x, s, c):
         nonlocal cache
-        high = float(s[0]) > threshold
-        if (where == "high") == high:
+        sigma = float(s[0])
+        if where in ("band", "skip"):
+            on = (where == "band") == (.5 < sigma <= 2.)
+        else:
+            on = (where == "high") == (sigma > threshold)
+        if on:
             return native(n, x, s, c)
         # Setting all three outputs equal makes w=2 exactly unconditional.
         if cache is None:
