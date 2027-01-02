@@ -1,3 +1,5 @@
+> **Scope change, 2 Jan 2027.** This is the original dated plan. Steps 3–5 below were withdrawn. The position comparison ends with the registered swaps, the 64-pixel refit is background training only, and the subsequent study concerns ambiguity under two-sided guidance. See the [execution record](RUN_LOG.md).
+
 # Can we predict gap filling? Prospective protocol
 
 Started 2 Jan 2027 UTC for the uploaded pilot. This scope ends at a verdict, before any paper or photos. Synthetic 16 × 16 experiments run locally on CPU. The original archive contains scripts and claims but no run log, generated arrays or trained parameters. Its SHA-256 is `5292a31e381516362f6208a1ec4cd56a3d114e7e3ca9d6bf4f9df89f26f77eae`. Read RESULTS and HYPOTHESIS in order, treat them as observations to test. No gap network trained here before this protocol. Timing so far used random tensors and no updates.

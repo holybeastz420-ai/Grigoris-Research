@@ -1,0 +1,17 @@
+mode,split,contrast,n_seeds,mean,lo,hi
+2,all,cyclic_minus_coord,2,26.25,10.367244079781633,42.132755920218365
+2,fresh,cyclic_minus_coord,1,25.0,,
+2,all,cyclic_guidance_gain,2,0.3125,-11.599566940163774,12.224566940163774
+2,fresh,cyclic_guidance_gain,1,-0.625,,
+2,all,coord_guidance_gain,2,0.3125,-3.6581889800545917,4.283188980054591
+2,fresh,coord_guidance_gain,1,0.625,,
+2,all,difference_in_gains,2,0.0,-15.882755920218367,15.882755920218367
+2,fresh,difference_in_gains,1,-1.25,,
+cg3,all,cyclic_minus_coord,2,48.333333333333336,48.333333333333336,48.333333333333336
+cg3,fresh,cyclic_minus_coord,1,48.333333333333336,,
+cg3,all,cyclic_guidance_gain,2,13.75,-2.132755920218367,29.632755920218365
+cg3,fresh,cyclic_guidance_gain,1,15.0,,
+cg3,all,coord_guidance_gain,2,0.4166666666666667,-4.877585306739456,5.71091864007279
+cg3,fresh,coord_guidance_gain,1,0.8333333333333334,,
+cg3,all,difference_in_gains,2,13.333333333333332,2.7448293865210918,23.921837280145574
+cg3,fresh,difference_in_gains,1,14.166666666666666,,

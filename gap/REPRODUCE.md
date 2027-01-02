@@ -11,12 +11,23 @@ source gap/env.sh
 
 Local checkpoints and generated images are kept in `tmp/gap`. The scripts reuse them on reruns. Use a fresh clone for an independent clean run. Each process uses one CPU thread. Parallelize disjoint jobs only. Run the pilot imports once via setup before starting parallel sessions.
 
-## Source replication
+## Source training at 64 pixels (background)
 
 ```bash
 python gap/fit_source.py ddpm 0
 python gap/fit_source.py clf 0,1,2,3,4,5,6,7,8,9
-python gap/sample_source.py
+```
+
+The [execution record](RUN_LOG.md) distinguishes the 16-pixel tests from the background training job. No 64-pixel diffusion samples enter any comparison. The single classifier response grid, measured before the scope change, can be regenerated independently after training classifier 0.
+
+```bash
+PYTHONPATH=gap python - <<'PY'
+from sample_source import load, response
+from source import ROOT
+p = ROOT/"gap/results/source_samples"
+p.mkdir(exist_ok=True)
+response(*load("source", "clf0", "raw")[:2]).to_csv(p/"response0.csv", index=False)
+PY
 ```
 
 Fit histories log the previous 100 updates. Fields `mse` and `acc2` are the DDPM's noise loss and classifier accuracy on the training batch using its first two logits, respectively. All classifier training losses use 1,000 logits. The sampler passes an empty kwargs dict instead of dummy class labels because the paper wrapper ignores the dummy y. A preflight check without the required dict failed, then passed with this fix. It also verifies the function against the derivative of the log-sigmoid margin. SDPA replaces legacy dot-product attention with equivalent operations. In the unit test on three attention shapes, maximum forward and backward differences were below 1e-6. FP32 is used throughout. The local loader samples shuffled epochs and uses the source dataset in memory, with the same cropping (identity), scaling and horizontal flip policy. Random number consumption differs from the MPI script.
@@ -47,22 +58,20 @@ The switch experiment reuses any constant-weight outputs already in the cache. T
 
 ```bash
 python gap/guidance_probe.py
-python gap/source_probe.py
 python gap/orbit.py
 ```
 
-The classifier preference check measures the excess of −log p(left) − log p(right) above log 4. Zero is the objective's optimum. It does not check whether an image contains an object. For the pilot use 256 fresh paired nuisance and noise draws per condition and average log objectives over its three classifiers. For source probes vary y over all 60 rows per condition and sample the closest available noise levels. These are diagnostic comparisons of preferences, not causal evidence about trajectories on their own.
+The classifier preference check measures the excess of −log p(left) − log p(right) above log 4. Zero is the objective's optimum. It does not check whether an image contains an object. For the pilot use 256 fresh paired nuisance and noise draws per condition and average log objectives over its three classifiers. These are diagnostic comparisons of preferences, not causal evidence about trajectories on their own.
 
 For each length draw the independent alignment check takes the angle of the first circular moment of columns (weighted by intensity above half white). It rolls by the nearest integer shift to place that center at x = 8, without using length, the template error, or a target z. It then uses the original pilot judge once. The orbit baseline averages the same sample's score over every integer x shift. Calibration uses exact renderings with z uniform on [.35, .65]. Orbit scores for position measure chance success associated with arbitrary placement.
 ## Replicated controls
 
-Run both tasks after the original classifier controls and seed-zero nuisance control. The two symmetry.sh lines can run on separate threads. The fixed-noise pilot samples are reused for the main 5-seed table.
+The scope changed during the next seed. Reproduce just the completed cells below. The longer symmetry.sh sweep and band.py follow-up are historical plans. The orbit table is the original seed-zero table, made before seed 1.
 
 ```bash
 python gap/nuisance.py
-bash gap/symmetry.sh position
-bash gap/symmetry.sh length
-python gap/orbit.py
+python gap/fit.py pilot,torus,coord position,length 1
+python gap/conflict.py pilot,torus,coord position,length 1 --grid 0,3
 python gap/source_report.py
 python gap/sym_report.py
 ```
@@ -71,6 +80,7 @@ python gap/sym_report.py
 ```bash
 python gap/swap.py both
 python gap/swap.py both --check
+python gap/swap_report.py
 ```
 
 [Swap protocol](SWAP_PLAN.md). The source/source and coordinate/source first batches in each half are regenerated and checked byte-for-byte against bridge.py at zero and, for the primary half, 30. Reuse the other identical reference batches. A first attempt stopped at the first length weight-30 hybrid because the check identified an arm by weight and denoiser only. This incorrectly compared a source denoiser with a pilot classifier against the unguided archive (both had classifier ID −1). The assertion failed before saving any weight-30 output. Added the classifier family to the match and verified the 37 existing settings were all at other coefficients. Resumed and regenerated the interrupted batch with the same seed. No output from the interrupted batch was analyzed.

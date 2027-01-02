@@ -1,6 +1,6 @@
 """Run the Deschenaux et al. public code on CPU, keeping the distribution at 64x64.
 
-From the repository root. See CONFLICT.md for limitations of this replication.
+From the repository root. See SOURCE_AUDIT.md for limitations of this replication.
 """
 import ast
 import inspect
