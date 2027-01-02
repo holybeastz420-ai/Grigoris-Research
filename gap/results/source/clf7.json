@@ -1,0 +1,8 @@
+{
+  "kind": "clf",
+  "seed": 7,
+  "width": 16,
+  "depth": 2,
+  "batch": 16,
+  "npar": 684632
+}
