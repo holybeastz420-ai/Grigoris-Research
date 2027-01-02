@@ -7,3 +7,6 @@ scipy==1.17.0
 matplotlib==3.10.8
 Pillow==13.0.0
 PyYAML==6.0.3
+
+# Optional one-page explanation generator
+reportlab==4.4.9
